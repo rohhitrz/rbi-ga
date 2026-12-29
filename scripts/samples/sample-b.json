@@ -1,0 +1,57 @@
+{
+  "id": "sample-b",
+  "title": "Sample: International organisations",
+  "group": "Static GK",
+  "asOf": "2026-12-20",
+  "blurb": "Development sample: headquarters of multilateral financial institutions.",
+  "keyPoints": [
+    "**IMF** and **World Bank** are headquartered in **Washington, D.C.**",
+    "**BIS** is headquartered in **Basel**, Switzerland.",
+    "**ADB**: Manila; **AIIB**: Beijing; **NDB**: Shanghai."
+  ],
+  "notes": "## Headquarters\n\n| Organisation | Headquarters |\n|---|---|\n| IMF | Washington, D.C. |\n| World Bank | Washington, D.C. |\n| BIS | Basel |\n| ADB | Manila |\n| AIIB | Beijing |\n| NDB | Shanghai |\n\n## Memory hooks\n\n1. The two Bretton Woods twins sit together in Washington.\n2. The central banks' bank (BIS) is in Basel.",
+  "mcqs": [
+    {
+      "id": "sample-b-001",
+      "q": "Where is the Bank for International Settlements headquartered?",
+      "options": [
+        "Geneva",
+        "Zurich",
+        "Basel",
+        "Vienna",
+        "Brussels"
+      ],
+      "answer": 2,
+      "explain": "BIS is in **Basel**, Switzerland.",
+      "src": "https://www.bis.org/",
+      "tag": "headquarters",
+      "level": "core"
+    },
+    {
+      "id": "sample-b-002",
+      "q": "Match the bank with its headquarters: ADB, AIIB, NDB.",
+      "options": [
+        "Manila, Beijing, Shanghai",
+        "Beijing, Manila, Shanghai",
+        "Manila, Shanghai, Beijing",
+        "Tokyo, Beijing, Shanghai",
+        "Manila, Beijing, Hong Kong"
+      ],
+      "answer": 0,
+      "explain": "ADB: Manila; AIIB: Beijing; NDB: Shanghai.",
+      "src": "https://www.adb.org/",
+      "tag": "headquarters",
+      "level": "extra"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BIS",
+      "url": "https://www.bis.org/"
+    },
+    {
+      "title": "ADB",
+      "url": "https://www.adb.org/"
+    }
+  ]
+}

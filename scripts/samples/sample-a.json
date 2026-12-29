@@ -1,0 +1,71 @@
+{
+  "id": "sample-a",
+  "title": "Sample: RBI basics",
+  "group": "RBI & Banking",
+  "asOf": "2026-12-29",
+  "blurb": "Development sample: replace with real content using npm run sync.",
+  "keyPoints": [
+    "**RBI** was set up on **1 April 1935** under the **RBI Act, 1934**.",
+    "RBI was **nationalised on 1 January 1949**.",
+    "RBI's central office is in **Mumbai** (moved from Kolkata in 1937).",
+    "Liquidity Adjustment Facility = **repo + reverse repo + SDF + MSF**."
+  ],
+  "notes": "## Establishment\n\nThe Reserve Bank of India was set up on **1 April 1935** under the **Reserve Bank of India Act, 1934**. It was nationalised on **1 January 1949**.\n\n- Central office: **Mumbai** (moved from Kolkata in 1937)\n- Fully owned by the Government of India since nationalisation\n\n## Key facts table\n\n| Item | Detail | Notes on the detail that make this column wide |\n|---|---|---|\n| Set up | 1 April 1935 | Under the RBI Act, 1934 |\n| Nationalised | 1 January 1949 | Under the RBI (Transfer to Public Ownership) Act, 1948 |\n| Central office | Mumbai | Moved from Kolkata in 1937 |\n\n## Liquidity tools\n\nThe Liquidity Adjustment Facility (LAF) covers repo, reverse repo and the Standing Deposit Facility (SDF); the Marginal Standing Facility (MSF) sits at the top of the corridor.\n\n### A sub-heading\n\nShort paragraph to check that H3 headings render and do not appear in the table of contents.\n\n## In the news\n\n- Dec 5, 2026: Sample dated news line to check the muted date at line start.\n- **Nov 28, 2026**: Another sample line with **₹5 lakh** and **6.25%**.",
+  "mcqs": [
+    {
+      "id": "sample-a-001",
+      "q": "Under which Act was the Reserve Bank of India set up?",
+      "options": [
+        "Banking Regulation Act, 1949",
+        "RBI Act, 1934",
+        "Companies Act, 1913",
+        "FEMA, 1999",
+        "Payment and Settlement Systems Act, 2007"
+      ],
+      "answer": 1,
+      "explain": "RBI was set up on 1 April 1935 under the **RBI Act, 1934**. The BR Act, 1949 regulates banks, not RBI itself.",
+      "src": "https://www.rbi.org.in/",
+      "tag": "history",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "sample-a-002",
+      "q": "Consider the following statements:\n\nI. RBI was nationalised on 1 January 1949.\nII. RBI's central office has always been in Mumbai.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Neither I nor II",
+        "Cannot be determined"
+      ],
+      "answer": 0,
+      "explain": "Statement II is wrong: the central office moved from Kolkata to Mumbai in 1937.",
+      "src": "https://www.rbi.org.in/",
+      "tag": "history",
+      "level": "core"
+    },
+    {
+      "id": "sample-a-003",
+      "q": "In which year did RBI's central office move from Kolkata to Mumbai?",
+      "options": [
+        "1935",
+        "1937",
+        "1947",
+        "1949",
+        "1951"
+      ],
+      "answer": 1,
+      "explain": "The central office moved to Mumbai in **1937**.",
+      "src": "https://www.rbi.org.in/",
+      "tag": "history",
+      "level": "extra"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/"
+    }
+  ]
+}

@@ -1,0 +1,982 @@
+{
+  "id": "markets-regulators",
+  "title": "Markets, Regulators, Insurance & Pensions",
+  "group": "Economy & Finance",
+  "asOf": "2026-12-29",
+  "blurb": "Financial regulators and DFIs (set-up, HQ, current heads), money market and G-sec instruments, capital market rules and SEBI's 2026 decisions, insurance and pension reforms, and small savings rates - a staple source of RBI Phase I GA questions.",
+  "keyPoints": [
+    "**SEBI**: statutory under the SEBI Act 1992 (in force **30 Jan 1992**); HQ Mumbai; Chairman **Tuhin Kanta Pandey**.",
+    "**IRDAI** (HQ **Hyderabad**): **Ajay Seth**. **PFRDA**: **Sivasubramanian Ramann**. **NFRA**: **Nitin Gupta**.",
+    "**IFSCA** (27 Apr 2020, GIFT City): **K. Rajaraman**, tenure extended to **24 Oct 2028**.",
+    "**IBBI**: **Rahul Madan** took charge **25 Nov 2026**. **FSIB**: **S.C.L. Das**, part-time Chairperson from **16 Oct 2026**.",
+    "**FSDC** (30 Dec 2010) is chaired by the **Finance Minister**; its sub-committee by the **RBI Governor**.",
+    "**NABARD** 12 Jul 1982 (**CRAFICARD**, B. Sivaraman); **SIDBI** **Lucknow**; HFCs regulated by **RBI** since **9 Aug 2019**.",
+    "**Call** = overnight; **notice** = up to **14 days**; **term** = over 14 days to **1 year**.",
+    "**T-bills** 91/182/364 days; **CMBs** under 91 days; **CP and CD**: min **₹5 lakh**, 7 days-1 year.",
+    "**SGBs**: **2.5%** interest, 8 years, exit after 5th year; **no new tranche since Feb 2024**.",
+    "**SEBI 216th Board (22 Dec 2026)**: SME IPO min application **₹1 lakh**; Main Board above **₹4,000 crore**.",
+    "**T+1** is default; optional **T+0** began **28 Mar 2024** (25 scrips). **Jio Platforms**: India's **largest IPO** (Oct 2026).",
+    "**Insurance FDI 74% to 100%** (Sabka Bima Sabki Raksha Act, in force **5 Feb 2026**); **LIC cap 20%**.",
+    "**UPS** (1 Apr 2025): **50%** of last-12-month average basic pay for 25 years; min **₹10,000**; family **60%**.",
+    "**Small savings Oct-Dec 2026**: SSY and SCSS **8.2%**, NSC **7.7%**, KVP 7.5%, MIS 7.4%, PPF **7.1%**."
+  ],
+  "notes": "## 1. Regulators (heads as of 29 Dec 2026)\n\n| Body | Set up / basis | HQ | Head |\n|---|---|---|---|\n| **SEBI** | Non-statutory body 12 Apr 1988; statutory under SEBI Act 1992 (in force **30 Jan 1992**) | Mumbai | Chairman **Tuhin Kanta Pandey** |\n| **IRDAI** | IRDA Act 1999 | **Hyderabad** | Chairperson **Ajay Seth** |\n| **PFRDA** | Interim body 10 Oct 2003; statutory under PFRDA Act 2013 | New Delhi | Chairperson **Sivasubramanian Ramann** (since 20 Jun 2025) |\n| **IFSCA** (International Financial Services Centres Authority) | **27 Apr 2020**, IFSCA Act 2019 | **GIFT City, Gandhinagar** | **K. Rajaraman** (tenure extended to **24 Oct 2028**) |\n| **IBBI** (Insolvency and Bankruptcy Board of India) | Insolvency and Bankruptcy Code 2016 | New Delhi | **Rahul Madan** (took charge **25 Nov 2026**) |\n| **NFRA** (National Financial Reporting Authority) | Section 132, Companies Act 2013 | New Delhi | **Nitin Gupta** |\n| **FSIB** (Financial Services Institutions Bureau) | Successor of the Banks Board Bureau | - | Part-time Chairperson **S.C.L. Das** (from **16 Oct 2026**, 3 years) |\n| **FSDC** (Financial Stability and Development Council) | Notified **30 Dec 2010** | - | **Union Finance Minister**; its sub-committee is chaired by the **RBI Governor** |\n\n- **IFSCA** does the work of RBI, SEBI, IRDAI and PFRDA inside an IFSC. **FSIB** recommends heads of public sector banks, insurers and FIs.\n\n## 2. Development finance institutions and market bodies\n\n| Body | Set up | HQ | Key fact |\n|---|---|---|---|\n| **NABARD** | **12 Jul 1982** (NABARD Act 1981), on RBI's **CRAFICARD** committee (chair **B. Sivaraman**) | Mumbai | Chairman **Shaji K.V.** |\n| **SIDBI** | 2 Apr 1990 | **Lucknow** | Apex MSME bank; MUDRA is its subsidiary |\n| **NHB** | 9 Jul 1988 (NHB Act 1987) | New Delhi | MD **Sanjay Shukla**; HFC regulation moved to **RBI** on **9 Aug 2019** |\n| **NaBFID** | Business from **29 Dec 2022** | Mumbai | DFI for infrastructure |\n\nHeads of SIDBI and NaBFID: see Banking news.\n\n- **CCIL** (Clearing Corporation of India): incorporated 30 Apr 2001; Qualified CCP from 1 Jan 2014. It runs **TREPS**, acting as both central counterparty and Triparty Repo Agent, and operates **NDS-OM** for RBI.\n- **FIMMDA**: recognised by RBI as a **Self-Regulatory Organisation (SRO)** on **7 May 2025**.\n- **FBIL** (Financial Benchmarks India Ltd): floated jointly by **FIMMDA, FEDAI and IBA**; independent benchmark administrator.\n- **CERSAI**: Central Registry of security interests under the **SARFAESI Act 2002**.\n\n## 3. Money market (up to 1 year)\n\n| Instrument | Key rules |\n|---|---|\n| **Call money** | Overnight |\n| **Notice money** | Beyond overnight, **up to 14 days** |\n| **Term money** | **More than 14 days to 1 year** |\n| **Treasury Bills** | **91, 182, 364 days**; issued at a discount |\n| **Cash Management Bills** | Since **2010**; tenor **less than 91 days** |\n| **Commercial Paper (CP)** | Min **₹5 lakh**; **7 days to 1 year**; min rating **A3** |\n| **Certificate of Deposit (CD)** | Issued by SCBs, RRBs, SFBs; min **₹5 lakh**; **7 days to 1 year**; **no loans against CDs** |\n\nRBI's Call, Notice and Term Money Markets Directions (30 Nov 2026) opened term money to AIFIs and NBFCs: see RBI in news.\n\n## 4. Government securities\n\n- **State Development Loans (SDLs):** **10%** of the notified amount is reserved for retail non-competitive bids (central G-secs and T-bills: **5%**).\n- Firsts: **Floating Rate Bonds** Sep 1995; WPI-linked **Inflation Indexed Bonds** Jun 2013.\n- **NDS-OM:** anonymous screen-based G-sec trading, introduced **Aug 2005**, operated by **CCIL** for RBI.\n- **RBI Retail Direct:** launched by **PM Narendra Modi** on **12 Nov 2021**; individuals open a free **Retail Direct Gilt (RDG) account** with RBI.\n\n**Sovereign Gold Bonds (SGBs)**\n- Issued by RBI for the Government; interest **2.5% a year**; tenor **8 years**; early exit **after the 5th year** on interest dates.\n- Redemption price = simple average of **IBJA** closing price of 999 gold for the previous **3 business days**.\n- **No new tranche since SGB 2023-24 Series IV (Feb 2024).**\n\n## 5. Capital market\n\n- **Settlement:** **T+1** is the default. Optional **T+0** began **28 Mar 2024** with **25 scrips**, later extended to the top 500.\n- **Sensex** (BSE, 30 stocks): base **1978-79 = 100**.\n- **AIF Large Value Fund** minimum cut from ₹70 crore to **₹25 crore** (Nov 2026).\n- **SCORES 2.0** (1 Apr 2024): SEBI's complaint system, aims at redressal within **21 days**.\n- FPI investment in corporate debt via RBI's new Single Access Route (4 Dec 2026): see RBI in news.\n\n**SEBI 216th Board meeting (22 Dec 2026)**\n- SME IPOs by post-issue market cap: up to **₹1,000 crore** must list on the SME platform; above **₹4,000 crore** must list on the **Main Board**; in between, either.\n- SME **minimum application** cut from ₹2 lakh to **₹1 lakh**; **minimum allottees** raised from 200 to **500**; mandatory 100% underwriting removed.\n- **AIF investor consent:** uniform **75% by value** (was two-thirds).\n- **FPI Additional Disclosure Framework removed**.\n\n**SEBI 215th Board meeting (24 Sep 2026):** new PMS and Settlement Regulations 2026; REIT/InvIT approvals at **75% of votes cast**.\n\n**IPOs in 2026:** record **₹1.97 lakh crore** through **138 IPOs**. **Jio Platforms** (listed **28 Oct 2026**, about ₹30,000 crore, all fresh issue) is **India's largest IPO ever**.\n\n## 6. Insurance\n\n**Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025**\n- Assent **20 Dec 2025**; in force **5 Feb 2026**. Amends the **Insurance Act 1938, LIC Act 1956 and IRDA Act 1999**.\n- **FDI in insurers raised from 74% to 100%**; at least **one of Chairperson, MD or CEO** must be a resident Indian.\n- Foreign reinsurer branch NOF cut from ₹5,000 crore to **₹1,000 crore**; **LIC FDI capped at 20%** (May 2026).\n\nJan Suraksha schemes (PMJJBY, PMSBY) and APY: see Budget and schemes.\n\n## 7. Pensions\n\n- **NPS:** Central Government employees from **1 Jan 2004**; all citizens since 2009.\n- **NPS exit (Dec 2025):** non-government subscribers can take **80%** as lump sum (minimum 20% annuity); full withdrawal if the corpus is up to **₹8 lakh**.\n- **Unified Pension Scheme (UPS)**, effective **1 Apr 2025**: **50% of average basic pay of the last 12 months** for **25 years** of service; minimum **₹10,000** a month after 10 years; family pension **60%**.\n- **NPS Vatsalya** (**18 Sep 2024**): NPS for **minors**, opened by parents; minimum ₹1,000 a year.\n\n## 8. Small savings rates, Oct-Dec 2026 (unchanged)\n\n| Rate (%) | Scheme |\n|---|---|\n| **8.2** | Sukanya Samriddhi (SSY), Senior Citizens Savings Scheme (SCSS) |\n| **7.7** | National Savings Certificate (NSC) |\n| **7.5** | Kisan Vikas Patra (KVP), 5-year Time Deposit |\n| **7.4** | Monthly Income Scheme (MIS) |\n| **7.1** | Public Provident Fund (PPF), 3-year TD |\n| 7.0 / 6.9 | 2-year TD / 1-year TD |\n| 6.7 | 5-year Recurring Deposit |\n| 4.0 | Post Office Savings Account |\n\nRates for Jan-Mar 2027 were not announced as of 29 Dec 2026 (due by 31 Dec): check before the exam.",
+  "mcqs": [
+    {
+      "id": "markets-regulators-001",
+      "q": "On which date did the SEBI Act, 1992 come into force, giving SEBI statutory status?",
+      "options": [
+        "12 April 1988",
+        "12 April 1992",
+        "1 April 1992",
+        "30 January 1993",
+        "30 January 1992"
+      ],
+      "answer": 4,
+      "explain": "SEBI was set up as a non-statutory body on 12 Apr 1988 and became statutory when the SEBI Act 1992 came into force on 30 Jan 1992. 12 Apr 1988 is the trap.",
+      "src": "https://www.sebi.gov.in/about-sebi.html",
+      "tag": "regulators",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-002",
+      "q": "Where is the headquarters of the Insurance Regulatory and Development Authority of India (IRDAI)?",
+      "options": [
+        "Hyderabad",
+        "New Delhi",
+        "Chennai",
+        "Mumbai",
+        "Pune"
+      ],
+      "answer": 0,
+      "explain": "IRDAI, constituted under the IRDA Act 1999, is headquartered in Hyderabad.",
+      "src": "https://business-standard.com/about/what-is-irdai",
+      "tag": "regulators",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-003",
+      "q": "Consider the following about IFSCA:\nI. It was established on 27 April 2020 under the IFSCA Act, 2019.\nII. It is headquartered at GIFT City, Gandhinagar.\nIII. Its Chairperson K. Rajaraman's tenure was extended in 2026 till October 2028.\nWhich of the above is/are correct?",
+      "options": [
+        "Only I",
+        "Only I and II",
+        "Only II and III",
+        "Only III",
+        "I, II and III"
+      ],
+      "answer": 4,
+      "explain": "All three are correct: IFSCA was set up on 27 Apr 2020, sits in GIFT City, and K. Rajaraman's tenure was extended (gazette 30 Jul 2026) till 24 Oct 2028.",
+      "src": "https://ifsca.gov.in/pages/contents/about_us",
+      "tag": "regulators",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-004",
+      "q": "Who heads the Pension Fund Regulatory and Development Authority (PFRDA) as of December 2026?",
+      "options": [
+        "Deepak Mohanty",
+        "Sivasubramanian Ramann",
+        "Ajay Seth",
+        "Supratim Bandyopadhyay",
+        "Mamta Shankar"
+      ],
+      "answer": 1,
+      "explain": "Sivasubramanian Ramann took charge as PFRDA Chairperson on 20 Jun 2025, succeeding Deepak Mohanty.",
+      "src": "https://www.pfrda.org.in/web/pfrda/about-us/history",
+      "tag": "regulators",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-005",
+      "q": "Who took charge as Chairperson of the Insolvency and Bankruptcy Board of India (IBBI) on 25 November 2026?",
+      "options": [
+        "Rahul Madan",
+        "Jayanti Prasad",
+        "Nitin Gupta",
+        "M.S. Sahoo",
+        "Ravi Mital"
+      ],
+      "answer": 0,
+      "explain": "Rahul Madan took charge on 25 Nov 2026. Ravi Mital retired in Sep 2026 and Jayanti Prasad held additional charge in between.",
+      "src": "https://www.livelawbiz.com/news-updates/rahul-madan-assumes-charge-new-chairperson-insolvency-and-bankruptcy-board-of-india-560187",
+      "tag": "regulators",
+      "level": "core"
+    },
+    {
+      "id": "markets-regulators-006",
+      "q": "In October 2026, who was appointed part-time Chairperson of the Financial Services Institutions Bureau (FSIB) for three years?",
+      "options": [
+        "Bhanu Pratap Sharma",
+        "Siddhartha Mohanty",
+        "Arijit Basu",
+        "S.C.L. Das",
+        "T.L. Alamelu"
+      ],
+      "answer": 3,
+      "explain": "S.C.L. Das (retired 1992-batch IAS) was appointed from 16 Oct 2026. Bhanu Pratap Sharma's tenure ended 30 Jun 2026; the others were named part-time members.",
+      "src": "https://indianmasterminds.com/news/fsib-appointments-2026-scl-das-chairperson-members-243369/",
+      "tag": "regulators",
+      "level": "core"
+    },
+    {
+      "id": "markets-regulators-007",
+      "q": "The Financial Stability and Development Council (FSDC) is chaired by:",
+      "options": [
+        "RBI Governor",
+        "Union Finance Minister",
+        "Chief Economic Adviser",
+        "Finance Secretary",
+        "SEBI Chairman"
+      ],
+      "answer": 1,
+      "explain": "The FSDC (notified 30 Dec 2010) is chaired by the Union Finance Minister; its sub-committee is chaired by the RBI Governor.",
+      "src": "https://ies.gov.in/arthapedia/concept/financial-stability-and-development-council",
+      "tag": "regulators",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-008",
+      "q": "NABARD was established on 12 July 1982 on the recommendation of the CRAFICARD committee. Who chaired CRAFICARD?",
+      "options": [
+        "M. Narasimham",
+        "B. Sivaraman",
+        "A.M. Khusro",
+        "R.V. Gupta",
+        "C. Rangarajan"
+      ],
+      "answer": 1,
+      "explain": "CRAFICARD, set up by RBI on 30 Mar 1979, was chaired by B. Sivaraman.",
+      "src": "https://financialservices.gov.in/nabard",
+      "tag": "regulators",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-009",
+      "q": "Match the institution with its headquarters:\n1. SIDBI  2. NHB  3. NaBFID  4. IRDAI\nA. New Delhi  B. Lucknow  C. Hyderabad  D. Mumbai",
+      "options": [
+        "1-D, 2-A, 3-B, 4-C",
+        "1-A, 2-B, 3-D, 4-C",
+        "1-B, 2-D, 3-A, 4-C",
+        "1-B, 2-A, 3-D, 4-C",
+        "1-B, 2-A, 3-C, 4-D"
+      ],
+      "answer": 3,
+      "explain": "SIDBI - Lucknow; NHB - New Delhi; NaBFID - Mumbai (BKC); IRDAI - Hyderabad.",
+      "src": "https://www.sidbi.in/about.php",
+      "tag": "regulators",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-010",
+      "q": "From which date was the regulation of Housing Finance Companies (HFCs) transferred from NHB to the RBI?",
+      "options": [
+        "1 April 2019",
+        "9 July 2019",
+        "1 April 2020",
+        "1 October 2019",
+        "9 August 2019"
+      ],
+      "answer": 4,
+      "explain": "HFC regulation, including registration, moved to RBI from 9 Aug 2019; NHB itself was set up on 9 Jul 1988.",
+      "src": "https://www.nhb.org.in/about-us/",
+      "tag": "regulators",
+      "level": "core"
+    },
+    {
+      "id": "markets-regulators-011",
+      "q": "Consider the following about NaBFID:\nI. Its Act came into effect on 19 April 2021.\nII. It began commercial operations on 29 December 2022.\nIII. Its Managing Director is Rajkiran Rai G.\nWhich of the above is/are correct?",
+      "options": [
+        "Only I",
+        "Only I and III",
+        "I, II and III",
+        "Only II",
+        "Only II and III"
+      ],
+      "answer": 2,
+      "explain": "All three are correct: NaBFID's Act took effect on 19 Apr 2021, it began business on 29 Dec 2022, and its MD is Rajkiran Rai G. (its Chairperson post has been vacant since 29 Oct 2024).",
+      "src": "https://nabfid.org/uploads/files/FinalAnnualReportFY2025-26.pdf",
+      "tag": "regulators",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-012",
+      "q": "Financial Benchmarks India Ltd (FBIL) was jointly floated by:",
+      "options": [
+        "RBI, SEBI and IBA",
+        "SBI, LIC and NABARD",
+        "CCIL, NSE and BSE",
+        "FIMMDA, FEDAI and IBA",
+        "FIMMDA, CCIL and NPCI"
+      ],
+      "answer": 3,
+      "explain": "FBIL was floated jointly by FIMMDA, FEDAI and IBA; it took over the overnight MIBOR benchmark (FBIL Overnight MIBOR) from 22 Jul 2015.",
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=9923&Mode=0",
+      "tag": "regulators",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-013",
+      "q": "In May 2025, the RBI recognised which body as a Self-Regulatory Organisation (SRO) in financial markets?",
+      "options": [
+        "FIMMDA",
+        "FEDAI",
+        "CCIL",
+        "IBA",
+        "AMFI"
+      ],
+      "answer": 0,
+      "explain": "RBI recognised FIMMDA as SRO in financial markets on 7 May 2025 under its SRO-FM framework.",
+      "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=60389",
+      "tag": "regulators",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-014",
+      "q": "CERSAI, which operates the Central Registry for security interests, was set up under which Act?",
+      "options": [
+        "Companies Act, 2013",
+        "Insolvency and Bankruptcy Code, 2016",
+        "RDDBFI Act, 1993",
+        "SARFAESI Act, 2002",
+        "Banking Regulation Act, 1949"
+      ],
+      "answer": 3,
+      "explain": "CERSAI operates the Central Registry under the SARFAESI Act 2002; it became operational on 31 Mar 2011 to prevent multiple loans against the same property.",
+      "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=6356&Mode=0",
+      "tag": "regulators",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-015",
+      "q": "Which of the following were appointed as Members of IRDAI in September 2026?",
+      "options": [
+        "Dinesh Pant and Girija Subramanian",
+        "Siddhartha Mohanty and Neena Kapur",
+        "T.L. Alamelu and Arijit Basu",
+        "Rajesh Kumar and Satish Marathe",
+        "Lavanya R Mundayur and Mini George"
+      ],
+      "answer": 0,
+      "explain": "Dinesh Pant (ex-LIC MD) and Girija Subramanian (ex-CMD, New India Assurance) were appointed IRDAI members.",
+      "src": "https://dailypioneer.com/news/govt-appoint-dinesh-pant-girija-subramanian-as-members-of-irdai",
+      "tag": "regulators",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-016",
+      "q": "Who is the Chairperson of the National Financial Reporting Authority (NFRA) as of December 2026?",
+      "options": [
+        "Ajay Bhushan Pandey",
+        "Nitin Gupta",
+        "Ravi Mital",
+        "Rahul Madan",
+        "Sanjay Malhotra"
+      ],
+      "answer": 1,
+      "explain": "Nitin Gupta, former CBDT chairman, is NFRA Chairperson; NFRA is the audit regulator set up under Section 132 of the Companies Act 2013.",
+      "src": "https://www.business-standard.com/industry/news/nfra-chair-flags-audit-gaps-says-management-assurances-not-sufficient-126121401090_1.html",
+      "tag": "regulators",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-017",
+      "q": "Under RBI's Call, Notice and Term Money Markets Directions, 2026 (30 Nov 2026), 'notice money' means funds borrowed/lent for:",
+      "options": [
+        "Overnight only",
+        "Up to 7 days",
+        "15 days to 90 days",
+        "More than 14 days up to 1 year",
+        "More than overnight up to and including 14 days"
+      ],
+      "answer": 4,
+      "explain": "Call = overnight; notice = up to and including 14 days; term = more than 14 days up to 1 year.",
+      "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
+      "tag": "money-market",
+      "level": "core"
+    },
+    {
+      "id": "markets-regulators-018",
+      "q": "Consider the following about the RBI's Call, Notice and Term Money Markets Directions, 2026:\nI. AIFIs such as EXIM Bank, NABARD and SIDBI can participate in the term money market.\nII. Non-financial companies can both borrow and lend in term money.\nIII. Transactions must be reported on NDS-CALL within 15 minutes.\nWhich of the above is/are correct?",
+      "options": [
+        "Only I",
+        "Only II and III",
+        "Only I and III",
+        "I, II and III",
+        "Only III"
+      ],
+      "answer": 2,
+      "explain": "I and III are correct: RBI's Call, Notice and Term Money Markets Directions (30 Nov 2026) let AIFIs such as EXIM Bank, NABARD, NHB, SIDBI and NaBFID into term money, and deals must be reported on NDS-CALL within 15 minutes. Companies may only lend, not borrow, so II is wrong.",
+      "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
+      "tag": "money-market",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-019",
+      "q": "Cash Management Bills (CMBs), introduced in 2010, have a tenor of:",
+      "options": [
+        "Exactly 91 days",
+        "Less than 91 days",
+        "182 days",
+        "Between 91 and 364 days",
+        "Up to 14 days only"
+      ],
+      "answer": 1,
+      "explain": "CMBs share T-bill features but are issued for less than 91 days to meet temporary cash mismatches of the Government.",
+      "src": "https://rbi.org.in/scripts/FS_FAQs.aspx?Id=79",
+      "tag": "money-market",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-020",
+      "q": "As per the RBI's Commercial Paper and NCD Directions, 2024, which of the following is correct about Commercial Paper (CP)?",
+      "options": [
+        "Minimum ₹1 lakh; tenor 7 days to 2 years",
+        "Minimum ₹5 lakh; tenor 90 days to 1 year; minimum rating A2",
+        "Minimum ₹25 lakh; tenor 15 days to 1 year",
+        "Minimum ₹5 lakh; tenor 7 days to 1 year; minimum rating A3",
+        "Only banks may issue CP"
+      ],
+      "answer": 3,
+      "explain": "CP: minimum ₹5 lakh and multiples, 7 days to 1 year, minimum credit rating A3. The 90-day minimum applies to short-term NCDs.",
+      "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12592",
+      "tag": "money-market",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-021",
+      "q": "Which of the following is NOT true about Certificates of Deposit (CDs) under RBI's 2021 Directions?",
+      "options": [
+        "They can be issued by scheduled commercial banks, RRBs and SFBs",
+        "Minimum amount is ₹5 lakh",
+        "Banks may grant loans against CDs",
+        "Tenor ranges from 7 days to 1 year",
+        "They are issued only in demat form"
+      ],
+      "answer": 2,
+      "explain": "Banks cannot grant loans against CDs. Buyback is allowed after 7 days; all other options are correct.",
+      "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12108",
+      "tag": "money-market",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-022",
+      "q": "In the Tri-party Repo (TREPS) market, which entity acts as both the central counterparty and the Triparty Repo Agent?",
+      "options": [
+        "RBI",
+        "NSDL",
+        "CCIL",
+        "NPCI",
+        "FIMMDA"
+      ],
+      "answer": 2,
+      "explain": "CCIL is the CCP for all TREPS trades and also the Triparty Repo Agent.",
+      "src": "https://www.ccilindia.com/triparty-repo",
+      "tag": "money-market",
+      "level": "core"
+    },
+    {
+      "id": "markets-regulators-023",
+      "q": "What share of the notified amount in State Development Loan (SDL) auctions is reserved for retail investors under non-competitive bidding?",
+      "options": [
+        "2%",
+        "5%",
+        "20%",
+        "15%",
+        "10%"
+      ],
+      "answer": 4,
+      "explain": "10% of the notified amount is reserved for retail non-competitive bids in SDLs; for central G-secs and T-bills the cap is 5%.",
+      "src": "https://rbi.org.in/scripts/FS_FAQs.aspx?Id=79",
+      "tag": "g-secs",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-024",
+      "q": "The NDS-OM, the anonymous screen-based trading platform for government securities, was introduced in August 2005 and is operated by:",
+      "options": [
+        "NSE",
+        "BSE",
+        "CCIL on behalf of RBI",
+        "NSDL",
+        "Clearcorp for SEBI"
+      ],
+      "answer": 2,
+      "explain": "NDS-OM was introduced in Aug 2005 and is operated by CCIL on behalf of the RBI.",
+      "src": "https://rbi.org.in/scripts/FS_FAQs.aspx?Id=79",
+      "tag": "g-secs",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-025",
+      "q": "Match the instrument with its first issue in India:\n1. Floating Rate Bonds  2. WPI-linked Inflation Indexed Bonds  3. Capital Indexed Bonds\nA. December 1997  B. September 1995  C. June 2013",
+      "options": [
+        "1-A, 2-B, 3-C",
+        "1-A, 2-C, 3-B",
+        "1-C, 2-B, 3-A",
+        "1-B, 2-A, 3-C",
+        "1-B, 2-C, 3-A"
+      ],
+      "answer": 4,
+      "explain": "FRBs Sep 1995; Capital Indexed Bonds Dec 1997; WPI-linked IIBs Jun 2013 (RBI G-sec primer).",
+      "src": "https://rbi.org.in/scripts/FS_FAQs.aspx?Id=79",
+      "tag": "g-secs",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-026",
+      "q": "The RBI Retail Direct scheme, which lets individuals open a Retail Direct Gilt account with the RBI, was launched by the Prime Minister on:",
+      "options": [
+        "1 April 2021",
+        "15 August 2021",
+        "1 January 2022",
+        "12 November 2021",
+        "5 February 2021"
+      ],
+      "answer": 3,
+      "explain": "PM Narendra Modi launched RBI Retail Direct on 12 Nov 2021; no fees are charged under the scheme.",
+      "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=52548",
+      "tag": "g-secs",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-027",
+      "q": "How is the premature redemption price of a Sovereign Gold Bond (SGB) fixed?",
+      "options": [
+        "Closing price of gold on MCX on the redemption date",
+        "Average of RBI's reference gold rate for the previous month",
+        "Weighted average of LBMA prices for the previous week",
+        "Simple average of IBJA closing prices of 999-purity gold for the previous 3 business days",
+        "Issue price plus 2.5% per year"
+      ],
+      "answer": 3,
+      "explain": "RBI uses the simple average of IBJA's closing price of 999 gold for the 3 business days before redemption; e.g. ₹12,612 for SGB 2021-22 Series I on 25 Nov 2026.",
+      "src": "https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=64030",
+      "tag": "g-secs",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-028",
+      "q": "Consider the following about Sovereign Gold Bonds (SGBs):\nI. They carry interest of 2.5% per annum.\nII. Premature redemption is allowed after the 5th year on interest payment dates.\nIII. The last tranche issued was SGB 2023-24 Series IV in February 2024.\nWhich of the above is/are correct?",
+      "options": [
+        "Only I",
+        "I, II and III",
+        "Only II and III",
+        "Only I and III",
+        "Only I and II"
+      ],
+      "answer": 1,
+      "explain": "All are correct. No new SGB tranche has been issued since SGB 2023-24 Series IV (12-16 Feb 2024, ₹6,263/gram).",
+      "src": "https://www.business-standard.com/markets/capital-market-news/sovereign-gold-bond-scheme-2023-24-series-iv-open-for-subscription-from-12th-16th-february-fixed-at-rs-6-263-gm-rbi-124021200199_1.html",
+      "tag": "g-secs",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-029",
+      "q": "At its 216th Board meeting (22 Dec 2026), SEBI changed the minimum application size in SME IPOs to:",
+      "options": [
+        "₹1 lakh",
+        "₹50,000",
+        "₹2 lakh",
+        "₹4 lakh",
+        "₹25,000"
+      ],
+      "answer": 0,
+      "explain": "Minimum application value cut from ₹2 lakh to ₹1 lakh (four lots of ₹25,000).",
+      "src": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797943932566.pdf",
+      "tag": "sebi-2026",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-030",
+      "q": "Under SEBI's revised SME IPO framework (22 Dec 2026), an issuer must list on the Main Board if its post-issue market capitalisation exceeds:",
+      "options": [
+        "₹500 crore",
+        "₹1,000 crore",
+        "₹4,000 crore",
+        "₹2,500 crore",
+        "₹5,000 crore"
+      ],
+      "answer": 2,
+      "explain": "Up to ₹1,000 crore: SME platform; ₹1,000-4,000 crore: either platform; above ₹4,000 crore: Main Board.",
+      "src": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797943932566.pdf",
+      "tag": "sebi-2026",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-031",
+      "q": "Consider the following decisions of SEBI's 216th Board meeting:\nI. Minimum number of allottees in SME IPOs raised from 200 to 500.\nII. Mandatory 100% underwriting for SME IPOs retained.\nIII. A uniform investor consent threshold of 75% by value for AIFs.\nWhich of the above is/are correct?",
+      "options": [
+        "Only I",
+        "Only I and III",
+        "Only II and III",
+        "I, II and III",
+        "Only III"
+      ],
+      "answer": 1,
+      "explain": "I and III are correct: SEBI raised minimum SME IPO allottees from 200 to 500 and set a uniform AIF consent threshold of 75% by value. Mandatory 100% underwriting was removed (replaced by a 90% minimum subscription), so II is wrong.",
+      "src": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797943932566.pdf",
+      "tag": "sebi-2026",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-032",
+      "q": "SEBI's Additional Disclosure Framework (ADF) for FPIs, removed in December 2026, earlier applied to FPIs holding Indian equity AUM above:",
+      "options": [
+        "₹50,000 crore",
+        "₹25,000 crore",
+        "₹10,000 crore",
+        "₹1 lakh crore",
+        "₹5,000 crore"
+      ],
+      "answer": 0,
+      "explain": "ADF (2023) triggers were >50% of Indian equity AUM in one corporate group or >₹50,000 crore equity AUM.",
+      "src": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797943932566.pdf",
+      "tag": "sebi-2026",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-033",
+      "q": "As per SEBI's December 2026 MII governance changes, the maximum age of a Public Interest Director (PID) on a Market Infrastructure Institution was reduced from 75 years to:",
+      "options": [
+        "65 years",
+        "68 years",
+        "62 years",
+        "72 years",
+        "70 years"
+      ],
+      "answer": 4,
+      "explain": "PID age limit cut from 75 to 70 and maximum terms from three to two; ED age limit set at 65 (the trap).",
+      "src": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797943932566.pdf",
+      "tag": "sebi-2026",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-034",
+      "q": "At its 215th Board meeting (24 Sep 2026), SEBI set the approval threshold for certain REIT/InvIT matters at:",
+      "options": [
+        "51% of votes cast",
+        "75% of votes cast",
+        "66.67% of votes cast",
+        "60% of votes cast",
+        "90% of votes cast"
+      ],
+      "answer": 1,
+      "explain": "At its 215th meeting (24 Sep 2026) SEBI set REIT/InvIT approvals at 75% of votes cast and also allowed depository receipts on REIT/InvIT units, starting in IFSC.",
+      "src": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2026/1790259036651.pdf",
+      "tag": "sebi-2026",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-035",
+      "q": "The minimum investment for a Large Value Fund (LVF) for accredited investors under AIF rules was cut from ₹70 crore to:",
+      "options": [
+        "₹10 crore",
+        "₹20 crore",
+        "₹25 crore",
+        "₹50 crore",
+        "₹5 crore"
+      ],
+      "answer": 2,
+      "explain": "SEBI's chairman said on 20 Nov 2026 that the LVF minimum was reduced from ₹70 crore to ₹25 crore.",
+      "src": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795162430284.pdf",
+      "tag": "sebi-2026",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-036",
+      "q": "SEBI's beta version of optional T+0 (same-day) settlement began on 28 March 2024 with how many scrips?",
+      "options": [
+        "25",
+        "10",
+        "50",
+        "100",
+        "500"
+      ],
+      "answer": 0,
+      "explain": "T+0 started with 25 scrips on an optional basis alongside T+1; it was later extended to the top 500 scrips.",
+      "src": "https://www.businesstoday.in/markets/top-story/story/sebi-go-ahead-for-same-day-settlement-on-select-stocks-from-march-28-422434-2024-03-21",
+      "tag": "capital-market",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-037",
+      "q": "SCORES 2.0, SEBI's upgraded investor complaint redress system launched on 1 April 2024, aims to resolve complaints within:",
+      "options": [
+        "7 days",
+        "15 days",
+        "21 days",
+        "30 days",
+        "45 days"
+      ],
+      "answer": 2,
+      "explain": "SCORES 2.0 targets redressal within 21 days.",
+      "src": "https://www.sebi.gov.in/media-and-notifications/press-releases/apr-2024/scores-2-0-new-technology-to-strengthen-sebi-complaint-redressal-system-for-investors_82618.html",
+      "tag": "capital-market",
+      "level": "core"
+    },
+    {
+      "id": "markets-regulators-038",
+      "q": "The BSE Sensex has which base year and base value?",
+      "options": [
+        "1983-84 = 100",
+        "1995 = 1000",
+        "1980-81 = 1000",
+        "1978-79 = 100",
+        "1978-79 = 1000"
+      ],
+      "answer": 3,
+      "explain": "Sensex base is 1978-79 = 100. BSE 100 uses 1983-84 = 100 (a common trap).",
+      "src": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=15220",
+      "tag": "capital-market",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-039",
+      "q": "Which company's IPO, listed on 28 October 2026, became the largest IPO in India's history?",
+      "options": [
+        "National Stock Exchange",
+        "Hyundai Motor India",
+        "Jio Platforms",
+        "LIC",
+        "Tata Capital"
+      ],
+      "answer": 2,
+      "explain": "Jio Platforms' about ₹30,000 crore all-fresh-issue IPO listed on 28 Oct 2026 as India's largest ever; NSE's ₹22,562 crore OFS was the second largest of 2026.",
+      "src": "https://upstox.com/news/market-news/ipo/jio-platforms-ipo-listing-date-time-key-things-retail-investors-should-know-before-debut-on-nse-bse/article-202427/",
+      "tag": "ipo-2026",
+      "level": "core"
+    },
+    {
+      "id": "markets-regulators-040",
+      "q": "Consider the following about the National Stock Exchange (NSE) IPO of September 2026:\nI. It was entirely an Offer for Sale (OFS).\nII. The issue size was about ₹22,562 crore.\nIII. It was the largest IPO of 2026.\nWhich of the above is/are correct?",
+      "options": [
+        "Only I and II",
+        "Only I",
+        "Only II and III",
+        "I, II and III",
+        "Only III"
+      ],
+      "answer": 0,
+      "explain": "I and II are correct: the NSE IPO (Sep 2026) was entirely an offer for sale of about ₹22,562 crore. It was the second-largest IPO of 2026; the largest (and India's largest ever) was Jio Platforms.",
+      "src": "https://www.kotakneo.com/ipo/nse-ipo/",
+      "tag": "ipo-2026",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-042",
+      "q": "Consider the following about the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025:\nI. It raised the FDI limit in insurance companies from 74% to 100%.\nII. It amends the Insurance Act 1938, the LIC Act 1956 and the IRDA Act 1999.\nIII. It came into force on 5 February 2026.\nWhich of the above is/are correct?",
+      "options": [
+        "Only I",
+        "Only I and II",
+        "Only II and III",
+        "I, II and III",
+        "Only I and III"
+      ],
+      "answer": 3,
+      "explain": "All three are correct. Parliament passed it on 17 Dec 2025, assent came on 20 Dec 2025 and it took effect on 5 Feb 2026.",
+      "src": "https://www.skadden.com/insights/publications/2026/02/indias-landmark-insurance-sector-reforms",
+      "tag": "insurance",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-043",
+      "q": "The Sabka Bima Sabki Raksha Act cut the Net Owned Fund requirement for foreign reinsurer branches from ₹5,000 crore to:",
+      "options": [
+        "₹500 crore",
+        "₹1,000 crore",
+        "₹2,000 crore",
+        "₹2,500 crore",
+        "₹100 crore"
+      ],
+      "answer": 1,
+      "explain": "NOF for foreign reinsurance branches was cut from ₹5,000 crore to ₹1,000 crore.",
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2206011",
+      "tag": "insurance",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-044",
+      "q": "Under the FEMA (Non-debt Instruments) rules amended in May 2026 to allow 100% FDI in insurance, the foreign investment cap for LIC is:",
+      "options": [
+        "0%",
+        "10%",
+        "74%",
+        "49%",
+        "20%"
+      ],
+      "answer": 4,
+      "explain": "100% FDI is allowed under the automatic route in insurers and intermediaries, but LIC is capped at 20%.",
+      "src": "https://www.deccanherald.com/business/centre-notifies-100-fdi-in-insurance-companies-3988594",
+      "tag": "insurance",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-045",
+      "q": "For an Indian insurer with foreign investment, the 2025 insurance law amendments require that:",
+      "options": [
+        "A majority of directors be resident Indians",
+        "Foreign investors hold no board seats",
+        "All key managerial persons be resident Indians",
+        "The CEO be nominated by IRDAI",
+        "At least one of Chairperson, MD or CEO be a resident Indian citizen"
+      ],
+      "answer": 4,
+      "explain": "The earlier majority-resident-Indian rule was replaced by a requirement that at least one of Chairperson, MD or CEO be a resident Indian citizen.",
+      "src": "https://www.deccanherald.com/business/centre-notifies-100-fdi-in-insurance-companies-3988594",
+      "tag": "insurance",
+      "level": "extra"
+    },
+    {
+      "id": "markets-regulators-046",
+      "q": "Under the Unified Pension Scheme (UPS), effective 1 April 2025, the assured pension for 25 years of qualifying service is:",
+      "options": [
+        "40% of average basic pay of the last 10 months",
+        "60% of average basic pay of the last 12 months",
+        "50% of last basic pay drawn",
+        "50% of average basic pay of the last 12 months",
+        "₹10,000 per month flat"
+      ],
+      "answer": 3,
+      "explain": "UPS gives 50% of the average basic pay of the last 12 months for 25 years' service; minimum ₹10,000 after 10 years; family pension 60%.",
+      "src": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-unified-pension-scheme/",
+      "tag": "pensions",
+      "level": "core"
+    },
+    {
+      "id": "markets-regulators-047",
+      "q": "Under PFRDA's NPS exit rule changes of December 2025, a non-government NPS subscriber with a corpus above ₹12 lakh can withdraw up to what share of the corpus as a lump sum at normal exit?",
+      "options": [
+        "40%",
+        "80%",
+        "60%",
+        "50%",
+        "100%"
+      ],
+      "answer": 1,
+      "explain": "Lump sum rose from 60% to 80%, with at least 20% in annuity. 100% is the trap: full withdrawal applies only when the corpus is up to ₹8 lakh.",
+      "src": "https://www.business-standard.com/finance/personal-finance/pfrda-allows-financial-assistance-against-nps-corpus-under-exit-rule-tweaks-125121601190_1.html",
+      "tag": "pensions",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-048",
+      "q": "What was the interest rate on the Sukanya Samriddhi Yojana and Senior Citizens Savings Scheme for the October-December 2026 quarter?",
+      "options": [
+        "8.2%",
+        "7.7%",
+        "8.0%",
+        "7.1%",
+        "7.5%"
+      ],
+      "answer": 0,
+      "explain": "Both SSY and SCSS were at 8.2% for Oct-Dec 2026 (unchanged). PPF was 7.1% and NSC 7.7%.",
+      "src": "https://www.angelone.in/news/personal-finance/finance-minister-announces-small-savings-interest-rates-for-october-december-2026-quarter",
+      "tag": "small-savings",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "markets-regulators-049",
+      "q": "Match the small savings scheme with its interest rate for October-December 2026:\n1. PPF  2. NSC  3. KVP  4. Monthly Income Scheme\nA. 7.7%  B. 7.4%  C. 7.1%  D. 7.5%",
+      "options": [
+        "1-D, 2-A, 3-C, 4-B",
+        "1-A, 2-C, 3-D, 4-B",
+        "1-C, 2-D, 3-A, 4-B",
+        "1-C, 2-A, 3-B, 4-D",
+        "1-C, 2-A, 3-D, 4-B"
+      ],
+      "answer": 4,
+      "explain": "PPF 7.1%, NSC 7.7%, KVP 7.5%, MIS 7.4% (Q3 FY2026-27).",
+      "src": "https://www.angelone.in/news/personal-finance/finance-minister-announces-small-savings-interest-rates-for-october-december-2026-quarter",
+      "tag": "small-savings",
+      "level": "core"
+    },
+    {
+      "id": "markets-regulators-050",
+      "q": "NPS Vatsalya, launched by Finance Minister Nirmala Sitharaman on 18 September 2024, is a pension account meant for:",
+      "options": [
+        "Minors, opened by parents/guardians",
+        "Unorganised sector workers aged 18-40",
+        "Central Government employees joining after 2025",
+        "Senior citizens above 60",
+        "Gig and platform workers"
+      ],
+      "answer": 0,
+      "explain": "NPS Vatsalya is the NPS for minors, opened by parents or guardians with a minimum contribution of ₹1,000 a year. APY is for 18-40-year-olds.",
+      "src": "https://www.newsonair.gov.in/fm-nirmala-sitharaman-launches-nps-vatsalya-scheme",
+      "tag": "pensions",
+      "level": "extra"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SEBI - About SEBI",
+      "url": "https://www.sebi.gov.in/about-sebi.html"
+    },
+    {
+      "title": "SEBI PR 85/2026 - 216th Board meeting",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797943932566.pdf"
+    },
+    {
+      "title": "SEBI - 215th Board meeting decisions",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2026/1790259036651.pdf"
+    },
+    {
+      "title": "SEBI Chairman speech, 20 Nov 2026",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795162430284.pdf"
+    },
+    {
+      "title": "RBI - Call, Notice and Term Money Markets Directions 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0"
+    },
+    {
+      "title": "RBI - Government Securities Market in India: A Primer",
+      "url": "https://rbi.org.in/scripts/FS_FAQs.aspx?Id=79"
+    },
+    {
+      "title": "RBI - CP and NCD Directions 2024",
+      "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12592"
+    },
+    {
+      "title": "RBI - CD Directions 2021",
+      "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12108"
+    },
+    {
+      "title": "RBI - Retail Direct press release",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=52548"
+    },
+    {
+      "title": "RBI - SGB premature redemption, 23 Nov 2026",
+      "url": "https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=64030"
+    },
+    {
+      "title": "RBI - Recognition of FIMMDA as SRO",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=60389"
+    },
+    {
+      "title": "RBI - FBIL benchmark administrator",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=9923&Mode=0"
+    },
+    {
+      "title": "RBI - CERSAI circular",
+      "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=6356&Mode=0"
+    },
+    {
+      "title": "RBI - Statements on Developmental and Regulatory Policies, 4 Dec 2026",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64118"
+    },
+    {
+      "title": "CCIL - Milestones",
+      "url": "https://www.ccilindia.com/documents/d/ccil/Milestones%20Annual-pdf"
+    },
+    {
+      "title": "CCIL - Triparty Repo",
+      "url": "https://www.ccilindia.com/triparty-repo"
+    },
+    {
+      "title": "PIB - Insurance Laws Amendment Bill passed",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2206011"
+    },
+    {
+      "title": "Skadden - India insurance reforms",
+      "url": "https://www.skadden.com/insights/publications/2026/02/indias-landmark-insurance-sector-reforms"
+    },
+    {
+      "title": "Deccan Herald - 100% FDI in insurance notified",
+      "url": "https://www.deccanherald.com/business/centre-notifies-100-fdi-in-insurance-companies-3988594"
+    },
+    {
+      "title": "PMO - Cabinet approves UPS",
+      "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-unified-pension-scheme/"
+    },
+    {
+      "title": "PIB - UPS rules",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2163608"
+    },
+    {
+      "title": "Business Standard - NPS exit rules",
+      "url": "https://www.business-standard.com/finance/personal-finance/pfrda-allows-financial-assistance-against-nps-corpus-under-exit-rule-tweaks-125121601190_1.html"
+    },
+    {
+      "title": "PFRDA - History",
+      "url": "https://www.pfrda.org.in/web/pfrda/about-us/history"
+    },
+    {
+      "title": "IFSCA - About us",
+      "url": "https://ifsca.gov.in/pages/contents/about_us"
+    },
+    {
+      "title": "Arthapedia (IES) - FSDC",
+      "url": "https://ies.gov.in/arthapedia/concept/financial-stability-and-development-council"
+    },
+    {
+      "title": "NABARD - Chairman profile",
+      "url": "https://www.nabard.org/profile.aspx?Id=1395&cId=9"
+    },
+    {
+      "title": "DFS - NABARD",
+      "url": "https://financialservices.gov.in/nabard"
+    },
+    {
+      "title": "NHB - About us",
+      "url": "https://www.nhb.org.in/about-us/"
+    },
+    {
+      "title": "SIDBI - About",
+      "url": "https://www.sidbi.in/about.php"
+    },
+    {
+      "title": "NaBFID Annual Report FY2025-26",
+      "url": "https://nabfid.org/uploads/files/FinalAnnualReportFY2025-26.pdf"
+    },
+    {
+      "title": "LiveLaw - Rahul Madan IBBI",
+      "url": "https://www.livelawbiz.com/news-updates/rahul-madan-assumes-charge-new-chairperson-insolvency-and-bankruptcy-board-of-india-560187"
+    },
+    {
+      "title": "Business Standard - NFRA chair",
+      "url": "https://www.business-standard.com/industry/news/nfra-chair-flags-audit-gaps-says-management-assurances-not-sufficient-126121401090_1.html"
+    },
+    {
+      "title": "Indian Masterminds - FSIB appointments",
+      "url": "https://indianmasterminds.com/news/fsib-appointments-2026-scl-das-chairperson-members-243369/"
+    },
+    {
+      "title": "Angel One - small savings Oct-Dec 2026",
+      "url": "https://www.angelone.in/news/personal-finance/finance-minister-announces-small-savings-interest-rates-for-october-december-2026-quarter"
+    },
+    {
+      "title": "Angel One - IPO record 2026",
+      "url": "https://www.angelone.in/news/ipos/india-s-ipo-market-breaks-records-in-2026-raising-1-97-lakh-crore"
+    },
+    {
+      "title": "Upstox - Jio Platforms listing",
+      "url": "https://upstox.com/news/market-news/ipo/jio-platforms-ipo-listing-date-time-key-things-retail-investors-should-know-before-debut-on-nse-bse/article-202427/"
+    },
+    {
+      "title": "Kotak Neo - NSE IPO",
+      "url": "https://www.kotakneo.com/ipo/nse-ipo/"
+    },
+    {
+      "title": "Business Standard - SGB 2023-24 Series IV",
+      "url": "https://www.business-standard.com/markets/capital-market-news/sovereign-gold-bond-scheme-2023-24-series-iv-open-for-subscription-from-12th-16th-february-fixed-at-rs-6-263-gm-rbi-124021200199_1.html"
+    },
+    {
+      "title": "RBI - Index numbers of share prices",
+      "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=15220"
+    }
+  ]
+}

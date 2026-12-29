@@ -1,0 +1,81 @@
+import { buildTopics, groupTopics, isCore, maxAsOf, normalisePatterns, unwrapModule } from './content';
+import { countWords, readingMinutes } from './lib/reading';
+import type { Patterns, QuizItem, Repeat, Topic } from './types';
+
+// Every JSON file directly in ./content is a topic (the glob is not recursive, so content/meta/* is excluded).
+const modules = import.meta.glob('../content/*.json', { eager: true });
+// Optional "Most asked" data from past papers.
+const metaModules = import.meta.glob('../content/meta/patterns.json', { eager: true });
+
+export const TOPICS: Topic[] = buildTopics(modules);
+export const GROUPS = groupTopics(TOPICS);
+export const CONTENT_AS_OF = maxAsOf(TOPICS);
+export const TOPIC_BY_ID = new Map(TOPICS.map((t) => [t.id, t]));
+
+export const PATTERNS: Patterns | null = (() => {
+  const first = Object.values(metaModules)[0];
+  return first === undefined ? null : normalisePatterns(unwrapModule(first));
+})();
+
+/** Repeated themes per topic id, in rank order. */
+export const REPEATS_BY_TOPIC: Map<string, Repeat[]> = (() => {
+  const m = new Map<string, Repeat[]>();
+  for (const r of PATTERNS?.repeats ?? []) {
+    if (!r.topic) continue;
+    if (!m.has(r.topic)) m.set(r.topic, []);
+    m.get(r.topic)!.push(r);
+  }
+  return m;
+})();
+
+export const ALL_ITEMS: QuizItem[] = TOPICS.flatMap((t) =>
+  t.mcqs.map((mcq) => ({ topicId: t.id, topicTitle: t.title, mcq })),
+);
+export const ITEM_BY_ID = new Map(ALL_ITEMS.map((i) => [i.mcq.id, i]));
+
+export interface TopicLoad {
+  notesWords: number;
+  notesMin: number;
+  kpWords: number;
+  kpMin: number;
+  core: number;
+  extra: number;
+}
+
+export function topicLoad(t: Topic): TopicLoad {
+  const notesWords = countWords(t.notes);
+  const kpWords = t.keyPoints.reduce((n, k) => n + countWords(k), 0);
+  const core = t.mcqs.filter(isCore).length;
+  return {
+    notesWords,
+    notesMin: readingMinutes(notesWords),
+    kpWords,
+    kpMin: readingMinutes(kpWords),
+    core,
+    extra: t.mcqs.length - core,
+  };
+}
+
+export const LOAD_BY_TOPIC = new Map(TOPICS.map((t) => [t.id, topicLoad(t)]));
+
+export const TOTALS = (() => {
+  let notesWords = 0;
+  let kpWords = 0;
+  let core = 0;
+  let extra = 0;
+  for (const l of LOAD_BY_TOPIC.values()) {
+    notesWords += l.notesWords;
+    kpWords += l.kpWords;
+    core += l.core;
+    extra += l.extra;
+  }
+  return {
+    notesWords,
+    kpWords,
+    notesMin: readingMinutes(notesWords),
+    kpMin: readingMinutes(kpWords),
+    core,
+    extra,
+    keyPoints: TOPICS.reduce((n, t) => n + t.keyPoints.length, 0),
+  };
+})();

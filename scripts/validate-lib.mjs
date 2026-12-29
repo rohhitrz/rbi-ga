@@ -1,0 +1,178 @@
+// Shared content validation, used by scripts/validate.mjs and the unit tests.
+// Plain JS so it runs in Node without a build step.
+
+export const GROUPS = ['RBI & Banking', 'Economy & Finance', 'Current Affairs', 'Static GK'];
+
+const isStr = (v) => typeof v === 'string' && v.trim().length > 0;
+const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+/**
+ * Validate one topic object.
+ * @param {unknown} t parsed JSON
+ * @param {string} [fileName] e.g. "payments.json"
+ * @returns {{ errors: string[], warnings: string[] }}
+ */
+export function validateTopic(t, fileName = '') {
+  const errors = [];
+  const warnings = [];
+  if (!t || typeof t !== 'object' || Array.isArray(t)) {
+    return { errors: ['file is not a JSON object'], warnings };
+  }
+  for (const f of ['id', 'title', 'group', 'asOf', 'blurb', 'notes']) {
+    if (!isStr(t[f])) errors.push(`missing or empty "${f}"`);
+  }
+  if (isStr(t.id) && fileName && fileName.replace(/\.json$/, '') !== t.id) {
+    warnings.push(`id "${t.id}" does not match file name "${fileName}"`);
+  }
+  if (isStr(t.group) && !GROUPS.includes(t.group)) {
+    warnings.push(`group "${t.group}" is not one of: ${GROUPS.join(' | ')}`);
+  }
+  if (isStr(t.asOf) && !DATE_RE.test(t.asOf)) errors.push(`asOf "${t.asOf}" is not YYYY-MM-DD`);
+
+  if (!Array.isArray(t.keyPoints) || t.keyPoints.length === 0) {
+    errors.push('keyPoints must be a non-empty array');
+  } else {
+    t.keyPoints.forEach((k, i) => {
+      if (!isStr(k)) errors.push(`keyPoints[${i}] is empty or not a string`);
+    });
+  }
+
+  if (!Array.isArray(t.mcqs)) {
+    errors.push('mcqs must be an array');
+  } else {
+    if (t.mcqs.length === 0) warnings.push('no MCQs');
+    else if (t.mcqs.length && t.mcqs.every((m) => m && m.level === undefined)) {
+      warnings.push('no MCQ has a "level"; all count as core (must-do)');
+    } else if (t.mcqs.length && !t.mcqs.some((m) => m && m.level !== 'extra')) {
+      warnings.push('every MCQ is "extra"; the topic has no must-do questions');
+    }
+    t.mcqs.forEach((m, i) => {
+      const where = `mcqs[${i}]${m && isStr(m.id) ? ` (${m.id})` : ''}`;
+      if (!m || typeof m !== 'object') {
+        errors.push(`${where} is not an object`);
+        return;
+      }
+      if (!isStr(m.id)) errors.push(`${where}: missing id`);
+      if (!isStr(m.q)) errors.push(`${where}: missing question "q"`);
+      if (!Array.isArray(m.options) || m.options.length !== 5) {
+        errors.push(`${where}: must have exactly 5 options`);
+      } else {
+        m.options.forEach((o, j) => {
+          if (!isStr(o)) errors.push(`${where}: option ${j} is empty`);
+        });
+        const norm = m.options.map((o) => String(o).trim().toLowerCase());
+        if (new Set(norm).size !== norm.length) errors.push(`${where}: duplicate options`);
+      }
+      if (!Number.isInteger(m.answer) || m.answer < 0 || m.answer > 4) {
+        errors.push(`${where}: answer must be an integer 0..4`);
+      }
+      if (!isStr(m.explain)) errors.push(`${where}: empty "explain"`);
+      if (m.src !== undefined && m.src !== '' && !/^https?:\/\//.test(String(m.src))) {
+        warnings.push(`${where}: src is not an http(s) URL`);
+      }
+      if (m.level !== undefined && m.level !== 'core' && m.level !== 'extra') {
+        errors.push(`${where}: level must be "core" or "extra"`);
+      }
+      if (m.often !== undefined && typeof m.often !== 'boolean') errors.push(`${where}: often must be true or false`);
+      if (!isStr(m.src)) warnings.push(`${where}: no src`);
+      if (!isStr(m.tag)) warnings.push(`${where}: no tag`);
+    });
+  }
+
+  if (t.sources !== undefined) {
+    if (!Array.isArray(t.sources)) errors.push('sources must be an array');
+    else
+      t.sources.forEach((s, i) => {
+        if (!s || !isStr(s.title) || !isStr(s.url)) errors.push(`sources[${i}] needs title and url`);
+        else if (!/^https?:\/\//.test(s.url)) warnings.push(`sources[${i}] url is not http(s)`);
+      });
+  } else {
+    warnings.push('no sources array');
+  }
+  return { errors, warnings };
+}
+
+/**
+ * Validate many files together (adds cross-file checks: unique topic ids and MCQ ids).
+ * @param {{ file: string, data?: unknown, parseError?: string }[]} entries
+ */
+export function validateAll(entries) {
+  const results = [];
+  const mcqSeen = new Map();
+  const topicSeen = new Map();
+  for (const e of entries) {
+    if (e.parseError) {
+      results.push({ file: e.file, data: null, errors: [`invalid JSON: ${e.parseError}`], warnings: [] });
+      continue;
+    }
+    const r = validateTopic(e.data, e.file);
+    const d = /** @type {any} */ (e.data);
+    if (d && isStr(d.id)) {
+      if (topicSeen.has(d.id)) r.errors.push(`topic id "${d.id}" also used in ${topicSeen.get(d.id)}`);
+      else topicSeen.set(d.id, e.file);
+    }
+    if (d && Array.isArray(d.mcqs)) {
+      for (const m of d.mcqs) {
+        if (!m || !isStr(m.id)) continue;
+        if (mcqSeen.has(m.id)) r.errors.push(`duplicate MCQ id "${m.id}" (also in ${mcqSeen.get(m.id)})`);
+        else mcqSeen.set(m.id, e.file);
+      }
+    }
+    results.push({ file: e.file, data: e.data, ...r });
+  }
+  const errorCount = results.reduce((n, r) => n + r.errors.length, 0);
+  const warningCount = results.reduce((n, r) => n + r.warnings.length, 0);
+  return { results, errorCount, warningCount, ok: errorCount === 0 };
+}
+
+export const REPEAT_KINDS = ['static', 'update'];
+
+/**
+ * Validate content/meta/patterns.json ("Most asked" page).
+ * @param {unknown} p parsed JSON
+ * @param {string[]} [topicIds] known topic ids, to check each repeat's topic
+ * @returns {{ errors: string[], warnings: string[] }}
+ */
+export function validatePatterns(p, topicIds = []) {
+  const errors = [];
+  const warnings = [];
+  if (!p || typeof p !== 'object' || Array.isArray(p)) {
+    return { errors: ['patterns.json is not a JSON object'], warnings };
+  }
+  if (!isStr(p.asOf)) warnings.push('missing "asOf"');
+  else if (!DATE_RE.test(p.asOf)) errors.push(`asOf "${p.asOf}" is not YYYY-MM-DD`);
+  if (p.intro !== undefined && typeof p.intro !== 'string') errors.push('"intro" must be a string');
+  if (p.notes !== undefined && typeof p.notes !== 'string') errors.push('"notes" must be a string (markdown)');
+  if (!isStr(p.intro)) warnings.push('empty "intro"');
+  if (!Array.isArray(p.repeats)) {
+    errors.push('"repeats" must be an array');
+  } else {
+    if (p.repeats.length === 0) warnings.push('no repeats');
+    const ranks = new Map();
+    p.repeats.forEach((r, i) => {
+      const where = `repeats[${i}]${r && isStr(r.theme) ? ` (${r.theme})` : ''}`;
+      if (!r || typeof r !== 'object' || Array.isArray(r)) {
+        errors.push(`${where} is not an object`);
+        return;
+      }
+      if (!isStr(r.theme)) errors.push(`${where}: missing "theme"`);
+      if (!isStr(r.detail)) warnings.push(`${where}: empty "detail"`);
+      if (!REPEAT_KINDS.includes(r.kind)) errors.push(`${where}: kind must be "static" or "update"`);
+      if (!isStr(r.topic)) errors.push(`${where}: missing "topic"`);
+      else if (topicIds.length && !topicIds.includes(r.topic)) warnings.push(`${where}: topic "${r.topic}" is not a known topic id`);
+      if (!(isStr(r.seen) || typeof r.seen === 'number')) warnings.push(`${where}: empty "seen"`);
+      if (typeof r.rank !== 'number' || !Number.isFinite(r.rank)) errors.push(`${where}: rank must be a number`);
+      else if (ranks.has(r.rank)) warnings.push(`${where}: rank ${r.rank} also used by repeats[${ranks.get(r.rank)}]`);
+      else ranks.set(r.rank, i);
+    });
+  }
+  if (p.sources !== undefined) {
+    if (!Array.isArray(p.sources)) errors.push('"sources" must be an array');
+    else
+      p.sources.forEach((s, i) => {
+        if (!s || !isStr(s.title) || !isStr(s.url)) errors.push(`sources[${i}] needs title and url`);
+        else if (!/^https?:\/\//.test(s.url)) warnings.push(`sources[${i}] url is not http(s)`);
+      });
+  }
+  return { errors, warnings };
+}

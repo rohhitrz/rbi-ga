@@ -1,0 +1,936 @@
+{
+  "id": "banking-regulation",
+  "title": "Banking Structure & Regulation",
+  "group": "RBI & Banking",
+  "asOf": "2026-12-29",
+  "blurb": "The rules of Indian banking: bank types and counts, licensing, Basel III, NPAs/ECL, PCA, PSL, deposit insurance, customer protection, NBFCs, recovery laws and 2025-26 legal changes. These exact limits are the most-asked RBI-paper facts.",
+  "keyPoints": [
+    "**124 commercial banks** (Mar 2026): **12 PSBs**, 21 private, **44 foreign**, **28 RRBs**, 11 SFBs, **6 Payments Banks** (5 after Paytm PB's exit), 2 LABs.",
+    "**RRBs:** Centre **50** : Sponsor **35** : State **15**. **UCB tiers** by deposits: ₹100 / 1,000 / 10,000 crore.",
+    "**Licences:** universal **₹1,000 crore**; SFB **₹300 crore**; Payments Bank cap **₹2 lakh** per customer, no lending.",
+    "**SFB -> universal (3 Dec 2026):** **5 years** record, net worth **₹1,000 crore**, average assets **₹50,000 crore**.",
+    "**Basel III:** CET1 **5.5%**, CRAR **9%** + CCB **2.5%** = **11.5%**; leverage **4% D-SIBs, 3.5% others**.",
+    "**D-SIBs (23 Nov 2026):** **SBI bucket 4 (0.80%)**, HDFC Bank 2, ICICI Bank 1. **CCyB** never activated.",
+    "**NPA** after **90 days** (kept under **ECL**, from **1 Apr 2027**); **SMA-1** 31-60, **SMA-2** 61-90 days.",
+    "**PCA** tracks capital, Net NPA, leverage; Net NPA **6% = T1**, **9% = T2**, **12% = T3**.",
+    "**PSL:** SCBs **40%** (agri **18%**, small/marginal farmers **10%**, micro **7.5%**); RRBs **75%**; SFBs **60%**.",
+    "**PSLCs:** four kinds; traded on **e-Kuber**; expire **31 March**; no credit-risk transfer.",
+    "**DICGC:** **₹5 lakh** per depositor per bank; premium paid by the **bank**; payout in **90 days**.",
+    "**RB-IOS 2026** (from **1 Jul 2026**): up to **₹30 lakh** consequential loss + **₹3 lakh** harassment.",
+    "**KYC updation:** high risk **2 years**, medium **8**, low **10**; **CKYCR** run by **CERSAI**.",
+    "**NBFC SBR:** all **deposit-taking NBFCs** sit in Middle Layer or above; **19 NBFCs** in Upper Layer.",
+    "**Recovery:** ARC NOF **₹300 crore**; DRT minimum **₹20 lakh**; IBC default **₹1 crore**, limit **330 days**.",
+    "**Laws:** substantial interest **₹2 crore**; **4 nominees**; Bill (24 Dec 2026) lifts PSB foreign cap **20% -> 49%**."
+  ],
+  "notes": "## 1. Structure of Indian banking\n\n**Commercial banks at 31 Mar 2026: 124.**\n\n| Category | Number |\n|---|---|\n| Public sector banks (PSBs) incl. SBI | **12** |\n| Private sector banks | **21** |\n| Foreign banks | **44** |\n| Regional Rural Banks (RRBs) | **28** |\n| Small Finance Banks (SFBs) | **11** |\n| Payments Banks (PBs) | **6** (now **5**; Paytm PB licence cancelled 24 Apr 2026) |\n| Local Area Banks (LABs) | **2** |\n\n- Co-operative banks (Mar 2026): **1,440 UCBs**, **34 State Co-operative Banks** and **352 DCCBs**. DICGC insures **1,950** banks in all.\n\n### PSB mergers (how we got to 12)\n- **1 Apr 2017:** 5 associate banks and Bharatiya Mahila Bank merged into **SBI**.\n- **1 Apr 2019:** **Vijaya Bank + Dena Bank** merged into **Bank of Baroda**.\n- **1 Apr 2020 (10 banks into 4):**\n\n| Anchor bank | Merged into it |\n|---|---|\n| **Punjab National Bank** | Oriental Bank of Commerce + United Bank of India |\n| **Canara Bank** | Syndicate Bank |\n| **Union Bank of India** | Andhra Bank + Corporation Bank |\n| **Indian Bank** | Allahabad Bank |\n\n- Dec 2026: the Govt told Parliament that **no proposal for PSB merger or disinvestment** is under consideration.\n\n### Regional Rural Banks\n- **RRB Act, 1976**. Ownership: **Centre 50% : Sponsor bank 35% : State 15%**.\n- **One State, One RRB** (effective **1 May 2025**): **26 RRBs merged into 11**, so RRBs fell from **43 to 28**.\n- RRB PSL target is **75%**. **Basel III norms do not apply to RRBs.**\n\n### Urban co-operative banks (UCBs)\n- Four tiers by deposits: **Tier 1 up to ₹100 crore; Tier 2 ₹100-1,000 crore; Tier 3 ₹1,000-10,000 crore; Tier 4 above ₹10,000 crore**.\n- UCB licensing has resumed: final guidelines came on **30 Nov 2026**, the first new licences since **2004**. Applicants: credit co-operative societies with **10+ years**, deposits **at least ₹10,000 crore**, net worth **₹300 crore** (details: see RBI in news).\n\n## 2. Licensing norms\n\n| Licence | Entry norm | Other conditions |\n|---|---|---|\n| **Universal bank** (on tap) | Capital / net worth **₹1,000 crore** | Promoters **40% for 5 years**, down to **26% within 15 years**; **list within 6 years**; 25% branches in unbanked rural centres |\n| **Small Finance Bank** (on tap, 2025) | Net worth **₹300 crore** (UCBs converting: ₹150 crore) | Same promoter rule; **list within 8 years**; **50% of loans up to ₹25 lakh**; PSL **60%** |\n| **Payments Bank** | Max balance **₹2 lakh per customer** | **Cannot lend** |\n\n- **Paytm Payments Bank exit:** licence cancelled **24 Apr 2026** (s.22(4), BR Act); removed from the RBI Act's **Second Schedule** by notification dated **31 Jul 2026** (Gazette 7 Sep 2026), announced in RBI's press release of **7 Oct 2026**.\n\n- **SFB to universal bank (amended 3 Dec 2026):** **5 years** of satisfactory track record; net profit in the last 2 years; **GNPA up to 3% and NNPA up to 1%**; **net worth at least ₹1,000 crore**; **average total assets at least ₹50,000 crore**; shares **listed**.\n- **AU Small Finance Bank** was the first SFB to get in-principle approval to become a universal bank (**7 Aug 2025**).\n- **Fino Payments Bank** was the first PB to get in-principle approval to become an SFB (**5 Dec 2025**).\n\n## 3. Basel III capital and liquidity\n\n| Ratio | India (Basel global) |\n|---|---|\n| CET1 | **5.5%** (4.5%) |\n| Tier 1 | **7%** (6%) |\n| Total capital (CRAR) | **9%** (8%) |\n| Capital Conservation Buffer (CCB) | **2.5%** |\n| CRAR + CCB | **11.5%** (10.5%) |\n| Leverage ratio | **4% D-SIBs, 3.5% others** (3%) |\n| LCR and NSFR | **100%** each |\n\n- **Countercyclical Capital Buffer (CCyB):** 0-2.5% of risk-weighted assets; main indicator is the **credit-to-GDP gap**. On **18 May 2026** RBI said it is **not necessary to activate** it; it has never been activated.\n\n### D-SIBs (Domestic Systemically Important Banks)\nList of **23 Nov 2026** (framework of 2014):\n\n| Bank | Bucket | Additional CET1 |\n|---|---|---|\n| **SBI** | **4** | **0.80%** |\n| **HDFC Bank** | **2** | **0.40%** |\n| **ICICI Bank** | **1** | **0.20%** |\n\n## 4. Asset quality: NPA, SMA, ECL, PCA\n- **NPA:** interest or instalment overdue **more than 90 days**. Farm loans: **2 crop seasons** (short-duration crops) or **1 crop season** (long-duration crops).\n- **Special Mention Accounts:** **SMA-0** up to 30 days overdue; **SMA-1** 31-60 days; **SMA-2** 61-90 days.\n- Provisions: standard assets 0.25-1% (**commercial real estate 1%**); **substandard 15%** (unsecured **25%**); loss **100%**.\n\n### Expected Credit Loss (ECL)\n- Final directions **27 Apr 2026**, **effective 1 Apr 2027** for commercial banks (SFBs, PBs and LABs excluded).\n- **Stage 1:** 12-month ECL. **Stages 2 and 3:** lifetime ECL. The **90-day NPA definition is kept**.\n- The one-time capital hit can be spread up to **FY2030-31**.\n\n### Prompt Corrective Action (PCA)\n- Revised framework effective **1 Jan 2022**; not for SFBs, PBs and RRBs.\n- Parameters: **capital (CRAR / CET1), asset quality (Net NPA), leverage (Tier 1 leverage ratio)**.\n- **Net NPA thresholds: 6% to below 9% = Threshold 1; 9% to below 12% = Threshold 2; 12% or more = Threshold 3.**\n\n## 5. Priority Sector Lending (PSL)\n\n| Target (% of ANBC) | Domestic SCBs | RRBs | SFBs | UCBs |\n|---|---|---|---|---|\n| **Total** | **40%** | **75%** | **60%** | **60%** |\n| Agriculture | **18%** | 18% | 18% | - |\n| Micro enterprises | **7.5%** | 7.5% | 7.5% | 7.5% |\n| Weaker sections | **12%** | 15% | 12% | 12% |\n\n- Within agriculture: **small and marginal farmers 10%**, non-corporate farmers 14%.\n- SFB total cut from 75% to **60%** (Jun 2025).\n- Education loans up to **₹25 lakh** qualify.\n- Collateral-free MSE loans: limit raised from ₹10 lakh to **₹20 lakh** (from 1 Apr 2026).\n\n### PSL Certificates (PSLCs)\n- Four kinds: **Agriculture, SF/MF, Micro Enterprises, General**.\n- Traded on RBI's **e-Kuber** portal; lot **₹25 lakh**; all expire on **31 March**.\n- Only the PSL achievement is sold: **no transfer of credit risk or loans**.\n\n## 6. Deposit insurance (DICGC)\n- **DICGC Act, 1961**; wholly owned RBI subsidiary.\n- Cover: **₹5 lakh per depositor per bank** (since 4 Feb 2020). The **premium is paid by the bank**, not the depositor.\n- Covers commercial banks (incl. RRBs) and co-operative banks, but **not PACS**, government deposits, inter-bank deposits or deposits received outside India.\n- **Section 18A:** depositors of a bank under restrictions are paid within **90 days**.\n- **Risk-Based Premium** from **1 Apr 2026**, replacing the flat **12 paise per ₹100**. **LABs, Payments Banks** and UCBs under SAF/PCA keep paying the card rate.\n\n## 7. Customer protection\n- **RB-Integrated Ombudsman Scheme (RB-IOS) 2026**, effective **1 Jul 2026**: **no limit on the disputed amount**; compensation up to **₹30 lakh** for consequential loss (was ₹20 lakh) and up to **₹3 lakh** for harassment and expenses. Covers banks, NBFCs, non-bank PPI issuers and credit information companies.\n- Small-value digital fraud relief from **1 Jan 2027**: **85% of net loss or ₹25,000** (lower), once in a lifetime (details: see RBI in news).\n\n## 8. KYC / AML\n- Law: **PMLA, 2002**. Periodic KYC updation: **high risk every 2 years, medium 8 years, low 10 years**.\n- **Central KYC Records Registry (CKYCR)** is run by **CERSAI**; each customer gets a **14-digit KYC Identifier Number (KIN)**.\n- FI-Index: see Reports & indices. PMJDY: see Budget & schemes.\n\n## 9. NBFCs: Scale-Based Regulation (SBR)\n\n| Layer | Who |\n|---|---|\n| **Base** | Non-deposit NBFCs with assets **below ₹1,000 crore**; NBFC-P2P, NBFC-AA, NOFHCs |\n| **Middle** | **All deposit-taking NBFCs** (any size); non-deposit NBFCs of **₹1,000 crore or more**; HFCs, CICs |\n| **Upper** | Chosen by RBI; **top 10 by assets always in**; **CET1 at least 9%** |\n| **Top** | Ideally **empty** |\n\n- **Upper Layer list 2026-27 (6 Aug 2026): 19 NBFCs** (17 new + PNB Housing Finance and Sammaan Capital carried over).\n\n## 10. Recovery and insolvency\n- **SARFAESI Act, 2002:** secured lenders enforce security **without court**; not for loans of **₹1 lakh or less**.\n- **Asset Reconstruction Companies (ARCs):** minimum **Net Owned Fund ₹300 crore** (from 31 Mar 2026); **₹1,000 crore** to act as resolution applicant under IBC.\n- **Debt Recovery Tribunals (DRTs):** minimum claim **₹20 lakh** (from ₹10 lakh, Sep 2018); appeals go to DRAT.\n- **IBC, 2016:** minimum default **₹1 crore** (since 24 Mar 2020); insolvency resolution **180 + 90 days**, outer limit **330 days** incl. litigation; **NCLT** for companies; regulator **IBBI**.\n- **IBC (Amendment) Act, 2026** (assent **6 Apr 2026**): new **Creditor-Initiated Insolvency Resolution Process (CIIRP)**, plus frameworks for **group** and **cross-border insolvency**.\n\n## 11. Banking laws\n### Banking Laws (Amendment) Act, 2025\n- **\"Substantial interest\"** raised from **₹5 lakh to ₹2 crore** (from 1 Aug 2025).\n- Co-operative bank directors' tenure **8 -> 10 years** (from 1 Aug 2025).\n- **Up to 4 nominees** per deposit account, simultaneous or successive; lockers only successive (from **1 Nov 2025**).\n\n### Banking Corporate Governance Reforms Bill, 2026\n- Introduced in Lok Sabha on **24 Dec 2026**; sent to the **Standing Committee on Finance**.\n- Raises the **foreign investment cap in PSBs (incl. SBI) from 20% to 49%**; the Govt keeps at least **51%**.\n- Compare private banks: foreign investment up to **74%**; voting cap **26%**; buying **5% or more** needs prior RBI approval (**Section 12B, BR Act**).\n\nBank health numbers (Trend & Progress 2025-26): see Reports & indices.\n",
+  "mcqs": [
+    {
+      "id": "banking-regulation-001",
+      "q": "As of 31 March 2026, how many public sector banks (including SBI) were operating in India?",
+      "options": [
+        "10",
+        "11",
+        "14",
+        "12",
+        "18"
+      ],
+      "answer": 3,
+      "explain": "There are 12 PSBs after the 2017, 2019 and 2020 mergers (27 in 2017). DICGC: 77 SCBs = 12 PSBs + 21 private + 44 foreign.",
+      "src": "https://dicgc.org.in/sites/default/files/2026-05/safety-net-dicgc-newsletter-issue-5.pdf",
+      "tag": "structure",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-002",
+      "q": "According to DICGC data for 31 March 2026, how many foreign banks operated in India?",
+      "options": [
+        "44",
+        "28",
+        "36",
+        "21",
+        "46"
+      ],
+      "answer": 0,
+      "explain": "44 foreign banks; 77 SCBs = 12 PSBs + 21 private + 44 foreign.",
+      "src": "https://dicgc.org.in/sites/default/files/2026-05/safety-net-dicgc-newsletter-issue-5.pdf",
+      "tag": "structure",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-003",
+      "q": "Under the 'One State, One RRB' amalgamation effective 1 May 2025, the number of Regional Rural Banks fell from 43 to:",
+      "options": [
+        "11",
+        "26",
+        "36",
+        "32",
+        "28"
+      ],
+      "answer": 4,
+      "explain": "26 RRBs were merged into 11, so the total fell from 43 to 28. Trap: 11 is the number of merged entities, 26 the number merged.",
+      "src": "https://ddnews.gov.in/en/one-state-one-rrb-govt-notifies-amalgamation-of-26-regional-rural-banks/",
+      "tag": "rrb",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-004",
+      "q": "What is the shareholding pattern of a Regional Rural Bank (Centre : Sponsor bank : State Government)?",
+      "options": [
+        "50 : 15 : 35",
+        "50 : 35 : 15",
+        "40 : 40 : 20",
+        "51 : 34 : 15",
+        "35 : 50 : 15"
+      ],
+      "answer": 1,
+      "explain": "Central Government 50%, sponsor bank 35%, State Government 15%.",
+      "src": "https://ddnews.gov.in/en/one-state-one-rrb-govt-notifies-amalgamation-of-26-regional-rural-banks/",
+      "tag": "rrb",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-005",
+      "q": "In January 2026 RBI notified name changes of six RRBs. 'Sarva Haryana Gramin Bank' was renamed as:",
+      "options": [
+        "Haryana Rajya Gramin Bank",
+        "Haryana Grameena Bank",
+        "Haryana Gramin Bank",
+        "Sarva Haryana Grama Bank",
+        "Haryana Kisan Gramin Bank"
+      ],
+      "answer": 2,
+      "explain": "It became Haryana Gramin Bank; Assam Gramin Vikas Bank became Assam Gramin Bank.",
+      "src": "https://thekanal.in/en-IN/details/rbi-notifies-name-change-of-six-rrbs-updates-second-schedule-31484",
+      "tag": "rrb",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-006",
+      "q": "Match the anchor bank with the bank(s) merged into it on 1 April 2020:\n\nI. Punjab National Bank - a. Allahabad Bank\nII. Union Bank of India - b. Syndicate Bank\nIII. Canara Bank - c. Andhra Bank and Corporation Bank\nIV. Indian Bank - d. Oriental Bank of Commerce and United Bank of India",
+      "options": [
+        "I-d, II-c, III-b, IV-a",
+        "I-c, II-d, III-a, IV-b",
+        "I-d, II-b, III-c, IV-a",
+        "I-a, II-c, III-b, IV-d",
+        "I-b, II-c, III-d, IV-a"
+      ],
+      "answer": 0,
+      "explain": "PNB took OBC + United; Union took Andhra + Corporation; Canara took Syndicate; Indian Bank took Allahabad.",
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1605149",
+      "tag": "mergers",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-007",
+      "q": "Vijaya Bank and Dena Bank were merged into which bank with effect from 1 April 2019?",
+      "options": [
+        "Punjab National Bank",
+        "Canara Bank",
+        "Bank of India",
+        "Bank of Baroda",
+        "Union Bank of India"
+      ],
+      "answer": 3,
+      "explain": "Bank of Baroda absorbed Vijaya and Dena Banks in 2019.",
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1605149",
+      "tag": "mergers",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-008",
+      "q": "What is the name given to EASE 8.0, the PSB reform agenda for FY2025-26?",
+      "options": [
+        "EASERise",
+        "EASE Next",
+        "EASE Plus",
+        "Smart EASE",
+        "EASE Reform 2047"
+      ],
+      "answer": 0,
+      "explain": "EASE 8.0 was launched as 'EASERise' (Risk & resilience, Innovation, Socio-economic impact, Excellence).",
+      "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237483&reg=48&lang=2",
+      "tag": "psb",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-009",
+      "q": "Under RBI's four-tier framework for Urban Co-operative Banks, a UCB with deposits of ₹5,000 crore falls in:",
+      "options": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 2A",
+        "Tier 4",
+        "Tier 3"
+      ],
+      "answer": 4,
+      "explain": "Tier 3 covers deposits of ₹1,000-10,000 crore; Tier 4 is above ₹10,000 crore.",
+      "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13772&Mode=0",
+      "tag": "ucb",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-011",
+      "q": "What is the minimum paid-up voting equity capital / net worth required for a universal bank licence under RBI's 2025 on-tap guidelines?",
+      "options": [
+        "₹200 crore",
+        "₹1,000 crore",
+        "₹500 crore",
+        "₹300 crore",
+        "₹1,500 crore"
+      ],
+      "answer": 1,
+      "explain": "₹1,000 crore at all times; promoters hold 40% for 5 years.",
+      "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13168",
+      "tag": "licensing",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-012",
+      "q": "Under RBI's Small Finance Banks Licensing Guidelines, 2025, what is the minimum net worth for a new SFB?",
+      "options": [
+        "₹100 crore",
+        "₹200 crore",
+        "₹300 crore",
+        "₹500 crore",
+        "₹1,000 crore"
+      ],
+      "answer": 2,
+      "explain": "The 2025 guidelines set ₹300 crore (UCBs converting: ₹150 crore, rising to ₹300 crore in 5 years). The older figure of ₹200 crore is a trap.",
+      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13135",
+      "tag": "licensing",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-013",
+      "q": "Which statement about Small Finance Banks under the 2025 licensing guidelines is NOT correct?",
+      "options": [
+        "At least 50% of the loan portfolio should be loans of up to ₹25 lakh",
+        "At least 25% of banking outlets must be in unbanked rural centres",
+        "SFBs must list within 8 years of starting operations",
+        "Promoters must hold at least 51% for the first five years",
+        "The PSL target for SFBs is 60% of ANBC"
+      ],
+      "answer": 3,
+      "explain": "Promoters must hold at least 40% (not 51%) for five years, reducing to 26% within 15 years.",
+      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13135",
+      "tag": "licensing",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-015",
+      "q": "Which was the first Small Finance Bank to receive RBI's in-principle approval to become a universal bank (Aug 2025)?",
+      "options": [
+        "Ujjivan SFB",
+        "Equitas SFB",
+        "Utkarsh SFB",
+        "Jana SFB",
+        "AU Small Finance Bank"
+      ],
+      "answer": 4,
+      "explain": "AU SFB got in-principle approval on 7 Aug 2025; RBI dropped its NOFHC condition on 7 Mar 2026.",
+      "src": "https://www.business-standard.com/industry/banking/rbi-removes-nofhc-requirement-for-au-sfb-s-transition-to-universal-bank-126030700839_1.html",
+      "tag": "licensing",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-016",
+      "q": "What is the maximum end-of-day balance a Payments Bank can hold per individual customer?",
+      "options": [
+        "₹50,000",
+        "₹2 lakh",
+        "₹1 lakh",
+        "₹5 lakh",
+        "₹10 lakh"
+      ],
+      "answer": 1,
+      "explain": "Raised from ₹1 lakh to ₹2 lakh in April 2021. Payments banks cannot lend.",
+      "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12074&Mode=0",
+      "tag": "licensing",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-018",
+      "q": "Under RBI's Basel III norms, the minimum total capital (CRAR) including the Capital Conservation Buffer is:",
+      "options": [
+        "8%",
+        "9%",
+        "10.5%",
+        "11.5%",
+        "12%"
+      ],
+      "answer": 3,
+      "explain": "Minimum CRAR 9% + CCB 2.5% = 11.5%. Trap: 9% excludes the buffer; 10.5% is the Basel global figure.",
+      "src": "https://rbi.org.in/scriptS/BS_ViewMasDirections.aspx?id=13159",
+      "tag": "basel",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-019",
+      "q": "What is the minimum Common Equity Tier 1 (CET1) ratio for banks in India, excluding buffers?",
+      "options": [
+        "5.5%",
+        "4.5%",
+        "6%",
+        "7%",
+        "8%"
+      ],
+      "answer": 0,
+      "explain": "India: 5.5% CET1 (Basel global 4.5%); Tier 1 7%; CRAR 9%.",
+      "src": "https://rbi.org.in/scriptS/BS_ViewMasDirections.aspx?id=13159",
+      "tag": "basel",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-021",
+      "q": "The Liquidity Coverage Ratio requires banks to hold HQLA enough to cover net cash outflows over the next:",
+      "options": [
+        "7 days",
+        "14 days",
+        "1 year",
+        "90 days",
+        "30 days"
+      ],
+      "answer": 4,
+      "explain": "LCR (minimum 100%) covers 30 calendar days of stress outflows; NSFR covers a one-year horizon.",
+      "src": "https://www.rbi.org.in/ScriptS/BS_ViewMasDirections.aspx?id=13147",
+      "tag": "basel",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-022",
+      "q": "In May 2026, RBI decided not to activate the Countercyclical Capital Buffer. What is the main indicator RBI uses for the CCyB?",
+      "options": [
+        "Gross NPA ratio",
+        "Credit-to-GDP gap",
+        "CPI inflation gap",
+        "Credit-deposit ratio",
+        "Output gap"
+      ],
+      "answer": 1,
+      "explain": "The credit-to-GDP gap is the main indicator, used with supplementary indicators. CCyB has never been activated.",
+      "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62756",
+      "tag": "basel",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-024",
+      "q": "A term loan account that is 45 days overdue will be classified as:",
+      "options": [
+        "SMA-0",
+        "Substandard",
+        "SMA-2",
+        "SMA-1",
+        "NPA-Doubtful"
+      ],
+      "answer": 3,
+      "explain": "SMA-0 up to 30 days, SMA-1 31-60 days, SMA-2 61-90 days; NPA after 90 days.",
+      "src": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/125IRAC5D423E89A957430AAEEE46913F90155E.PDF",
+      "tag": "npa",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-025",
+      "q": "Under RBI's IRAC norms, what is the provisioning requirement on a substandard asset that is unsecured?",
+      "options": [
+        "25%",
+        "15%",
+        "20%",
+        "10%",
+        "40%"
+      ],
+      "answer": 0,
+      "explain": "Substandard secured 15%; unsecured exposures need 10% more, i.e. 25%.",
+      "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13146",
+      "tag": "npa",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-026",
+      "q": "For a loan for a long-duration crop, the account becomes an NPA if the instalment remains overdue for:",
+      "options": [
+        "90 days",
+        "One year",
+        "Two crop seasons",
+        "180 days",
+        "One crop season"
+      ],
+      "answer": 4,
+      "explain": "Long-duration crops: one crop season; short-duration crops: two crop seasons.",
+      "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13146",
+      "tag": "npa",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-027",
+      "q": "What is the standard-asset provision for commercial real estate (CRE) loans?",
+      "options": [
+        "0.25%",
+        "1%",
+        "0.75%",
+        "0.40%",
+        "2%"
+      ],
+      "answer": 1,
+      "explain": "CRE 1%, CRE-RH 0.75%, farm/SME/individual housing 0.25%, others 0.40%.",
+      "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13146",
+      "tag": "npa",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-028",
+      "q": "Under RBI's final Expected Credit Loss directions (Apr 2026), from when will the ECL framework apply to commercial banks?",
+      "options": [
+        "1 April 2026",
+        "1 October 2026",
+        "1 April 2027",
+        "1 April 2028",
+        "1 April 2030"
+      ],
+      "answer": 2,
+      "explain": "ECL takes effect from 1 April 2027; one-time capital impact can be spread till FY2030-31.",
+      "src": "https://taxguru.in/rbi/rbis-expected-credit-loss-framework-era-provisioning-april-2027.html",
+      "tag": "ecl",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-029",
+      "q": "Consider the statements about the ECL framework:\nI. Stage 2 assets need lifetime expected credit loss provisioning.\nII. The 90-day NPA definition has been dropped.\nIII. Small Finance Banks and Payments Banks are outside its scope.\nWhich is/are correct?",
+      "options": [
+        "I only",
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": 2,
+      "explain": "Stage 2 assets need lifetime ECL and SFBs, PBs and LABs are outside the framework, so I and III are correct. The 90-day NPA definition is retained.",
+      "src": "https://taxguru.in/rbi/rbis-expected-credit-loss-framework-era-provisioning-april-2027.html",
+      "tag": "ecl",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-030",
+      "q": "Under RBI's PCA framework for banks, a Net NPA ratio of 10% would breach which risk threshold?",
+      "options": [
+        "None",
+        "Threshold 1",
+        "Threshold 3",
+        "Threshold 2",
+        "Threshold 4"
+      ],
+      "answer": 3,
+      "explain": "Net NPA: 6% to <9% = T1; 9% to <12% = T2; 12% or more = T3.",
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12186",
+      "tag": "pca",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-031",
+      "q": "Which of the following is NOT a parameter under RBI's revised PCA framework for scheduled commercial banks (effective 1 Jan 2022)?",
+      "options": [
+        "Return on assets",
+        "CET1 ratio",
+        "Net NPA ratio",
+        "Tier 1 leverage ratio",
+        "CRAR"
+      ],
+      "answer": 0,
+      "explain": "The revised PCA framework tracks only capital (CRAR and CET1), asset quality (Net NPA) and leverage (Tier 1 leverage ratio). Return on assets is not a trigger.",
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12186",
+      "tag": "pca",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-032",
+      "q": "What is the overall priority sector lending target for Small Finance Banks (as revised in June 2025)?",
+      "options": [
+        "40%",
+        "50%",
+        "75%",
+        "65%",
+        "60%"
+      ],
+      "answer": 4,
+      "explain": "Cut from 75% to 60% of ANBC; RRBs remain at 75%.",
+      "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0",
+      "tag": "psl",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-033",
+      "q": "For domestic scheduled commercial banks, the sub-target for small and marginal farmers is:",
+      "options": [
+        "7.5% of ANBC",
+        "10% of ANBC",
+        "8% of ANBC",
+        "12% of ANBC",
+        "14% of ANBC"
+      ],
+      "answer": 1,
+      "explain": "Agriculture 18%, of which non-corporate farmers 14% and small & marginal farmers 10%.",
+      "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0",
+      "tag": "psl",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-034",
+      "q": "Match the PSL target with the category for domestic SCBs:\nI. Micro enterprises\nII. Weaker sections\nIII. Agriculture\nIV. Total PSL\n\na. 40%  b. 18%  c. 12%  d. 7.5%",
+      "options": [
+        "I-d, II-c, III-b, IV-a",
+        "I-c, II-d, III-b, IV-a",
+        "I-d, II-b, III-c, IV-a",
+        "I-b, II-c, III-d, IV-a",
+        "I-d, II-c, III-a, IV-b"
+      ],
+      "answer": 0,
+      "explain": "Micro 7.5%, weaker sections 12%, agriculture 18%, total 40%.",
+      "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0",
+      "tag": "psl",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-035",
+      "q": "Up to what amount can an education loan qualify as priority sector lending?",
+      "options": [
+        "₹10 lakh",
+        "₹20 lakh",
+        "₹25 lakh",
+        "₹35 lakh",
+        "₹50 lakh"
+      ],
+      "answer": 2,
+      "explain": "Education loans up to ₹25 lakh qualify.",
+      "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0",
+      "tag": "psl",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-036",
+      "q": "Which statements about Priority Sector Lending Certificates (PSLCs) are correct?\nI. They are traded on RBI's e-Kuber portal.\nII. Credit risk on the underlying loans moves to the buyer.\nIII. All PSLCs expire on 31 March.",
+      "options": [
+        "I only",
+        "II only",
+        "I and II only",
+        "I and III only",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explain": "PSLCs trade on RBI's e-Kuber portal and all expire on 31 March. Only the PSL achievement is sold: there is no transfer of credit risk or loan assets.",
+      "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0",
+      "tag": "pslc",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-037",
+      "q": "Which type of PSLC counts towards the small & marginal farmers, weaker sections, agriculture and overall PSL targets?",
+      "options": [
+        "PSLC-General",
+        "PSLC-Agriculture",
+        "PSLC-Micro Enterprises",
+        "PSLC-SF/MF",
+        "PSLC-MSME"
+      ],
+      "answer": 3,
+      "explain": "PSLC-SF/MF counts toward the most sub-targets. PSLC-General counts only toward the overall target.",
+      "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0",
+      "tag": "pslc",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-038",
+      "q": "Which of the following deposits is covered by DICGC deposit insurance?",
+      "options": [
+        "Deposits in a Regional Rural Bank",
+        "Inter-bank deposits",
+        "Deposits of foreign governments",
+        "Deposits of a State Government",
+        "Deposits received outside India"
+      ],
+      "answer": 0,
+      "explain": "RRB deposits are insured; government, inter-bank, foreign government deposits and deposits received outside India are not.",
+      "src": "https://dicgc.org.in/FAQs",
+      "tag": "dicgc",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-039",
+      "q": "Under DICGC's Risk-Based Premium framework (from 1 April 2026), which banks continue to pay the flat card rate?",
+      "options": [
+        "Public sector banks",
+        "Regional Rural Banks",
+        "Foreign banks",
+        "State co-operative banks",
+        "Local Area Banks and Payments Banks"
+      ],
+      "answer": 4,
+      "explain": "LABs, PBs and UCBs under SAF/PCA pay the card rate of 12 paise per ₹100. RRBs and co-op banks use the Tier 2 model.",
+      "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62183",
+      "tag": "dicgc",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-040",
+      "q": "Consider the statements about deposit insurance:\nI. The premium is borne by the depositor.\nII. Cover is ₹5 lakh per depositor per bank.\nIII. Under Sec 18A, depositors of a bank under restrictions are paid within 90 days.\nWhich is/are correct?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I and III only",
+        "II only",
+        "I, II and III"
+      ],
+      "answer": 1,
+      "explain": "Cover is ₹5 lakh per depositor per bank and Sec 18A requires payout within 90 days, so II and III are correct. The premium is paid by the insured bank, not the depositor.",
+      "src": "https://dicgc.org.in/FAQs",
+      "tag": "dicgc",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-041",
+      "q": "Under RB-IOS 2026 (effective 1 July 2026), what is the maximum compensation the Ombudsman can award for consequential loss?",
+      "options": [
+        "₹10 lakh",
+        "₹30 lakh",
+        "₹25 lakh",
+        "₹20 lakh",
+        "₹50 lakh"
+      ],
+      "answer": 1,
+      "explain": "Raised from ₹20 lakh to ₹30 lakh; up to ₹3 lakh for time, expenses and harassment; no limit on the amount in dispute.",
+      "src": "https://www.canarabank.bank.in/documents/d/guest/salient-features-of-the-scheme-2026",
+      "tag": "ombudsman",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-042",
+      "q": "Under RBI's amended customer liability directions (effective 1 Jan 2027), a customer who loses ₹40,000 in a small-value digital fraud can get one-time compensation of:",
+      "options": [
+        "100% of the loss",
+        "50% of the loss up to ₹20,000",
+        "85% of net loss or ₹25,000, whichever is lower",
+        "₹10,000 flat",
+        "75% of net loss or ₹30,000, whichever is lower"
+      ],
+      "answer": 2,
+      "explain": "Applies to gross loss up to ₹50,000, once in a lifetime, if reported within 5 calendar days.",
+      "src": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=13543&Mode=0",
+      "tag": "fraud",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-043",
+      "q": "As per RBI KYC Directions, KYC of a medium-risk customer must be updated at least once every:",
+      "options": [
+        "2 years",
+        "5 years",
+        "10 years",
+        "8 years",
+        "12 years"
+      ],
+      "answer": 3,
+      "explain": "High risk 2 years, medium 8 years, low 10 years.",
+      "src": "https://www.rbi.org.in/SCRIPTs/BS_ViewMasDirections.aspx?id=13040",
+      "tag": "kyc",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-044",
+      "q": "The Central KYC Records Registry (CKYCR) is managed by:",
+      "options": [
+        "CERSAI",
+        "NPCI",
+        "UIDAI",
+        "NSDL",
+        "RBI's Department of Regulation"
+      ],
+      "answer": 0,
+      "explain": "CERSAI runs CKYCR and issues a 14-digit KYC Identifier Number (KIN).",
+      "src": "https://www.rbi.org.in/SCRIPTs/BS_ViewMasDirections.aspx?id=13040",
+      "tag": "kyc",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-047",
+      "q": "Under Scale-Based Regulation, which NBFCs are always placed in the Middle Layer or above, irrespective of size?",
+      "options": [
+        "NBFC-P2P",
+        "NBFC-Account Aggregators",
+        "Deposit-taking NBFCs",
+        "NOFHCs",
+        "NBFCs without customer interface"
+      ],
+      "answer": 2,
+      "explain": "All deposit-taking NBFCs are in the Middle Layer regardless of size; P2P, AA and NOFHCs are in the Base Layer.",
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12179",
+      "tag": "nbfc",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-048",
+      "q": "How many NBFCs were named in RBI's Upper Layer list released on 6 August 2026 (including those carried over)?",
+      "options": [
+        "10",
+        "15",
+        "16",
+        "19",
+        "17"
+      ],
+      "answer": 3,
+      "explain": "17 on the new list plus 2 carried over (PNB Housing Finance, Sammaan Capital) = 19.",
+      "src": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=63301",
+      "tag": "nbfc",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-049",
+      "q": "Consider the statements about NBFC Scale-Based Regulation:\nI. The Top Layer is expected to remain empty.\nII. Upper Layer NBFCs must keep CET1 of at least 9%.\nIII. The minimum NOF for NBFC-ICC is ₹10 crore by 31 March 2027.\nWhich is/are correct?",
+      "options": [
+        "I only",
+        "I and II only",
+        "II and III only",
+        "I and III only",
+        "I, II and III"
+      ],
+      "answer": 4,
+      "explain": "All three are correct: the Top Layer is ideally empty, Upper Layer NBFCs need CET1 of at least 9%, and NBFC-ICCs need NOF of ₹10 crore by 31 March 2027.",
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12179",
+      "tag": "nbfc",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-050",
+      "q": "What is the minimum Net Owned Fund an Asset Reconstruction Company must have (fully applicable from 31 March 2026)?",
+      "options": [
+        "₹300 crore",
+        "₹100 crore",
+        "₹200 crore",
+        "₹2 crore",
+        "₹1,000 crore"
+      ],
+      "answer": 0,
+      "explain": "₹300 crore; ₹1,000 crore is needed to act as a resolution applicant under IBC.",
+      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12669",
+      "tag": "recovery",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-051",
+      "q": "What is the minimum amount of debt for which a bank can file a case in a Debt Recovery Tribunal?",
+      "options": [
+        "₹1 lakh",
+        "₹10 lakh",
+        "₹1 crore",
+        "₹50 lakh",
+        "₹20 lakh"
+      ],
+      "answer": 4,
+      "explain": "Raised from ₹10 lakh to ₹20 lakh in September 2018.",
+      "src": "https://business-standard.com/amp/article/pti-stories/monetary-limit-for-filing-cases-in-drt-doubled-to-rs-20-lakh-118090600848_1.html",
+      "tag": "recovery",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-052",
+      "q": "Consider the statements about the IBC:\nI. The minimum default to start insolvency against a company is ₹1 crore.\nII. CIRP must be completed within 330 days, including litigation.\nIII. The IBC (Amendment) Act, 2026 introduced a Creditor-Initiated Insolvency Resolution Process.\nWhich is/are correct?",
+      "options": [
+        "I only",
+        "I and II only",
+        "II and III only",
+        "I and III only",
+        "I, II and III"
+      ],
+      "answer": 4,
+      "explain": "All correct: ₹1 crore since Mar 2020, 330-day outer limit since 2019, CIIRP added in 2026.",
+      "src": "https://visionias.in/current-affairs/monthly-magazine/2026-05-22/economy/insolvency-and-bankruptcy-code-amendment-act-2026",
+      "tag": "ibc",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-053",
+      "q": "The Banking Laws (Amendment) Act, 2025 raised the 'substantial interest' threshold in a company from ₹5 lakh to:",
+      "options": [
+        "₹50 lakh",
+        "₹2 crore",
+        "₹1 crore",
+        "₹5 crore",
+        "₹10 crore"
+      ],
+      "answer": 1,
+      "explain": "From ₹5 lakh (fixed in 1968) to ₹2 crore, effective 1 Aug 2025.",
+      "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150371",
+      "tag": "laws",
+      "level": "extra"
+    },
+    {
+      "id": "banking-regulation-054",
+      "q": "Under the Banking Laws (Amendment) Act, 2025, a depositor can nominate up to how many persons for a deposit account?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "Up to 4 nominees, simultaneous or successive (only successive for lockers and safe custody), from 1 Nov 2025.",
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2181734",
+      "tag": "laws",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-055",
+      "q": "The Banking Corporate Governance Reforms Bill, 2026 proposes to raise the foreign investment limit in public sector banks to:",
+      "options": [
+        "26%",
+        "35%",
+        "51%",
+        "49%",
+        "74%"
+      ],
+      "answer": 3,
+      "explain": "From 20% to 49%; Govt must keep at least 51%; introduced in Lok Sabha on 24 Dec 2026 and sent to the Standing Committee on Finance.",
+      "src": "https://www.businesstoday.in/industry/banks/story/fm-introduces-banking-corporate-governance-reforms-bill-in-lok-sabha-referred-to-standing-committee-575611-2026-12-24",
+      "tag": "laws",
+      "level": "core"
+    }
+  ],
+  "sources": [
+    {
+      "title": "RBI: Report on Trend and Progress of Banking in India 2025-26 (28 Dec 2026)",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64263"
+    },
+    {
+      "title": "DICGC Safety Net newsletter, issue 5 (May 2026)",
+      "url": "https://dicgc.org.in/sites/default/files/2026-05/safety-net-dicgc-newsletter-issue-5.pdf"
+    },
+    {
+      "title": "DD News: One State One RRB amalgamation (8 Apr 2025)",
+      "url": "https://ddnews.gov.in/en/one-state-one-rrb-govt-notifies-amalgamation-of-26-regional-rural-banks/"
+    },
+    {
+      "title": "PIB: Mega consolidation of PSBs from 1 Apr 2020",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1605149"
+    },
+    {
+      "title": "PIB: EASE 8.0 (EASERise), 10 Mar 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237483&reg=48&lang=2"
+    },
+    {
+      "title": "RBI: UCB Licensing Guidelines 2026 (30 Nov 2026)",
+      "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13772&Mode=0"
+    },
+    {
+      "title": "RBI: Universal Banks Licensing Guidelines 2025",
+      "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13168"
+    },
+    {
+      "title": "RBI: Small Finance Banks Licensing Guidelines 2025",
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13135"
+    },
+    {
+      "title": "RBI: Universal Banks Licensing Amendment Guidelines 2026 (3 Dec 2026)",
+      "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13774&Mode=0"
+    },
+    {
+      "title": "RBI: Capital Adequacy Directions 2025",
+      "url": "https://rbi.org.in/scriptS/BS_ViewMasDirections.aspx?id=13159"
+    },
+    {
+      "title": "RBI: Leverage ratio amendment directions (23 Oct 2026)",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13743"
+    },
+    {
+      "title": "RBI: CCyB review (18 May 2026)",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62756"
+    },
+    {
+      "title": "RBI: D-SIB list 2026 (23 Nov 2026)",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64025"
+    },
+    {
+      "title": "RBI: IRAC Directions 2025",
+      "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13146"
+    },
+    {
+      "title": "Taxguru: RBI ECL Directions 2026",
+      "url": "https://taxguru.in/rbi/rbis-expected-credit-loss-framework-era-provisioning-april-2027.html"
+    },
+    {
+      "title": "RBI: Revised PCA framework (2 Nov 2021)",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12186"
+    },
+    {
+      "title": "RBI: Priority Sector Lending Directions 2025",
+      "url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0"
+    },
+    {
+      "title": "DICGC FAQs",
+      "url": "https://dicgc.org.in/FAQs"
+    },
+    {
+      "title": "RBI/DICGC: Risk-Based Premium framework (6 Feb 2026)",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62183"
+    },
+    {
+      "title": "RBI: RB-IOS 2026 (16 Jan 2026)",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62052"
+    },
+    {
+      "title": "RBI: Customer liability amendment directions (24 Jun 2026)",
+      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=13543&Mode=0"
+    },
+    {
+      "title": "RBI: KYC Directions 2025",
+      "url": "https://www.rbi.org.in/SCRIPTs/BS_ViewMasDirections.aspx?id=13040"
+    },
+    {
+      "title": "RBI: FI-Index launch (17 Aug 2021) and March 2026 value (16 Jul 2026)",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63164"
+    },
+    {
+      "title": "RBI: Scale-Based Regulation for NBFCs (22 Oct 2021)",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12179"
+    },
+    {
+      "title": "RBI: ARC Directions 2024",
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12669"
+    },
+    {
+      "title": "IBC Law: IBC (Amendment) Act 2026",
+      "url": "https://ibclaw.in/president-assents-to-insolvency-and-bankruptcy-code-amendment-act-2026/"
+    },
+    {
+      "title": "PIB: Banking Laws (Amendment) Act 2025 provisions from 1 Aug 2025",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150371"
+    },
+    {
+      "title": "Business Today: Banking Corporate Governance Reforms Bill introduced (24 Dec 2026)",
+      "url": "https://www.businesstoday.in/industry/banks/story/fm-introduces-banking-corporate-governance-reforms-bill-in-lok-sabha-referred-to-standing-committee-575611-2026-12-24"
+    },
+    {
+      "title": "RBI: NBFC Upper Layer list 2026-27 (6 Aug 2026)",
+      "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=63301"
+    },
+    {
+      "title": "RBI: Paytm Payments Bank excluded from Second Schedule (7 Oct 2026)",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63751"
+    }
+  ]
+}

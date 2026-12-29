@@ -1,0 +1,37 @@
+{
+  "asOf": "2026-12-29",
+  "intro": "Development sample: themes that repeat across past RBI Grade A/B, NABARD and SEBI papers. Replace with real data using npm run sync.",
+  "notes": "## How to use this page\n\nRead the top themes first. **Static** facts rarely change; **update** themes need the latest figure.",
+  "repeats": [
+    {
+      "theme": "RBI establishment and nationalisation",
+      "detail": "Set up 1 April 1935 under the RBI Act, 1934; nationalised 1 January 1949.",
+      "kind": "static",
+      "topic": "sample-a",
+      "seen": "Sample: 3 papers",
+      "rank": 1
+    },
+    {
+      "theme": "Headquarters of multilateral banks",
+      "detail": "BIS Basel, ADB Manila, AIIB Beijing, NDB Shanghai.",
+      "kind": "static",
+      "topic": "sample-b",
+      "seen": "Sample: 2 papers",
+      "rank": 2
+    },
+    {
+      "theme": "Latest policy repo rate",
+      "detail": "Asked almost every year; check the latest MPC decision.",
+      "kind": "update",
+      "topic": "sample-a",
+      "seen": "Sample: most papers",
+      "rank": 3
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/"
+    }
+  ]
+}

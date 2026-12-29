@@ -1,0 +1,1014 @@
+{
+  "id": "monetary-policy",
+  "title": "Monetary Policy, Inflation & Forex",
+  "group": "RBI & Banking",
+  "asOf": "2026-12-29",
+  "blurb": "RBI's inflation-targeting framework, the MPC and every 2026 rate decision, policy rates and liquidity tools, CRR/SLR, money supply, inflation data and forex reserves: the single most-asked RBI area in Phase I GA.",
+  "keyPoints": [
+    "**Policy rates (from 4 Dec 2026):** repo **6.00%**, SDF **5.75%**, MSF and Bank Rate **6.25%**; CRR **3%**, SLR **18%**.",
+    "**64th MPC (2-4 Dec 2026):** repo **+50 bps**; stance **calibrated tightening**; vote **5-1** (**Nagesh Kumar** wanted 25 bps).",
+    "**Dec 2026 projections:** FY27 GDP **7.5%**, CPI **5.3%**, core **4.3%**; Q3 CPI **6.3%**.",
+    "**Why the hike:** CPI **6.1% in Oct 2026**, above the 6% band for the first time in two years; Q2 GDP **7.9%**.",
+    "**63rd MPC (7 Oct 2026):** first hike of 2026, **+25 bps to 5.50%**; stance changed from neutral to **calibrated tightening**.",
+    "Repo held at **5.25%** in Feb, Apr, Jun, Aug 2026; net 2026 change **+75 bps**. Next MPC: **3-5 Feb 2027**.",
+    "**Inflation target:** CPI **4% (band 2-6%)** for **1 Apr 2026 to 31 Mar 2031**, notified **25 Mar 2026** under **s.45ZA**.",
+    "**Failure:** CPI outside 2-6% for **three consecutive quarters**; RBI reports to the Government (**s.45ZN**).",
+    "**MPC (s.45ZB):** 6 members, 3 appointed by Government; quorum **4**; Governor's **casting vote**; minutes on **14th day**.",
+    "**Policy Rate** = LAF **repo rate**; operating target = overnight **WACR**; main operation = **7-day VRR/VRRR**.",
+    "**SDF** (Apr 2022) = collateral-free floor; **MSF** (2011) = ceiling; corridor **50 bps** wide.",
+    "**CRR 3%** from **29 Nov 2025** (s.42 RBI Act); **SLR 18%**, ceiling **40%** (s.24 BR Act).",
+    "**Qualitative tools:** margin requirements, selective credit control, moral suasion, direct action. **EBLR** resets every **3 months**.",
+    "**M3** = broad money, **M0** = reserve money; **money multiplier = M3/M0**.",
+    "**New CPI** base **2024=100** (358 items); Nov 2026 CPI **6.17%**. **New WPI** base **2022-23**; Nov WPI **11.92%**.",
+    "**Forex reserves USD 700.87 bn** (18 Dec 2026); record **USD 785.71 bn** (4 Sep 2026). **LRS: USD 2,50,000** a year."
+  ],
+  "notes": "## 1. The framework\n\n- **Legal base:** the Finance Act, 2016 added **Chapter IIIF (sections 45Z to 45ZO)** to the RBI Act. It created **flexible inflation targeting** and the **Monetary Policy Committee (MPC)**.\n- **Objective:** to maintain **price stability** while keeping in mind the objective of **growth**.\n- **Target:** headline **CPI** inflation (not WPI, not core) of **4%, with a band of 2% to 6%**. The current target runs from **1 Apr 2026 to 31 Mar 2031**, notified on **25 Mar 2026**; the 2016-21 and 2021-26 targets were the same.\n- The **Central Government**, in consultation with RBI, sets the target **once every five years** (**section 45ZA**).\n- **Failure:** average CPI inflation above 6% or below 2% for **any three consecutive quarters**. RBI must then report to the Government within **one month** (**section 45ZN**).\n- **Policy Rate** in the Act = the **repo rate under the Liquidity Adjustment Facility (LAF)**, section 17(12AB).\n\n| Section | Subject |\n|---|---|\n| 45ZA | Inflation target |\n| 45ZB | Constitution of the MPC |\n| 45ZI | MPC meetings |\n| 45ZL | Minutes |\n| 45ZM | Monetary Policy Report |\n| 45ZN | Failure to meet the target |\n\n## 2. The Monetary Policy Committee\n\n- **Six members:** the **Governor** (chair), the **Deputy Governor in charge of monetary policy**, **one RBI officer** nominated by the Central Board, and **three external members appointed by the Central Government** (4 years, **no reappointment**).\n- At least **four meetings a year** (six in practice). **Quorum: 4.** Decisions by majority; in a tie the **Governor has a casting vote**.\n- The resolution comes out on the last day; **minutes on the 14th day**. The **Monetary Policy Report** comes out **every six months** (s.45ZM).\n\n**Current MPC:** **Sanjay Malhotra** (Governor, chair), **Dr Poonam Gupta** (DG), **Indranil Bhattacharyya** (Executive Director), and external members **Dr Nagesh Kumar**, **Saugata Bhattacharya** and **Prof. Ram Singh**.\n\n## 3. MPC decisions in 2026\n\nThe 2025 cuts took the repo from 6.50% to **5.25%** (last cut 5 Dec 2025).\n\n| Meeting | Repo | Stance | Vote | FY27 GDP / CPI projection |\n|---|---|---|---|---|\n| 59th, 4-6 Feb | 5.25% (hold) | Neutral | 6-0; Ram Singh wanted an **accommodative** stance | Deferred to April |\n| 60th, 6-8 Apr | 5.25% (hold) | Neutral | 6-0 | 6.9% / 4.6% |\n| 61st, 3-5 Jun | 5.25% (hold) | Neutral | 6-0 | 6.6% / 5.1% |\n| 62nd, 3-5 Aug | 5.25% (hold) | Neutral | 6-0 | 6.7% / 5.0% |\n| 63rd, 5-7 Oct | **+25 bps to 5.50%** | **Calibrated tightening** | Rate 6-0; Kumar and Singh wanted neutral | 7.1% / 5.2% |\n| **64th, 2-4 Dec** | **+50 bps to 6.00%** | Calibrated tightening | **5-1** on size | **7.5% / 5.3%** |\n\n- **Net move in 2026: +75 bps** (four holds, two hikes). April gave the first projections on the new CPI series.\n- \"Calibrated tightening\" signals that rate cuts are off the table.\n\n### The December 2026 policy (announced 4 Dec 2026)\n\n- **Repo 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%.**\n- **Vote:** 5-1 for 50 bps; **Dr Nagesh Kumar** wanted 25 bps. On stance, **Prof. Ram Singh** preferred neutral.\n- **Why:** CPI rose to **6.1% in October 2026** (5.5% in September), **above the 6% upper band for the first time in two years**, led by **food**. Core inflation was 4.5%. Real GDP grew **7.9% in Q2 2026-27**.\n- **Projections:** FY27 GDP **7.5%**, CPI **5.3%**, core **4.3%**; CPI **6.3%** in Q3 and **6.1%** in Q4.\n- **Minutes:** 18 Dec 2026. **Next meeting: 3-5 Feb 2027** (65th).\n- Penal interest on CRR/SLR shortfall rose with the Bank Rate to **9.25%** (Bank Rate + 3) and **11.25%** (Bank Rate + 5).\n\n## 4. Policy rates and liquidity tools (29 Dec 2026)\n\n| Rate / ratio | Level |\n|---|---|\n| **Repo rate** | **6.00%** |\n| **Standing Deposit Facility (SDF)**, floor | **5.75%** |\n| **Marginal Standing Facility (MSF)**, ceiling | **6.25%** |\n| **Bank Rate** (= MSF) | **6.25%** |\n| **CRR** | **3% of NDTL** |\n| **SLR** | **18% of NDTL** |\n\n- **LAF:** RBI injects money through **repo** and absorbs it through **reverse repo / SDF**. The corridor is **50 bps** wide, with the repo in the middle.\n- **SDF** (**8 Apr 2022**) is the floor; RBI absorbs funds **without giving collateral**. **MSF** (**May 2011**) is the ceiling; banks may dip into SLR securities up to **2% of NDTL**.\n- **Bank Rate** moves with the MSF and is used mainly for **penal rates**.\n- **Revised Liquidity Management Framework (30 Sep 2025):** the overnight **Weighted Average Call Rate (WACR)** stays the **operating target**; the **7-day VRR/VRRR** auction became the main operation (the 14-day one was dropped).\n- **OMO:** buying G-secs injects liquidity; selling absorbs it.\n- **Market Stabilisation Scheme (MSS)** (2004): extra T-bills/bonds to **sterilise** surplus liquidity from capital inflows; the Government does not use the money.\n\n## 5. CRR and SLR\n\n- **CRR** is cash banks keep with RBI under **section 42 of the RBI Act**; **no interest** is paid. It was cut from 4% to **3%** in four steps, the last from the fortnight of **29 Nov 2025**. Unchanged in 2026.\n- **Daily CRR minimum:** raised from **90% to 99%** from **16 Oct 2026**, back to **90%** from **1 Dec 2026**.\n- **SLR** (liquid assets) is under **section 24 of the Banking Regulation Act**: **18%** now; RBI can set it up to **40%**.\n\n## 6. Qualitative tools and transmission\n\n- **Quantitative tools** (overall money supply): repo, SDF, MSF, Bank Rate, CRR, SLR, OMO, MSS.\n- **Qualitative tools** (direct credit to or away from sectors): **margin requirements**, **selective credit control**, **moral suasion**, **direct action**, credit rationing.\n- **MCLR** from **1 Apr 2016** replaced the Base Rate. **EBLR** from **1 Oct 2019**: new floating-rate retail and MSE loans are linked to an external benchmark and reset **at least once every three months**.\n\n## 7. Money supply\n\n| Measure | Components | Note |\n|---|---|---|\n| **M0** | Currency in circulation + bankers' deposits with RBI + other deposits with RBI | **Reserve money** |\n| **M1** | Currency with the public + demand deposits + other deposits with RBI | **Narrow money** |\n| **M2** | M1 + post office savings deposits | |\n| **M3** | M1 + time deposits with banks | **Broad money** |\n| **M4** | M3 + all post office deposits (excluding NSCs) | Least liquid |\n\n- **Money multiplier = M3 / M0.** **Velocity = nominal GDP / money stock.**\n\n## 8. Inflation data\n\n- **New CPI** (MoSPI): base **2024=100**, released **12 Feb 2026** (old base 2012). **358 items** (old 299); weights from the **Household Consumption Expenditure Survey 2023-24**; food and beverages weight **36.75%** (was 45.86%).\n- **CPI in 2026:** Jan 2.75% -> Jun 4.4% -> Sep 5.5% -> **Oct 6.09%** -> **Nov 6.17%** (food 9.04%; onion 117.87%). December data due 12 Jan 2027.\n- **New WPI:** base **2022-23** (old 2011-12), from **15 Jun 2026**; **957 items** (was 697); compiled by the **Office of the Economic Adviser, DPIIT**. **Nov 2026 WPI: 11.92%** (Oct 12.29%); fuel and power 31.22%; primary articles 9.35%.\n\n## 9. External sector\n\n- **Forex reserves** have four parts: **Foreign Currency Assets** (largest), **gold**, **SDRs** and the **Reserve Tranche Position** in the IMF. Fiscal deficit, FDI stock and SLR holdings are not components.\n- **USD 700.87 bn** in the week ended **18 Dec 2026**. **All-time high: USD 785.71 bn** (week ended **4 Sep 2026**), after a record **USD 44.9 bn** weekly jump from swap-window inflows.\n- **2026 swap window** (announced 5 Jun 2026): USD-INR swaps **at par**, both legs at the **FBIL reference rate**, for fresh **FCNR(B)** deposits of **3 to 5 years** (USD only), ECBs and banks' overseas borrowings. The FCNR(B) window covered deposits up to 31 Aug 2026; ECBs/OFCBs till 31 Dec 2026. Inflows reached about **USD 136.4 bn** by 31 Aug (the 2013 scheme raised about USD 34 bn).\n- **FEMA, 1999** replaced FERA, 1973; it is a civil law.\n- **Liberalised Remittance Scheme (LRS):** **USD 2,50,000 per financial year** per resident individual, **minors included**; started 2004 at USD 25,000; **PAN mandatory**; not for companies, HUFs or trusts.\n- **ECB (16 Feb 2026 amendment):** limit is the higher of **USD 1 bn** or **300% of net worth**; minimum average maturity **3 years**; **fixed all-in-cost ceiling dropped** (cost now as per prevailing market conditions); **LLPs** now eligible.",
+  "mcqs": [
+    {
+      "id": "monetary-policy-001",
+      "q": "At its meeting of 2-4 December 2026, the MPC raised the policy repo rate to:",
+      "options": [
+        "6.00%",
+        "5.75%",
+        "6.25%",
+        "5.50%",
+        "6.50%"
+      ],
+      "answer": 0,
+      "explain": "The 64th MPC hiked the repo by 50 bps from 5.50% to 6.00% on 4 Dec 2026.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-002",
+      "q": "After the December 2026 policy, the Standing Deposit Facility (SDF) rate is:",
+      "options": [
+        "5.50%",
+        "6.00%",
+        "6.25%",
+        "5.75%",
+        "5.25%"
+      ],
+      "answer": 3,
+      "explain": "SDF = repo - 25 bps = 6.00 - 0.25 = 5.75%. 5.25% was the SDF after the October hike.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-003",
+      "q": "After the December 2026 policy, the Marginal Standing Facility rate and the Bank Rate both stand at:",
+      "options": [
+        "6.00%",
+        "6.25%",
+        "6.50%",
+        "5.75%",
+        "6.75%"
+      ],
+      "answer": 1,
+      "explain": "MSF = Bank Rate = repo + 25 bps = 6.25%. 5.75% was the level after October.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-004",
+      "q": "Which MPC member voted for a smaller 25 bps hike (instead of 50 bps) at the December 2026 meeting?",
+      "options": [
+        "Saugata Bhattacharya",
+        "Prof. Ram Singh",
+        "Indranil Bhattacharyya",
+        "Dr Poonam Gupta",
+        "Dr Nagesh Kumar"
+      ],
+      "answer": 4,
+      "explain": "The 50 bps hike passed 5-1; Dr Nagesh Kumar voted for 25 bps. Prof. Ram Singh backed 50 bps but dissented on the stance.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "core"
+    },
+    {
+      "id": "monetary-policy-005",
+      "q": "At the December 2026 meeting, which member preferred a 'neutral' stance instead of 'calibrated tightening'?",
+      "options": [
+        "Dr Nagesh Kumar",
+        "Saugata Bhattacharya",
+        "Prof. Ram Singh",
+        "Dr Poonam Gupta",
+        "Sanjay Malhotra"
+      ],
+      "answer": 2,
+      "explain": "Only Prof. Ram Singh wanted neutral in December. In October, both Nagesh Kumar and Ram Singh had wanted neutral.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-006",
+      "q": "In December 2026 the MPC projected real GDP growth for 2026-27 at:",
+      "options": [
+        "7.5%",
+        "7.1%",
+        "7.9%",
+        "6.9%",
+        "7.3%"
+      ],
+      "answer": 0,
+      "explain": "The projection was raised from 7.1% (October) to 7.5%. 7.9% is the actual Q2 2026-27 growth.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "core"
+    },
+    {
+      "id": "monetary-policy-007",
+      "q": "In December 2026 the MPC projected CPI inflation for 2026-27 at:",
+      "options": [
+        "5.2%",
+        "5.0%",
+        "6.1%",
+        "5.3%",
+        "4.3%"
+      ],
+      "answer": 3,
+      "explain": "FY27 CPI projection was 5.3%; 4.3% is the core inflation projection and 5.2% was October's projection.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "core"
+    },
+    {
+      "id": "monetary-policy-008",
+      "q": "The MPC meeting held on 2-4 December 2026 was the MPC's:",
+      "options": [
+        "62nd meeting",
+        "64th meeting",
+        "63rd meeting",
+        "65th meeting",
+        "61st meeting"
+      ],
+      "answer": 1,
+      "explain": "Feb 2026 was the 59th; Apr 60th, Jun 61st, Aug 62nd, Oct 63rd, Dec 64th. Feb 2027 will be the 65th.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-009",
+      "q": "Consider the following about the December 2026 monetary policy:\n\nI. The stance of 'calibrated tightening' was retained.\nII. The decision on the size of the hike was taken by a 5-1 vote.\nIII. The minutes were scheduled for release on 18 December 2026.\n\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I only",
+        "II and III only",
+        "I and III only",
+        "I, II and III"
+      ],
+      "answer": 4,
+      "explain": "All three are correct: stance retained, 5-1 on size (Nagesh Kumar for 25 bps), minutes on 18 Dec (14th day).",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-010",
+      "q": "The next MPC meeting after December 2026 is scheduled for:",
+      "options": [
+        "4-6 February 2027",
+        "5-7 February 2027",
+        "3-5 February 2027",
+        "10-12 February 2027",
+        "28-30 January 2027"
+      ],
+      "answer": 2,
+      "explain": "The Dec 2026 resolution fixed the next meeting for 3-5 Feb 2027. 4-6 Feb was the 2026 date.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "core"
+    },
+    {
+      "id": "monetary-policy-011",
+      "q": "In December 2026 the MPC projected CPI inflation for Q3 2026-27 (Oct-Dec) at:",
+      "options": [
+        "6.3%",
+        "6.1%",
+        "5.8%",
+        "6.0%",
+        "5.3%"
+      ],
+      "answer": 0,
+      "explain": "Q3 6.3%, Q4 6.1%, Q1 2027-28 5.8%, Q2 2027-28 5.3%. 6.0% was October's Q3 projection.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-012",
+      "q": "According to the December 2026 MPC resolution, headline CPI inflation crossed the 6% upper tolerance level for the first time in two years in:",
+      "options": [
+        "August 2026",
+        "September 2026",
+        "November 2026",
+        "October 2026",
+        "July 2026"
+      ],
+      "answer": 3,
+      "explain": "October CPI was 6.1% (September 5.5%). November data (6.17%) came out only on 14 Dec, after the policy.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "core"
+    },
+    {
+      "id": "monetary-policy-014",
+      "q": "At its October 2026 meeting, the MPC raised the repo rate by 25 bps and changed its stance from 'neutral' to:",
+      "options": [
+        "Withdrawal of accommodation",
+        "Accommodative",
+        "Tightening bias",
+        "Hawkish pause",
+        "Calibrated tightening"
+      ],
+      "answer": 4,
+      "explain": "On 7 Oct 2026 the stance moved to 'calibrated tightening', signalling that cuts are off the table.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+      "tag": "mpc-2026",
+      "level": "core"
+    },
+    {
+      "id": "monetary-policy-015",
+      "q": "Consider the following about the MPC meeting of 5-7 October 2026:\n\nI. The repo rate was raised by 25 bps to 5.50%.\nII. The rate decision was passed by a 4-2 vote.\nIII. Two external members wanted the stance kept at neutral.\n\nWhich of the above is/are correct?",
+      "options": [
+        "I only",
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": 2,
+      "explain": "The rate hike was unanimous (6-0), so II is wrong. Dr Nagesh Kumar and Prof. Ram Singh wanted a neutral stance.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+      "tag": "mpc-2026",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-016",
+      "q": "In how many of the six MPC meetings held in calendar year 2026 was the repo rate left unchanged?",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "2",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Feb, Apr, Jun and Aug 2026 were holds at 5.25%; Oct (+25 bps) and Dec (+50 bps) were hikes.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-017",
+      "q": "At the February 2026 MPC meeting the repo rate was held unanimously, but Prof. Ram Singh dissented on the stance. Which stance did he prefer?",
+      "options": [
+        "Neutral",
+        "Calibrated tightening",
+        "Withdrawal of accommodation",
+        "Accommodative",
+        "Tightening"
+      ],
+      "answer": 3,
+      "explain": "On 6 Feb 2026 Prof. Ram Singh wanted the stance changed from neutral to accommodative; inflation was then very low (Dec 2025 CPI 1.3%).",
+      "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62169",
+      "tag": "mpc-2026",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-018",
+      "q": "In April 2026, in its first projections on the new CPI series (2024=100), the MPC projected 2026-27 CPI inflation at:",
+      "options": [
+        "4.0%",
+        "4.6%",
+        "5.1%",
+        "4.2%",
+        "5.3%"
+      ],
+      "answer": 1,
+      "explain": "April 2026 projection was 4.6%; it rose to 5.1% in June, 5.0% in August, 5.2% in October and 5.3% in December.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62514",
+      "tag": "mpc-2026",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-019",
+      "q": "From February to August 2026 the policy repo rate was held unchanged at:",
+      "options": [
+        "5.50%",
+        "5.00%",
+        "6.00%",
+        "6.25%",
+        "5.25%"
+      ],
+      "answer": 4,
+      "explain": "Repo stayed at 5.25% (set by the 5 Dec 2025 cut) through the Feb, Apr, Jun and Aug 2026 meetings.",
+      "src": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63287",
+      "tag": "mpc-2026",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-020",
+      "q": "By how much did the policy repo rate rise in total during calendar year 2026?",
+      "options": [
+        "50 bps",
+        "100 bps",
+        "75 bps",
+        "25 bps",
+        "125 bps"
+      ],
+      "answer": 2,
+      "explain": "5.25% to 5.50% in October (+25) and to 6.00% in December (+50): +75 bps.",
+      "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "tag": "mpc-2026",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-021",
+      "q": "The current inflation target of 4% CPI with a 2%-6% band applies for the period:",
+      "options": [
+        "1 April 2026 to 31 March 2031",
+        "1 April 2021 to 31 March 2026",
+        "1 January 2026 to 31 December 2030",
+        "1 April 2026 to 31 March 2030",
+        "1 October 2026 to 30 September 2031"
+      ],
+      "answer": 0,
+      "explain": "Notified on 25 Mar 2026 for five years, 1 Apr 2026 to 31 Mar 2031; the earlier period ended 31 Mar 2026.",
+      "src": "https://theprint.in/economy/govt-asks-rbi-to-maintain-retail-inflation-at-4-pc-till-mar-2031/2888807",
+      "tag": "framework",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-022",
+      "q": "Under which section of the RBI Act, 1934 does the Central Government, in consultation with RBI, set the inflation target?",
+      "options": [
+        "Section 45ZB",
+        "Section 45ZI",
+        "Section 45ZN",
+        "Section 45ZA",
+        "Section 45ZM"
+      ],
+      "answer": 3,
+      "explain": "45ZA = inflation target; 45ZB = constitution of MPC; 45ZI = meetings; 45ZN = failure; 45ZM = Monetary Policy Report.",
+      "src": "https://www.indiacode.nic.in/bitstream/123456789/2398/1/english1934.pdf",
+      "tag": "framework",
+      "level": "core"
+    },
+    {
+      "id": "monetary-policy-023",
+      "q": "The Monetary Policy Committee is constituted under which section of the RBI Act, 1934?",
+      "options": [
+        "Section 45ZA",
+        "Section 45ZB",
+        "Section 45ZC",
+        "Section 45ZL",
+        "Section 17(12AB)"
+      ],
+      "answer": 1,
+      "explain": "Section 45ZB constitutes the MPC; 17(12AB) defines the repo (Policy Rate).",
+      "src": "https://www.indiacode.nic.in/bitstream/123456789/2398/1/english1934.pdf",
+      "tag": "framework",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-024",
+      "q": "Under the inflation targeting framework, RBI is deemed to have failed to meet the target if average CPI inflation is outside the 2%-6% band for:",
+      "options": [
+        "Any two consecutive quarters",
+        "Any six consecutive months",
+        "Any four quarters in a financial year",
+        "Two consecutive financial years",
+        "Any three consecutive quarters"
+      ],
+      "answer": 4,
+      "explain": "Failure = average inflation above 6% or below 2% for any three consecutive quarters; RBI must then report to the Government (s.45ZN).",
+      "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344",
+      "tag": "framework",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-025",
+      "q": "What is the quorum for a meeting of the Monetary Policy Committee?",
+      "options": [
+        "3 members",
+        "5 members",
+        "4 members",
+        "All 6 members",
+        "2 members"
+      ],
+      "answer": 2,
+      "explain": "Quorum is 4, including the Governor (or the Deputy Governor in his absence).",
+      "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344",
+      "tag": "framework",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-026",
+      "q": "The minutes of an MPC meeting are published on:",
+      "options": [
+        "The 14th day after the meeting",
+        "The 7th day after the meeting",
+        "The day of the meeting",
+        "The 21st day after the meeting",
+        "The 30th day after the meeting"
+      ],
+      "answer": 0,
+      "explain": "The resolution comes out on the last day; minutes on the 14th day (e.g. Dec 4 meeting, minutes Dec 18).",
+      "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344",
+      "tag": "framework",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-027",
+      "q": "Consider the following about the MPC:\n\nI. Three of its six members are appointed by the Central Government.\nII. External members are eligible for reappointment after their four-year term.\nIII. In case of a tie, the Governor has a second or casting vote.\n\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I only",
+        "I and III only",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explain": "External members serve 4 years and are not eligible for reappointment, so II is wrong.",
+      "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344",
+      "tag": "framework",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-028",
+      "q": "Under the RBI Act, the 'Policy Rate' means:",
+      "options": [
+        "The Bank Rate",
+        "The repo rate under the Liquidity Adjustment Facility",
+        "The MSF rate",
+        "The SDF rate",
+        "The weighted average call rate"
+      ],
+      "answer": 1,
+      "explain": "Section 2 defines Policy Rate as the rate for repo transactions under section 17(12AB), i.e. the LAF repo rate. WACR is the operating target, not the policy rate.",
+      "src": "https://www.indiacode.nic.in/bitstream/123456789/2398/1/english1934.pdf",
+      "tag": "framework",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-029",
+      "q": "How often must RBI publish the Monetary Policy Report under section 45ZM of the RBI Act?",
+      "options": [
+        "Once a year",
+        "Once every quarter",
+        "After every MPC meeting",
+        "Once every two months",
+        "Once every six months"
+      ],
+      "answer": 4,
+      "explain": "The MPR is published once every six months.",
+      "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344",
+      "tag": "framework",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-030",
+      "q": "Which of the following is the operating target of monetary policy in India, retained under the revised liquidity framework of September 2025?",
+      "options": [
+        "91-day T-bill yield",
+        "10-year G-sec yield",
+        "Overnight weighted average call rate (WACR)",
+        "Tri-party repo (TREPS) rate",
+        "Reserve money growth"
+      ],
+      "answer": 2,
+      "explain": "RBI retained the overnight WACR as the operating target on 30 Sep 2025 and aims to keep it close to the repo rate.",
+      "src": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61317",
+      "tag": "liquidity",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-031",
+      "q": "Consider the following about RBI's Revised Liquidity Management Framework of 30 September 2025:\n\nI. The 7-day VRR/VRRR became the main liquidity operation.\nII. The 14-day VRR/VRRR main operation was discontinued.\nIII. The repo rate replaced the WACR as the operating target.\n\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I only",
+        "II only",
+        "I and III only",
+        "I, II and III"
+      ],
+      "answer": 0,
+      "explain": "The overnight WACR was retained as the operating target, so III is wrong.",
+      "src": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61317",
+      "tag": "liquidity",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-032",
+      "q": "What is the width of RBI's LAF corridor (MSF rate minus SDF rate)?",
+      "options": [
+        "25 bps",
+        "75 bps",
+        "100 bps",
+        "50 bps",
+        "40 bps"
+      ],
+      "answer": 3,
+      "explain": "SDF = repo - 25 bps and MSF = repo + 25 bps, so the symmetric corridor is 50 bps (now 5.75% to 6.25%).",
+      "src": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61317",
+      "tag": "liquidity",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-033",
+      "q": "Which facility, introduced in April 2022, lets RBI absorb surplus liquidity from banks without giving collateral and forms the floor of the LAF corridor?",
+      "options": [
+        "Marginal Standing Facility",
+        "Standing Deposit Facility",
+        "Fixed rate reverse repo",
+        "Market Stabilisation Scheme",
+        "Variable rate reverse repo"
+      ],
+      "answer": 1,
+      "explain": "The SDF (8 Apr 2022) is collateral-free and is the corridor floor. Reverse repo needs RBI to give G-secs as collateral.",
+      "src": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61317",
+      "tag": "liquidity",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-034",
+      "q": "What is the current Cash Reserve Ratio (CRR) for scheduled commercial banks?",
+      "options": [
+        "3.5% of NDTL",
+        "4.0% of NDTL",
+        "2.5% of NDTL",
+        "4.5% of NDTL",
+        "3.0% of NDTL"
+      ],
+      "answer": 4,
+      "explain": "CRR was cut from 4% to 3% in four steps; 3% applies from the fortnight beginning 29 Nov 2025 and was unchanged through 2026.",
+      "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160",
+      "tag": "crr-slr",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-035",
+      "q": "The CRR reached its current level of 3% from the reporting fortnight beginning:",
+      "options": [
+        "6 September 2025",
+        "1 November 2025",
+        "29 November 2025",
+        "1 December 2026",
+        "16 October 2026"
+      ],
+      "answer": 2,
+      "explain": "Steps: 3.75% (6 Sep), 3.5% (4 Oct), 3.25% (1 Nov) and 3.0% (29 Nov 2025). Oct/Dec 2026 dates relate to daily CRR maintenance.",
+      "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160",
+      "tag": "crr-slr",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-036",
+      "q": "Consider the following about reserve requirements:\n\nI. SLR is currently 18% of NDTL.\nII. RBI can set SLR up to 40% under section 24 of the Banking Regulation Act.\nIII. RBI pays interest to banks on CRR balances.\n\nWhich of the above is/are correct?",
+      "options": [
+        "I and II only",
+        "I only",
+        "II and III only",
+        "I and III only",
+        "I, II and III"
+      ],
+      "answer": 0,
+      "explain": "No interest is paid on CRR balances, so III is wrong.",
+      "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160",
+      "tag": "crr-slr",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-037",
+      "q": "Banks maintain CRR with RBI under which provision?",
+      "options": [
+        "Section 24 of the Banking Regulation Act, 1949",
+        "Section 17 of the RBI Act, 1934",
+        "Section 35A of the Banking Regulation Act, 1949",
+        "Section 42 of the RBI Act, 1934",
+        "Section 45ZB of the RBI Act, 1934"
+      ],
+      "answer": 3,
+      "explain": "CRR: s.42 RBI Act. SLR: s.24 BR Act.",
+      "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160",
+      "tag": "crr-slr",
+      "level": "extra",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-038",
+      "q": "Consider the following about daily CRR maintenance in 2026:\n\nI. RBI raised the minimum daily CRR from 90% to 99% of the requirement from the fortnight beginning 16 October 2026.\nII. It was brought back to 90% from the fortnight beginning 1 December 2026.\nIII. The headline CRR was raised to 4% along with these changes.\n\nWhich of the above is/are correct?",
+      "options": [
+        "I only",
+        "I and II only",
+        "II only",
+        "I, II and III",
+        "II and III only"
+      ],
+      "answer": 1,
+      "explain": "The headline CRR stayed at 3%; only the daily minimum changed (circulars of 9 Oct and 27 Nov 2026).",
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13759",
+      "tag": "crr-slr",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-039",
+      "q": "After the December 2026 policy, penal interest for a bank's CRR shortfall at 'Bank Rate + 3 percentage points' is:",
+      "options": [
+        "8.75%",
+        "9.00%",
+        "11.25%",
+        "9.50%",
+        "9.25%"
+      ],
+      "answer": 4,
+      "explain": "Bank Rate rose to 6.25%, so Bank Rate + 3 = 9.25% (was 8.75%); Bank Rate + 5 = 11.25%.",
+      "src": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13777",
+      "tag": "crr-slr",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-040",
+      "q": "Which of the following is a qualitative (selective) instrument of monetary policy?",
+      "options": [
+        "Cash Reserve Ratio",
+        "Open Market Operations",
+        "Margin requirements on secured loans",
+        "Repo rate",
+        "Statutory Liquidity Ratio"
+      ],
+      "answer": 2,
+      "explain": "Margin requirements, moral suasion, selective credit control and direct action are qualitative; the rest are quantitative.",
+      "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344",
+      "tag": "tools",
+      "level": "core"
+    },
+    {
+      "id": "monetary-policy-041",
+      "q": "The Market Stabilisation Scheme (MSS), introduced in 2004, is mainly used to:",
+      "options": [
+        "Sterilise surplus liquidity from large capital inflows by issuing T-bills/dated securities",
+        "Inject liquidity during a banking crisis",
+        "Fund the Government's fiscal deficit",
+        "Stabilise the stock market",
+        "Provide refinance to NBFCs"
+      ],
+      "answer": 0,
+      "explain": "MSS securities absorb excess rupee liquidity created by forex purchases; the money is not used by the Government.",
+      "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344",
+      "tag": "tools",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-042",
+      "q": "Under the External Benchmark Based Lending Rate (EBLR) system, effective 1 October 2019, the interest rate on the loan must be reset at least once every:",
+      "options": [
+        "One month",
+        "Six months",
+        "One year",
+        "Three months",
+        "Two years"
+      ],
+      "answer": 3,
+      "explain": "EBLR loans (new floating retail and MSE loans) must be reset at least once in three months, which speeds up transmission.",
+      "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344",
+      "tag": "transmission",
+      "level": "core"
+    },
+    {
+      "id": "monetary-policy-043",
+      "q": "Which of the following is called 'broad money' in India?",
+      "options": [
+        "M0",
+        "M3",
+        "M1",
+        "M2",
+        "M4"
+      ],
+      "answer": 1,
+      "explain": "M3 = M1 + time deposits with banks is broad money; M1 is narrow money; M0 is reserve money.",
+      "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344",
+      "tag": "money-supply",
+      "level": "core"
+    },
+    {
+      "id": "monetary-policy-044",
+      "q": "The money multiplier in India is measured as:",
+      "options": [
+        "M1 / M0",
+        "M0 / M3",
+        "M3 / M1",
+        "Nominal GDP / M3",
+        "M3 / M0"
+      ],
+      "answer": 4,
+      "explain": "Money multiplier = broad money (M3) / reserve money (M0). Nominal GDP / M3 is the velocity of money.",
+      "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344",
+      "tag": "money-supply",
+      "level": "core"
+    },
+    {
+      "id": "monetary-policy-045",
+      "q": "Which of the following are components of reserve money (M0)?\n\nI. Currency in circulation\nII. Bankers' deposits with RBI\nIII. Time deposits of the public with banks",
+      "options": [
+        "I only",
+        "II and III only",
+        "I and II only",
+        "I, II and III",
+        "I and III only"
+      ],
+      "answer": 2,
+      "explain": "M0 = currency in circulation + bankers' deposits with RBI + other deposits with RBI. Time deposits are part of M3.",
+      "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344",
+      "tag": "money-supply",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-046",
+      "q": "The new CPI series released by MoSPI on 12 February 2026 has which base year?",
+      "options": [
+        "2024=100",
+        "2022-23=100",
+        "2023=100",
+        "2012=100",
+        "2011-12=100"
+      ],
+      "answer": 0,
+      "explain": "The new CPI uses 2024=100 (old series 2012=100). The new WPI uses 2022-23.",
+      "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212787501.pdf",
+      "tag": "inflation",
+      "level": "core"
+    },
+    {
+      "id": "monetary-policy-047",
+      "q": "Consider the following about the new CPI series (2024=100):\n\nI. It has 358 items, up from 299 in the 2012 series.\nII. Its weights come from the Household Consumption Expenditure Survey 2023-24.\nIII. The weight of food and beverages is higher than in the 2012 series.\n\nWhich of the above is/are correct?",
+      "options": [
+        "I only",
+        "II and III only",
+        "I, II and III",
+        "I and II only",
+        "III only"
+      ],
+      "answer": 3,
+      "explain": "Food and beverages weight fell to 36.75% from 45.86%, so III is wrong.",
+      "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212787501.pdf",
+      "tag": "inflation",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-048",
+      "q": "All-India CPI inflation for November 2026 (provisional, released 14 December 2026) was:",
+      "options": [
+        "6.09%",
+        "6.17%",
+        "5.54%",
+        "6.74%",
+        "9.04%"
+      ],
+      "answer": 1,
+      "explain": "Nov 2026 CPI 6.17%; Oct final 6.09%; rural 6.74%; food (CFPI) 9.04%.",
+      "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349348&reg=48&lang=2",
+      "tag": "inflation",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-049",
+      "q": "WPI inflation for November 2026 was:",
+      "options": [
+        "12.29%",
+        "11.39%",
+        "9.35%",
+        "31.22%",
+        "11.92%"
+      ],
+      "answer": 4,
+      "explain": "Nov WPI 11.92% (Oct 12.29%). 31.22% was fuel and power; 9.35% primary articles.",
+      "src": "https://www.businesstoday.in/india/story/indias-wholesale-inflation-eases-to-11-92-in-november-why-fuel-and-power-remain-a-concern-573067-2026-12-14",
+      "tag": "inflation",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-050",
+      "q": "Consider the following about the new WPI series launched on 15 June 2026:\n\nI. Its base year is 2022-23.\nII. It is compiled by the Office of the Economic Adviser, DPIIT.\nIII. Its basket has fewer items than the 2011-12 series.\n\nWhich of the above is/are correct?",
+      "options": [
+        "I only",
+        "II and III only",
+        "I and II only",
+        "I and III only",
+        "I, II and III"
+      ],
+      "answer": 2,
+      "explain": "The basket grew from 697 to 957 items, so III is wrong.",
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2267963",
+      "tag": "inflation",
+      "level": "core"
+    },
+    {
+      "id": "monetary-policy-051",
+      "q": "What was India's foreign exchange reserves level for the week ended 18 December 2026?",
+      "options": [
+        "USD 700.87 billion",
+        "USD 702.04 billion",
+        "USD 785.71 billion",
+        "USD 698.59 billion",
+        "USD 680.87 billion"
+      ],
+      "answer": 0,
+      "explain": "Reserves fell USD 1.17 bn to 700.87 bn (from 702.04 bn). 785.71 bn is the all-time high.",
+      "src": "https://www.businessworld.in/article/india-s-forex-reserves-fall-1-17-billion-to-700-87-billion-640042",
+      "tag": "forex",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-052",
+      "q": "India's forex reserves hit their all-time high of about USD 785.7 billion in the week ended:",
+      "options": [
+        "21 August 2026",
+        "11 September 2026",
+        "27 September 2024",
+        "4 September 2026",
+        "18 December 2026"
+      ],
+      "answer": 3,
+      "explain": "Reserves jumped a record USD 44.9 bn to 785.71 bn in the week ended 4 Sep 2026, on swap-window inflows; the next week they fell to 780.8 bn.",
+      "src": "https://theprint.in/economy/record-weekly-jump-of-usd-44-9-bn-takes-forex-reserves-to-new-lifetime-high-of-usd-785-71-bn/3040382/",
+      "tag": "forex",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-053",
+      "q": "Under RBI's 2026 swap facility for fresh FCNR(B) deposits (circular of 8 June 2026), which statement is correct?",
+      "options": [
+        "Deposits of any tenor above one year were eligible",
+        "Deposits of 3 to 5 years tenor were swapped with RBI at par, both legs at the FBIL reference rate",
+        "The swap was available in any convertible currency",
+        "The swap window for FCNR(B) deposits stayed open till 31 December 2026",
+        "Banks paid a fixed 3.5% swap premium to RBI"
+      ],
+      "answer": 1,
+      "explain": "Swaps were USD-only, at the FBIL reference rate on both legs, for 3-5 year deposits. The FCNR(B) window closed for deposits up to 31 Aug 2026; ECB/OFCB stayed open till 31 Dec.",
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13468",
+      "tag": "forex",
+      "level": "extra"
+    },
+    {
+      "id": "monetary-policy-054",
+      "q": "Consider the following about the Liberalised Remittance Scheme (LRS):\n\nI. A resident individual can remit up to USD 2,50,000 per financial year.\nII. Minors are not eligible.\nIII. PAN is mandatory for LRS transactions through authorised persons.\n\nWhich of the above is/are correct?",
+      "options": [
+        "I only",
+        "I and II only",
+        "II and III only",
+        "I, II and III",
+        "I and III only"
+      ],
+      "answer": 4,
+      "explain": "All resident individuals including minors can use LRS (a guardian countersigns for a minor), so II is wrong.",
+      "src": "https://rbi.org.in/Scripts/FAQView.aspx?Id=115",
+      "tag": "forex",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "monetary-policy-055",
+      "q": "Under the ECB framework amended on 16 February 2026, which of the following is correct?",
+      "options": [
+        "The ECB limit was cut to USD 500 million",
+        "Minimum average maturity was raised to 5 years for all ECBs",
+        "The fixed all-in-cost ceiling was dropped; cost is now as per prevailing market conditions",
+        "LLPs were barred from raising ECBs",
+        "ECB proceeds can no longer be used for acquisitions"
+      ],
+      "answer": 2,
+      "explain": "The 2026 amendment (effective 16 Feb 2026) set the limit at the higher of USD 1 bn or 300% of net worth, standardised minimum average maturity at 3 years, made LLPs eligible and tied the all-in-cost to prevailing market conditions instead of a fixed cap.",
+      "src": "https://www.ey.com/en_in/technical/alerts-hub/2026/03/rbi-has-revised-the-borrowing-and-lending-framework",
+      "tag": "forex",
+      "level": "extra"
+    }
+  ],
+  "sources": [
+    {
+      "title": "RBI: MPC resolution, 4 Dec 2026 (64th meeting)",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    },
+    {
+      "title": "RBI: MPC resolution, 7 Oct 2026 (63rd meeting)",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742"
+    },
+    {
+      "title": "RBI: MPC resolution, 5 Aug 2026 (62nd meeting)",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63287"
+    },
+    {
+      "title": "RBI: MPC resolution, 5 Jun 2026 (61st meeting)",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62863"
+    },
+    {
+      "title": "RBI: MPC resolution, 8 Apr 2026 (60th meeting)",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62514"
+    },
+    {
+      "title": "RBI: MPC resolution, 6 Feb 2026 (59th meeting)",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62169"
+    },
+    {
+      "title": "RBI: Master Direction on CRR and SLR (updated 27 Nov 2026)",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160"
+    },
+    {
+      "title": "RBI: daily CRR maintenance circular, 9 Oct 2026",
+      "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13736&Mode=0"
+    },
+    {
+      "title": "RBI: daily CRR maintenance circular, 27 Nov 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13759"
+    },
+    {
+      "title": "RBI: penal interest after Bank Rate change, 4 Dec 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13777"
+    },
+    {
+      "title": "RBI Act, 1934 (India Code)",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/2398/1/english1934.pdf"
+    },
+    {
+      "title": "RBI Report on Currency and Finance 2020-21, Ch. III (MPC process)",
+      "url": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344"
+    },
+    {
+      "title": "ThePrint: inflation target 4% notified to Mar 2031 (25 Mar 2026)",
+      "url": "https://theprint.in/economy/govt-asks-rbi-to-maintain-retail-inflation-at-4-pc-till-mar-2031/2888807"
+    },
+    {
+      "title": "RBI: Revised Liquidity Management Framework (30 Sep 2025)",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61317"
+    },
+    {
+      "title": "PIB: new CPI series 2024=100 (12 Feb 2026)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212787501.pdf"
+    },
+    {
+      "title": "PIB: CPI for November 2026 (14 Dec 2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349348&reg=48&lang=2"
+    },
+    {
+      "title": "PIB: new WPI series base 2022-23",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2267963"
+    },
+    {
+      "title": "Business Today: WPI November 2026 (14 Dec 2026)",
+      "url": "https://www.businesstoday.in/india/story/indias-wholesale-inflation-eases-to-11-92-in-november-why-fuel-and-power-remain-a-concern-573067-2026-12-14"
+    },
+    {
+      "title": "BusinessWorld: forex reserves, week ended 18 Dec 2026",
+      "url": "https://www.businessworld.in/article/india-s-forex-reserves-fall-1-17-billion-to-700-87-billion-640042"
+    },
+    {
+      "title": "ThePrint: forex reserves record USD 785.71 bn (week ended 4 Sep 2026)",
+      "url": "https://theprint.in/economy/record-weekly-jump-of-usd-44-9-bn-takes-forex-reserves-to-new-lifetime-high-of-usd-785-71-bn/3040382/"
+    },
+    {
+      "title": "RBI: Swap facility for FCNR(B) deposits, 8 Jun 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13468"
+    },
+    {
+      "title": "RBI: swap facility inflows to 31 Aug 2026",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63502"
+    },
+    {
+      "title": "RBI: swap facility cut-off dates, 14 Aug 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63378"
+    },
+    {
+      "title": "RBI FAQ: Liberalised Remittance Scheme",
+      "url": "https://rbi.org.in/Scripts/FAQView.aspx?Id=115"
+    },
+    {
+      "title": "EY: RBI revised ECB/borrowing framework (effective 16 Feb 2026)",
+      "url": "https://www.ey.com/en_in/technical/alerts-hub/2026/03/rbi-has-revised-the-borrowing-and-lending-framework"
+    },
+    {
+      "title": "Business Standard: repo cut to 5.25%, 5 Dec 2025",
+      "url": "https://www.business-standard.com/amp/finance/news/rbi-cuts-repo-rate-25-bps-to-5-25-pc-keeps-stance-neutral-announces-omo-125120500284_1.html"
+    }
+  ]
+}
