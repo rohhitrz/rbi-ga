@@ -44,9 +44,9 @@ export function keepReadingPosition(change: () => void) {
   let anchor: Element | null = null;
   let before = 0;
   try {
-    const header = document.querySelector('header');
-    const y = (header?.getBoundingClientRect().bottom ?? 0) + 8;
-    anchor = window.scrollY > 0 ? document.elementFromPoint(window.innerWidth / 2, y) : null;
+    // A point well below the sticky header and topic tabs, so the anchor is page content.
+    const y = Math.round(window.innerHeight * 0.4);
+    anchor = window.scrollY > 0 ? document.elementFromPoint(Math.round(window.innerWidth / 2), y) : null;
     before = anchor?.getBoundingClientRect().top ?? 0;
   } catch {
     anchor = null;
