@@ -85,7 +85,7 @@ export function TopicPage({ topic, section, heading }: { topic: Topic; section?:
 
         {repeats.length > 0 && (
           <section className="asked" aria-labelledby="asked-h">
-            <h2 id="asked-h">Asked often in past papers</h2>
+            <h2 id="asked-h">Themes asked in past papers</h2>
             <ul>
               {repeats.slice(0, 5).map((r, i) => (
                 <li key={i}>

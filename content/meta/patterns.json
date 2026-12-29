@@ -1,693 +1,693 @@
 {
- "asOf": "2026-12-29",
- "intro": "What GA has looked like in RBI Grade B Phase 1 (2021–2026), RBI Assistant Mains, NABARD and SEBI Grade A Phase 1, and the banking part of IBPS/SBI PO Mains, built from coaching sites' memory-based recalls (not official papers). Banking, payments and RBI facts plus economy data carry the most weight in RBI papers, while general current affairs and static GK fill the rest. Most questions are one-liners about the last 4–6 months.",
- "notes": "**Note:** all question lists are candidates' memory-based recalls posted by coaching sites (some recalled answers are wrong). Use them to learn *what kind* of question comes, not as an answer key.\n\n### How GA is set in these exams\n- **RBI Grade B Phase 1:** 80 GA questions in 25 minutes. This is the closest model for your Paper I (50 questions, 30 minutes, 5 options, −1/3).\n- **RBI Assistant Mains:** 40 GA questions, mostly current affairs (CA) plus a little banking.\n- **NABARD Grade A and SEBI Grade A Phase 1:** only 20 GA questions each. NABARD is mostly general CA. SEBI leans to finance and schemes.\n- **IBPS PO and SBI PO Mains:** 35–60 GA questions. Banking and finance make up roughly a quarter to two-fifths of them.\n\n### RBI Grade B Phase 1 GA: question counts by area (out of 80)\nCounts are EduTap's per-year tags, grouped into six areas.\n\n| Area | 2023 | 2024 | 2025 | 2026 |\n|---|---|---|---|---|\n| RBI notifications + finance and banking (static and CA) | 19 | 30 | 24 | 14 |\n| Economy, social and agriculture CA | 18 | 8 | 15 | 15 |\n| Reports and indices | 12 | 15 | 7 | 10 |\n| Government schemes and initiatives | 10 | 7 | 2 | 7 |\n| Static GK | 7 | 4 | 7 | 16 |\n| General CA (sports, awards, defence, S&T, days, people, firsts) | 14 | 14 | 25 | 18 |\n\n2024 totals 78 (as in EduTap's table). Adda247's own mapping shows RBI/banking regulation rising 8 → 20 (2019 → 2024) while pure CA fell 46 → 14.\n\n### The trend\n- **Up to 2024:** the core (RBI, banking, economy, reports, schemes) grew every year, peaking in 2024 at about 60 of 80 questions.\n- **2025 and 2026:** the paper swung back towards general CA and static GK. In 2026, static GK made up 16 of 80 questions.\n- **Bank PO Mains (2024–2026):** banking and finance questions are steadily about 9–22 of 35–60. They are mostly RBI rules, payment systems and bank news.\n\n**Takeaway:** expect a large banking, payments and economy block, but plan for a quarter or more of general CA and static GK.\n\n### What keeps coming back\nExact facts recur less than *types* of fact:\n- **Numeric limits:** RTGS minimum, UPI Lite/123PAY limits, minimum NOF/net worth (NBFC, HFC, payment aggregator, MFI), DICGC cover, Local Area Bank and UCB tier limits, Mudra.\n- **Index weights:** FI-Index (Usage heaviest), RBI-DPI (Payment Performance heaviest).\n- **Who runs or regulates what:** RBI vs NPCI systems, AIFIs, SEBI, PFRDA, NCFE.\n- **RBI's new portals/frameworks** (PRAVAAH, FREE-AI, MuleHunter.AI, SAKSHAM), **e-Rupee**, **SGB and gold loans**, **DEA Fund**.\n- **General CA (most frequent of all):** India's rank in global reports, grouping members, heads of bodies, acronym expansions.\n- **Static GK:** dams–rivers, parks and Ramsar sites, Constitution schedules, UNESCO sites, days.\n\n**Exact facts that came back:** RTGS minimum (RBI Gr B 2021, 2026); ISRO's founding year (RBI Gr B 2025, NABARD 2025); CWG 2030 host (NABARD 2025, SBI PO 2026); Local Area Bank bulk-deposit limit (RBI Gr B 2024, SBI PO May 2025); CD minimum maturity (SBI PO May 2025, 2026); PRAVAAH (three exams, 2025–26).\n\n### Question styles\n- **About 75–85% direct one-liners** (\"minimum…\", \"who launched…\", \"where is…\").\n- **About 10–20% statement or multi-select** (\"which are correct\", \"all of the above\"; about nine \"all of the above\" answers in RBI Gr B 2024).\n- **About 3–5% matching** (dam–river, revolution–pioneer, institution–role).\n- **Negative stems are common** (\"which is NOT a member/component/AIFI\"; about eight in RBI Gr B 2026).\n- **Exact numbers decide the hard ones:** limits, weights, net worth, counts.\n\n### How far back current affairs go\n- **Mostly the last 3–6 months** (RBI Gr B 2025: 6 months; SBI/IBPS PO: 4–5; SEBI: 3–4, a few 5–8).\n- **Budget, Economic Survey, RBI Annual Report and FSR go back about a year.**\n- **For 18 Jan 2027:** focus on Jul 2026–Jan 2027, plus Budget 2026-27, Economic Survey 2025-26, RBI Annual Report 2025-26 and the Jun/Dec 2026 FSRs.\n\n### Difficulty and good attempts (as reported)\n| Exam | Difficulty | Good attempts |\n|---|---|---|\n| RBI Grade B 2024 | easy–moderate | about 50–53 of 80 |\n| RBI Grade B 2025 | moderate–difficult | – |\n| RBI Grade B 2026 | moderate | about 35–40 of 80 (Shift 1) |\n| RBI Assistant Mains 2026 | – | about 27–32 of 40 |\n| SEBI 2026 GA | – | about 10–12 of 20 |\n\nGood attempts usually sit at **45–70% of the section**.\n\n### Attempt strategy for 50 questions in 30 minutes, −1/3\n**The time budget is 36 seconds a question.** GA is pure recall: you either know it in a few seconds or you don't.\n\n1. **First pass (about 15 min):** answer everything you are sure of; don't linger.\n2. **Second pass:** return to questions where you can cut options.\n3. **Guess only after cutting options** (simple arithmetic, not a coaching claim): a blind guess among 5 loses about 0.07 marks on average; among 3 it gains about 0.11; between 2 about 0.33.\n4. **Read negative stems twice** (\"NOT\", \"incorrect\", \"exception\").\n5. **\"All of the above\" was often right in recalled keys**, but check each statement.\n6. **Leave the rest blank**, especially limits or dates you have no feel for.",
- "repeats": [
-  {
-   "theme": "Full form or one letter of an acronym",
-   "detail": "What does a given letter stand for in a scheme, portal, regulator or mission name (e.g. the 'V' in PRAVAAH, the 'R' in CRA or DRHP, the 'E' in AERB). New acronyms appear every cycle, so learn the expansions of every new RBI/GoI portal and scheme you read.",
-   "kind": "update",
-   "topic": "rbi-in-news",
-   "seen": "RBI Gr B 2021, 2022, 2023, 2025, 2026; SEBI 2024, Jan 2026; RBI Asst Mains 2026; SBI PO Mains May 2025, Sep 2025, 2026; IBPS PO Mains 2024, 2025, 2026",
-   "rank": 1
-  },
-  {
-   "theme": "Heads and appointments",
-   "detail": "Who currently heads a body or was newly appointed (SEBI, NSE, BSE, LIC, CBIC, ICMR, CII, service chiefs, G20/B20 roles, WTO/FATF heads, India's EDs at World Bank/NDB). Asked as 'who is the current…' or 'X was earlier head of which bank'.",
-   "kind": "update",
-   "topic": "ca-people-awards",
-   "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2025, 2026; SEBI Jan 2026; RBI Asst Mains 2026; NABARD 2025; SBI PO Mains Sep 2025, 2026; IBPS PO Mains 2024",
-   "rank": 2
-  },
-  {
-   "theme": "Climate, energy missions and summits",
-   "detail": "Ethanol blending target and year, Green Hydrogen Mission period, renewable targets, net-zero year, COP and IUCN hosts, Panchamrit, BBNJ (High Seas Treaty).",
-   "kind": "update",
-   "topic": "economy-data",
-   "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2025, 2026; NABARD 2024, 2025; RBI Asst Mains 2023; IBPS PO Mains 2024; SBI PO Mains May 2025",
-   "rank": 3
-  },
-  {
-   "theme": "Macro data: GDP, GST, FDI, exports, CAD, ratings",
-   "detail": "Latest GDP growth and India's nominal GDP rank; monthly GST collections and top states; top FDI sources and destination states; top export sector/state; current account deficit; sovereign rating; NSO surveys (AIDIS, ASUSE, NFHS).",
-   "kind": "update",
-   "topic": "economy-data",
-   "seen": "RBI Gr B 2022, 2023, 2024, 2025, 2026; NABARD 2024; RBI Asst Mains 2026; SBI PO Mains May 2025, Sep 2025; IBPS PO Mains 2025",
-   "rank": 4
-  },
-  {
-   "theme": "India's rank / top country in global reports",
-   "detail": "India's rank, the top country, or who publishes a report (Global Gender Gap, GII, HDI, EPI, Global Peace Index, Press Freedom, SDG Index, Travel & Tourism, Commitment to Development, Global Economic Prospects). Often 'which country is NOT in the top 5'. Learn the latest edition only.",
-   "kind": "update",
-   "topic": "reports-indices",
-   "seen": "RBI Gr B 2021, 2023, 2024, 2025, 2026; NABARD 2025; SEBI 2024; SBI PO Mains 2026; IBPS PO Mains 2025",
-   "rank": 5
-  },
-  {
-   "theme": "Membership of groupings",
-   "detail": "Which country is / is not a member of a grouping, or common to two groupings (BIMSTEC and ASEAN, OPEC, OECD, BRICS and its partners, SCO, EFTA, Five Eyes, Commonwealth, EAEU, Colombo Security Conclave), newest member, year founded. Memberships change, so check the current list.",
-   "kind": "update",
-   "topic": "intl-orgs",
-   "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2025, 2026; NABARD 2025; IBPS PO Mains 2025; SBI PO Mains May 2025",
-   "rank": 6
-  },
-  {
-   "theme": "International financial institutions and foreign banks",
-   "detail": "HQ, founding year, role or members of ECB, US Fed, BIS, FSB, IMF, World Bank, ADB, NDB; post-WW2 exchange-rate system; country of origin of foreign banks and agencies (e.g. BNP Paribas, Mitsui, CTBC, R&I).",
-   "kind": "static",
-   "topic": "intl-orgs",
-   "seen": "RBI Gr B 2021, 2022, 2023, 2025, 2026; SEBI 2024; RBI Asst Mains 2026; SBI PO Mains Sep 2025, 2026",
-   "rank": 7
-  },
-  {
-   "theme": "Banking news: tie-ups, launches, penalties, licences",
-   "detail": "Which bank signed an MoU / launched a product / opened an overseas branch; which entity RBI penalised or licensed (NBFC penalties, fintech NBFC licence, payments bank action, AD-II licence).",
-   "kind": "update",
-   "topic": "banking-news",
-   "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2026; IBPS PO Mains 2024, 2026; SBI PO Mains 2026",
-   "rank": 8
-  },
-  {
-   "theme": "Union Budget allocations and fiscal numbers",
-   "detail": "Allocation to a scheme or sector, new funds announced, fiscal deficit target, FRBM, Finance Commission chair and award period. Asked from the latest Budget only.",
-   "kind": "update",
-   "topic": "budget-schemes",
-   "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2026; SEBI Jan 2026; SBI PO Mains May 2025; IBPS PO Mains 2024",
-   "rank": 9
-  },
-  {
-   "theme": "Which regulator does what; market rules",
-   "detail": "Regulator of VCFs, REITs/InvITs, pensions, IFSC (GIFT City); T+1 settlement; SME IPO price band cap; F&O limits; basic demat thresholds; FDI cap in insurance; depository promoters.",
-   "kind": "update",
-   "topic": "markets-regulators",
-   "seen": "RBI Gr B 2022, 2024, 2025; NABARD 2024; SEBI 2024, Jan 2026; RBI Asst Mains 2026; IBPS PO Mains 2024",
-   "rank": 10
-  },
-  {
-   "theme": "National parks, tiger reserves, Ramsar sites, biosphere reserves",
-   "detail": "Which state has a park; largest / second-largest Ramsar site; Project Tiger (reserves then vs now, densest reserves); Project Cheetah site; biosphere reserves; biodiversity hotspots.",
-   "kind": "static",
-   "topic": "static-gk",
-   "seen": "RBI Gr B 2021, 2023, 2026; NABARD 2025; RBI Asst Mains 2023, 2026; SBI PO Mains Sep 2025, 2026",
-   "rank": 11
-  },
-  {
-   "theme": "Constitution, polity and national history",
-   "detail": "Schedules (4th, 7th, 10th), fundamental rights, posts not appointed by the President, VP vacancy rules, bicameral states, Lok Sabha seats; founding-era personalities and dates (first/second President, Sardar title, memorials).",
-   "kind": "static",
-   "topic": "static-gk",
-   "seen": "RBI Gr B 2021, 2023, 2024, 2025, 2026; RBI Asst Mains 2023, 2026; SBI PO Mains 2026",
-   "rank": 12
-  },
-  {
-   "theme": "Important days and their themes",
-   "detail": "Date of a national/international day (World Water Day, Environment Day, Yoga Day, Milk Day, Human Rights Day, Coal Miners' Day, GST Day, Parakram Diwas, Consumer Rights Day). Dates are static; the year's theme changes.",
-   "kind": "static",
-   "topic": "static-gk",
-   "seen": "RBI Gr B 2021, 2022, 2025, 2026; NABARD 2025; RBI Asst Mains 2026; SBI PO Mains 2026; IBPS PO Mains 2026",
-   "rank": 13
-  },
-  {
-   "theme": "Space missions and ISRO",
-   "detail": "ISRO founding year and first chairman, mission names and partner agencies, launch year of planned missions (Venus orbiter), Aditya-L1 orbit, expansions of mission names, first-of-kind vehicles and submersibles.",
-   "kind": "update",
-   "topic": "ca-sports-sci-defence",
-   "seen": "RBI Gr B 2022, 2023, 2024, 2025; NABARD 2025; IBPS PO Mains 2024, 2025; SBI PO Mains 2026",
-   "rank": 14
-  },
-  {
-   "theme": "Sportspersons, titles and records",
-   "detail": "Player–sport pairs, recent champions (chess, badminton, tennis Grand Slams, hockey Asia Cup), cricket history (1983 World Cup final), IPL captains, record holders.",
-   "kind": "update",
-   "topic": "ca-sports-sci-defence",
-   "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2025, 2026; SEBI Jan 2026; RBI Asst Mains 2026",
-   "rank": 15
-  },
-  {
-   "theme": "e-Rupee (CBDC)",
-   "detail": "Pilot launch dates (wholesale and retail), whether it pays interest, minimum wallet balance, which banks/platforms offer it, its official name (e₹).",
-   "kind": "update",
-   "topic": "payments",
-   "seen": "RBI Gr B 2023, 2025, 2026; SBI PO Mains Sep 2025, 2026; IBPS PO Mains 2025, 2026",
-   "rank": 16
-  },
-  {
-   "theme": "RBI portals, frameworks and campaigns",
-   "detail": "Who launched it and what it does: PRAVAAH, UDGAM, Antardrishti, FREE-AI (sutras and pillars), MuleHunter.AI, Mission SAKSHAM, Utkarsh strategy, DICGC's Daava Soochak, RBI financial-awareness mascot.",
-   "kind": "update",
-   "topic": "rbi-in-news",
-   "seen": "RBI Gr B 2023, 2025, 2026; SBI PO Mains May 2025, Sep 2025; IBPS PO Mains 2024, 2025",
-   "rank": 17
-  },
-  {
-   "theme": "NPS, APY and PFRDA",
-   "detail": "Pension regulator; APY entry age and contribution; NPS partial withdrawal; CRA and custodian roles; PFRDA's new portals.",
-   "kind": "update",
-   "topic": "markets-regulators",
-   "seen": "RBI Gr B 2021, 2022, 2023, 2024; RBI Asst Mains 2026; IBPS PO Mains 2024; SBI PO Mains 2026",
-   "rank": 18
-  },
-  {
-   "theme": "Tax rules and thresholds",
-   "detail": "Section 80C limit and what it covers, ITR forms, e-way bill and e-invoice thresholds, GST rate changes, TDS-covered payments, new forms replacing old ones.",
-   "kind": "update",
-   "topic": "budget-schemes",
-   "seen": "RBI Gr B 2021, 2022, 2023, 2025, 2026; SEBI 2024; IBPS PO Mains 2026",
-   "rank": 19
-  },
-  {
-   "theme": "Insurance sector",
-   "detail": "Domestic systemically important insurers (criteria/list), largest general insurers, LIC records and leadership, insurance riders, FDI in insurance, Insurance Information Bureau.",
-   "kind": "update",
-   "topic": "markets-regulators",
-   "seen": "RBI Gr B 2022, 2023, 2024, 2025; SEBI Jan 2026; IBPS PO Mains 2024; SBI PO Mains 2026",
-   "rank": 20
-  },
-  {
-   "theme": "MSME and micro-credit schemes",
-   "detail": "Mudra categories and the top loan limit, PM SVANidhi outlay and end date, CGTMSE ceiling and MLIs, ECLGS expansion. Limits get revised.",
-   "kind": "update",
-   "topic": "budget-schemes",
-   "seen": "RBI Gr B 2022, 2023, 2024; NABARD 2023; IBPS PO Mains 2024, 2025, 2026",
-   "rank": 21
-  },
-  {
-   "theme": "Debt and money-market instruments",
-   "detail": "T-bill tenors (91/182/364 days), CD/CP minimum maturity, call/notice/term money borrowing limits, FAR bonds (eligible tenors), RBI Retail Direct, WMA limit, bond price-yield relation, duration.",
-   "kind": "update",
-   "topic": "markets-regulators",
-   "seen": "RBI Gr B 2022, 2023, 2024; SEBI Jan 2026; SBI PO Mains May 2025, Sep 2025, 2026",
-   "rank": 22
-  },
-  {
-   "theme": "Awards and honours",
-   "detail": "Nobel (which field has none; Economics prize added 1968), Bharat Ratna (who is / is not a recipient), Booker / International Booker, National Film Awards, Padma awards.",
-   "kind": "update",
-   "topic": "ca-people-awards",
-   "seen": "RBI Gr B 2025, 2026; RBI Asst Mains 2023, 2026; IBPS PO Mains 2024, 2025; SBI PO Mains 2026",
-   "rank": 23
-  },
-  {
-   "theme": "Books and authors",
-   "detail": "Author of a newly released book or biography.",
-   "kind": "update",
-   "topic": "ca-people-awards",
-   "seen": "RBI Gr B 2022, 2025, 2026; NABARD 2025; RBI Asst Mains 2026; IBPS PO Mains 2024; SBI PO Mains 2026",
-   "rank": 24
-  },
-  {
-   "theme": "Minimum net owned fund / net worth thresholds",
-   "detail": "Minimum NOF or net worth for NBFCs, HFCs, Nidhi companies, MFIs, payment aggregators (at application and by year 3), fintech SROs; HFC public-deposit ceiling and tenure. Thresholds get revised, so learn the current figure.",
-   "kind": "update",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2025; IBPS PO Mains 2024",
-   "rank": 25
-  },
-  {
-   "theme": "Policy rates and the LAF corridor",
-   "detail": "Current repo, SDF, MSF and Bank Rate; size of the latest change or cumulative change in a cycle; which rate is NOT a policy rate; SDF is overnight; the absorption rate.",
-   "kind": "update",
-   "topic": "monetary-policy",
-   "seen": "RBI Gr B 2021, 2022, 2024; NABARD 2024; SBI PO Mains 2026; IBPS PO Mains 2026",
-   "rank": 26
-  },
-  {
-   "theme": "Financial literacy: NCFE and campaigns",
-   "detail": "Promoters of NCFE (RBI, SEBI, IRDAI, PFRDA), its legal form (Section 8 company), NSFE strategy, NCFE programmes (e.g. FEPA) and target groups, RBI awareness campaigns.",
-   "kind": "static",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2021, 2022, 2023, 2025; SEBI 2024; IBPS PO Mains 2024",
-   "rank": 27
-  },
-  {
-   "theme": "UPI features and limits",
-   "detail": "Per-transaction limits of UPI Lite, UPI 123PAY, UPI ATM withdrawals, NFC; offline variant; number of countries where UPI is live; BHIM languages.",
-   "kind": "update",
-   "topic": "payments",
-   "seen": "RBI Gr B 2024, 2026; RBI Asst Mains 2023; IBPS PO Mains 2024, 2026; SBI PO Mains 2026",
-   "rank": 28
-  },
-  {
-   "theme": "Who operates which payment system",
-   "detail": "RBI runs RTGS, NEFT and e-Kuber; NPCI runs IMPS, AePS, NACH, UPI, BBPS; which entity is / is not a payment system operator; owner of NDS-OM and ULI; NACH and BBPS features.",
-   "kind": "static",
-   "topic": "payments",
-   "seen": "RBI Gr B 2023, 2024, 2026; IBPS PO Mains 2025, 2026; SBI PO Mains Sep 2025",
-   "rank": 29
-  },
-  {
-   "theme": "SHG-bank linkage and rural livelihoods",
-   "detail": "NABARD pioneered SHG-BLP; SHG loan limits, minimum members, income criteria; DAY-NRLM, Lakhpati Didi ministry and target; NABARD funds and schemes.",
-   "kind": "update",
-   "topic": "budget-schemes",
-   "seen": "RBI Gr B 2022, 2026; NABARD 2023; RBI Asst Mains 2026; IBPS PO Mains 2024, 2026",
-   "rank": 30
-  },
-  {
-   "theme": "Brand and company rankings",
-   "detail": "Top brands (Brand Finance, Kantar), top employers, Forbes / Hurun lists, celebrity brand value: usually 'which is NOT in the top 5'.",
-   "kind": "update",
-   "topic": "reports-indices",
-   "seen": "RBI Gr B 2021, 2023, 2024, 2026; SEBI 2024; RBI Asst Mains 2023",
-   "rank": 31
-  },
-  {
-   "theme": "Domestic indices and rankings",
-   "detail": "Top states in State Food Safety Index, India Innovation Index, LEADS, NIRF top institutions, Swachh Vayu Survekshan cities, SDG India Index.",
-   "kind": "update",
-   "topic": "reports-indices",
-   "seen": "RBI Gr B 2021, 2023; RBI Asst Mains 2023; IBPS PO Mains 2024, 2025, 2026",
-   "rank": 32
-  },
-  {
-   "theme": "Gold-linked schemes and gold loans",
-   "detail": "SGB: issuer (RBI for GoI), tenure, premature redemption window, purity used, incorrect statement; Gold Monetisation Scheme (which tenure was discontinued); LTV on small gold loans; banks allowed to import gold.",
-   "kind": "update",
-   "topic": "rbi-basics",
-   "seen": "RBI Gr B 2022, 2023, 2024; SBI PO Mains May 2025, Sep 2025; IBPS PO Mains 2025",
-   "rank": 33
-  },
-  {
-   "theme": "Small savings schemes",
-   "detail": "PPF tenure and minimum deposit, SSY rules, NSC (no upper limit), SCSS; which scheme pays the highest rate this quarter (rates reset quarterly).",
-   "kind": "update",
-   "topic": "budget-schemes",
-   "seen": "RBI Gr B 2021, 2023, 2026; SEBI 2024; RBI Asst Mains 2026; IBPS PO Mains 2024",
-   "rank": 34
-  },
-  {
-   "theme": "Financial inclusion: FI-Index, PMJDY, BSBDA, lead bank",
-   "detail": "FI-Index dimensions and weights (Access 35, Usage 45, Quality 20) and what 'Quality' covers; PMJDY facts; BSBDA rules; NSFI goals; Lead Bank Scheme committees and SLBC members.",
-   "kind": "static",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2022, 2024, 2025, 2026; IBPS PO Mains 2024, 2025",
-   "rank": 35
-  },
-  {
-   "theme": "UNESCO sites, GI tags and culture",
-   "detail": "Newest UNESCO World Heritage Site and India's total; which site is in which state; GI-tagged products (rice, saffron, crafts); UNESCO creative cities and World Book Capital.",
-   "kind": "update",
-   "topic": "static-gk",
-   "seen": "RBI Gr B 2025; SEBI 2024; RBI Asst Mains 2023, 2026; SBI PO Mains 2026; IBPS PO Mains 2026",
-   "rank": 36
-  },
-  {
-   "theme": "Defence exercises",
-   "detail": "Partner country, venue or frequency of an exercise (Yudh Abhyas, Ajeya Warrior, Ekuverin, Sea Dragon, Zapad), named operations and expeditions, naval bases.",
-   "kind": "update",
-   "topic": "ca-sports-sci-defence",
-   "seen": "RBI Gr B 2021, 2025; NABARD 2025; SBI PO Mains May 2025, Sep 2025; IBPS PO Mains 2025",
-   "rank": 37
-  },
-  {
-   "theme": "Cyclones and weather systems",
-   "detail": "Name of a recent cyclone, which country named it, next name in the list, landfall state; El Niño / La Niña / IOD links.",
-   "kind": "update",
-   "topic": "ca-sports-sci-defence",
-   "seen": "RBI Gr B 2021, 2022, 2023, 2024; IBPS PO Mains 2024, 2025",
-   "rank": 38
-  },
-  {
-   "theme": "Trade agreements and trade policy",
-   "detail": "Latest FTA/CEPA signed and with whom; which FTA is not yet signed; Foreign Trade Policy pillars and towns of export excellence; RoDTEP.",
-   "kind": "update",
-   "topic": "intl-orgs",
-   "seen": "RBI Gr B 2021, 2023, 2024, 2026; IBPS PO Mains 2024, 2026",
-   "rank": 39
-  },
-  {
-   "theme": "Headquarters, capitals and currencies",
-   "detail": "HQ of Indian bodies (GSI, boards, IIB); capitals and currencies (country with three capitals; wrong currency pair).",
-   "kind": "static",
-   "topic": "static-gk",
-   "seen": "RBI Gr B 2025, 2026; NABARD 2025; RBI Asst Mains 2026; SBI PO Mains Sep 2025, 2026",
-   "rank": 40
-  },
-  {
-   "theme": "Urban co-operative banks",
-   "detail": "Four-tier framework: tier-wise housing-loan and exposure limits, CRAR, PSL target; no new UCB licences since 2004; Mission SAKSHAM. Limits get revised.",
-   "kind": "update",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2023, 2025, 2026; IBPS PO Mains 2024, 2026",
-   "rank": 41
-  },
-  {
-   "theme": "All-India Financial Institutions",
-   "detail": "Which of NABARD, SIDBI, EXIM, NHB, NaBFID is an AIFI and which is not (DICGC, ECGC are not); their roles; IIFCL; matching institutions to functions.",
-   "kind": "static",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2024, 2025, 2026; SEBI Jan 2026; RBI Asst Mains 2023",
-   "rank": 42
-  },
-  {
-   "theme": "RBI as an institution",
-   "detail": "Paid-up capital (₹5 crore), number of departments, Citizens' Charter, Department of Regulation scope, publication frequency (Report on Currency and Finance etc.).",
-   "kind": "update",
-   "topic": "rbi-basics",
-   "seen": "RBI Gr B 2024, 2025; IBPS PO Mains 2024, 2025; SBI PO Mains 2026",
-   "rank": 43
-  },
-  {
-   "theme": "Farmer schemes: PM-KISAN, PM-KUSUM, PMFBY",
-   "detail": "Who is ineligible for PM-KISAN, allocation; PM-KUSUM components (which is not a feature); PMFBY coverage.",
-   "kind": "update",
-   "topic": "budget-schemes",
-   "seen": "RBI Gr B 2021, 2022, 2023; NABARD 2023; IBPS PO Mains 2024",
-   "rank": 44
-  },
-  {
-   "theme": "Farm output leaders and MSP",
-   "detail": "Top producing state for rice and other crops (advance estimates / Economic Survey), MSP formula (1.5x cost), highest MSP crop.",
-   "kind": "update",
-   "topic": "economy-data",
-   "seen": "RBI Gr B 2023, 2025; NABARD 2025; SBI PO Mains May 2025, Sep 2025",
-   "rank": 45
-  },
-  {
-   "theme": "Basel III and systemic importance",
-   "detail": "Basel III elements (LCR, NSFR, leverage ratio, CRAR) and where they don't apply; D-SIB list and bucket changes; D-SII insurers.",
-   "kind": "update",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2023, 2024, 2025; IBPS PO Mains 2024; SBI PO Mains 2026",
-   "rank": 46
-  },
-  {
-   "theme": "Hosts of upcoming sports events",
-   "detail": "Host city/country of Commonwealth Games 2030, Asian Games, Winter Olympics/Paralympics, FIFA Women's World Cup, T20 World Cup ambassadors.",
-   "kind": "update",
-   "topic": "ca-sports-sci-defence",
-   "seen": "RBI Gr B 2021; NABARD 2025; SEBI 2024; IBPS PO Mains 2025; SBI PO Mains 2026",
-   "rank": 47
-  },
-  {
-   "theme": "RTGS and NEFT rules",
-   "detail": "RTGS minimum is ₹2 lakh with no upper limit; NEFT has no minimum; both run by RBI and available 24x7; UTR length; statement questions on limits. The exact RTGS-minimum fact was asked in 2021 and again in 2026.",
-   "kind": "static",
-   "topic": "payments",
-   "seen": "RBI Gr B 2021, 2026; SBI PO Mains Sep 2025, 2026",
-   "rank": 48
-  },
-  {
-   "theme": "Deposit insurance (DICGC)",
-   "detail": "Current cover per depositor per bank, payout timeline, which deposits are NOT insured, premium basis, bank group with highest insured share, Daava Soochak.",
-   "kind": "update",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2022, 2024; IBPS PO Mains 2024, 2025",
-   "rank": 49
-  },
-  {
-   "theme": "CRR and SLR",
-   "detail": "Legal basis (CRR: Sec 42 RBI Act; SLR: Sec 24 BR Act, ceiling 40%), current rate, effective date of the latest change, SLR maintained on a daily basis.",
-   "kind": "update",
-   "topic": "monetary-policy",
-   "seen": "RBI Gr B 2021, 2022; IBPS PO Mains 2024; SBI PO Mains 2026",
-   "rank": 50
-  },
-  {
-   "theme": "Small finance banks",
-   "detail": "Licensing capital, PSL target, conversion to universal bank (eligibility), IPO/listing rules, statement questions, mergers.",
-   "kind": "update",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2021, 2024, 2025; IBPS PO Mains 2024",
-   "rank": 51
-  },
-  {
-   "theme": "Payments banks and Local Area Banks",
-   "detail": "Payments bank balance cap per customer and what it cannot do (lend, issue KCC/credit cards); payments bank in RBI action; Local Area Bank paid-up capital and bulk-deposit threshold.",
-   "kind": "update",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2024, 2026; SBI PO Mains May 2025; IBPS PO Mains 2025",
-   "rank": 52
-  },
-  {
-   "theme": "Priority sector lending",
-   "detail": "Targets by bank type (40% of ANBC; higher for SFBs/RRBs/UCBs), which banks/loans are not covered, sub-targets.",
-   "kind": "update",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2023; SBI PO Mains May 2025; IBPS PO Mains 2024, 2026",
-   "rank": 53
-  },
-  {
-   "theme": "Customer grievance: RBI Ombudsman",
-   "detail": "RB-IOS 2021 (one nation one ombudsman), ombudsman tenure, compensation caps, NBFC coverage threshold, history of the Banking Ombudsman scheme.",
-   "kind": "update",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2021, 2024, 2025; IBPS PO Mains 2024",
-   "rank": 54
-  },
-  {
-   "theme": "Currency management",
-   "detail": "Note presses (BRBNMPL at Mysuru/Salboni; SPMCIL at Nashik/Dewas), metals in commemorative coins, frozen-series coins, legal tender status, currency chests, counterfeit/soiled-note rules.",
-   "kind": "static",
-   "topic": "rbi-basics",
-   "seen": "RBI Gr B 2023, 2026; IBPS PO Mains 2025, 2026",
-   "rank": 55
-  },
-  {
-   "theme": "Recovery laws: SARFAESI, DRT, IBC",
-   "detail": "SARFAESI year (2002) and who may use it, number of DRTs and filing threshold, IBC statements.",
-   "kind": "static",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2022, 2024, 2025; IBPS PO Mains 2024",
-   "rank": 56
-  },
-  {
-   "theme": "Housing schemes (PMAY)",
-   "detail": "PMAY-U 2.0 subsidy/allocation, PMAY-G unit assistance and outlay, CLSS.",
-   "kind": "update",
-   "topic": "budget-schemes",
-   "seen": "RBI Gr B 2024; NABARD 2023, 2024; IBPS PO Mains 2024",
-   "rank": 57
-  },
-  {
-   "theme": "CPSE status: Maharatna / Navratna",
-   "detail": "Number of Maharatnas; which CPSE got Navratna status recently; which is not a defence PSU.",
-   "kind": "update",
-   "topic": "economy-data",
-   "seen": "RBI Gr B 2025; RBI Asst Mains 2023; SBI PO Mains 2026; IBPS PO Mains 2026",
-   "rank": 58
-  },
-  {
-   "theme": "Digital Payments Index and Payments Vision",
-   "detail": "RBI-DPI parameters and weights (Payment Performance highest at 45%; base March 2018 = 100), which is not a parameter; theme and goalposts of RBI's payments vision document.",
-   "kind": "static",
-   "topic": "payments",
-   "seen": "RBI Gr B 2021, 2023, 2024; IBPS PO Mains 2024",
-   "rank": 59
-  },
-  {
-   "theme": "LRS, FEMA and cross-border remittances",
-   "detail": "Who can remit under LRS and the annual limit; FEMA 1999; Indo-Nepal Remittance Facility per-transaction cap.",
-   "kind": "update",
-   "topic": "payments",
-   "seen": "IBPS PO Mains 2024, 2025, 2026; SBI PO Mains Sep 2025",
-   "rank": 60
-  },
-  {
-   "theme": "Dams and rivers",
-   "detail": "Match dams to rivers; river of a bridge or project; border rivers; country–river matching.",
-   "kind": "static",
-   "topic": "static-gk",
-   "seen": "RBI Gr B 2022, 2025, 2026; SEBI 2024",
-   "rank": 61
-  },
-  {
-   "theme": "Crop seasons and agricultural revolutions",
-   "detail": "Kharif vs rabi crops (forage crops too); revolution–pioneer and revolution–product matching (Green, White, Blue, Yellow).",
-   "kind": "static",
-   "topic": "static-gk",
-   "seen": "RBI Gr B 2023, 2025, 2026; SBI PO Mains May 2025",
-   "rank": 62
-  },
-  {
-   "theme": "Unclaimed deposits and DEA Fund",
-   "detail": "Deposits unclaimed for 10 years go to the DEA Fund (Sec 26A, BR Act); which accounts are covered; UDGAM portal for search.",
-   "kind": "static",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2024; SBI PO Mains Sep 2025; IBPS PO Mains 2026",
-   "rank": 63
-  },
-  {
-   "theme": "Regional Rural Banks",
-   "detail": "Ownership split (Centre 50 : sponsor bank 35 : state 15); which bank sponsors no RRB; Basel III capital norms not applicable to RRBs. Sponsors change after amalgamations.",
-   "kind": "update",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2022, 2025; IBPS PO Mains 2026",
-   "rank": 64
-  },
-  {
-   "theme": "Forex reserves",
-   "detail": "Components (FCA, gold, SDRs, IMF reserve tranche) and what is NOT one; latest level, import cover in months, gold share.",
-   "kind": "update",
-   "topic": "economy-data",
-   "seen": "RBI Gr B 2023, 2024, 2026",
-   "rank": 65
-  },
-  {
-   "theme": "KYC and CKYC",
-   "detail": "KYC norms, Central KYC Registry run by CERSAI, what C-KYC means.",
-   "kind": "static",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2023; IBPS PO Mains 2024, 2026",
-   "rank": 66
-  },
-  {
-   "theme": "ATM rules",
-   "detail": "Free transactions at other banks' ATMs in metros, the fee cap after free use, white-label ATMs.",
-   "kind": "update",
-   "topic": "banking-regulation",
-   "seen": "RBI Gr B 2021; SBI PO Mains May 2025, 2026",
-   "rank": 67
-  },
-  {
-   "theme": "TReDS",
-   "detail": "Platform names (e.g. RXIL), purpose (MSME invoice discounting), mandatory-onboarding turnover threshold for buyers.",
-   "kind": "update",
-   "topic": "payments",
-   "seen": "RBI Gr B 2023, 2024; IBPS PO Mains 2024",
-   "rank": 68
-  },
-  {
-   "theme": "RBI publications and their data",
-   "detail": "Facts from the Financial Stability Report (GNPA level), Annual Report, Monetary Policy Report and MPC projections (GDP, CPI), SPF forecasts, bank credit growth; publication frequency.",
-   "kind": "update",
-   "topic": "rbi-in-news",
-   "seen": "RBI Gr B 2023, 2026; SBI PO Mains 2026",
-   "rank": 69
-  },
-  {
-   "theme": "MPC and inflation targeting",
-   "detail": "MPC: 6 members (3 RBI including the Governor, 3 appointed by the Centre for 4 years), quorum 4, Governor's casting vote; CPI target 4% ±2%; failure = inflation outside the band for 3 consecutive quarters; MPC's baseline assumptions.",
-   "kind": "static",
-   "topic": "monetary-policy",
-   "seen": "RBI Gr B 2022, 2023",
-   "rank": 70
-  }
- ],
- "sources": [
-  {
-   "title": "EduTap – RBI Grade B exam analysis, GA topic tables 2023–2026",
-   "url": "https://edutap.in/rbi-grade-b/exam-analysis/"
-  },
-  {
-   "title": "EduTap – RBI Grade B Phase 1 2026 complete GA analysis",
-   "url": "https://edutap.in/news/rbi-grade-b-phase-1-2026-exam-complete-ga-analysis/"
-  },
-  {
-   "title": "EduTap – RBI Grade B 2024 Phase 1 analysis",
-   "url": "https://edutap.in/rbi-grade-b/exam-analysis/2024-phase-1-analysis/"
-  },
-  {
-   "title": "EduTap – RBI Grade B GA 2023 PYQs",
-   "url": "https://edutap.in/rbi-grade-b/previous-year-questions/rbi-grade-b-general-awareness-2023-pyqs/"
-  },
-  {
-   "title": "EduTap – RBI Grade B Phase 1 GA PYQ book 2021–2025 (PDF)",
-   "url": "https://edutap.in/wp-content/uploads/2026/04/RBI-Grade-B-Phase-1-PYQs-2021-2025-Genera-Awareness-book.pdf"
-  },
-  {
-   "title": "Adda247 – RBI Grade B GA PYQ analysis 2019–2024",
-   "url": "https://currentaffairs.adda247.com/rbi-grade-b-general-awareness-pyq-analysis-2019-2024/amp/"
-  },
-  {
-   "title": "Adda247 – RBI Grade B 2024 Phase 1 GA questions",
-   "url": "https://currentaffairs.adda247.com/previous-year-ga-questions-of-the-rbi-grade-b-2024-phase-1-exam"
-  },
-  {
-   "title": "Bankersadda – GA questions, RBI Grade B 2022",
-   "url": "https://bankersadda.com/ga-questions-asked-in-rbi-grade-b-exam-2022"
-  },
-  {
-   "title": "Bankersadda – GA questions, RBI Grade B 2023",
-   "url": "https://bankersadda.com/ga-questions-asked-in-rbi-grade-b-exam-2023"
-  },
-  {
-   "title": "Bankersadda – GA questions, RBI Grade B 2024",
-   "url": "https://bankersadda.com/ga-questions-asked-in-rbi-grade-b-2024"
-  },
-  {
-   "title": "Bankersadda – GA questions, RBI Grade B 2025",
-   "url": "https://www.bankersadda.com/ga-questions-asked-in-rbi-grade-b-exam-2025/"
-  },
-  {
-   "title": "Oliveboard – RBI Grade B exam analysis (good attempts)",
-   "url": "https://www.oliveboard.in/blog/rbi-grade-b-exam-analysis"
-  },
-  {
-   "title": "ixamBee – RBI Grade B Phase 1 2025 analysis",
-   "url": "https://www.ixambee.com/blog/rbi-grade-b-phase-1-exam-analysis-2025"
-  },
-  {
-   "title": "AffairsCloud – GA questions, RBI Assistant Mains 2023",
-   "url": "https://affairscloud.com/ga-questions-asked-in-rbi-assistant-mains-exam-2023-december-31/"
-  },
-  {
-   "title": "Bankersadda – GA questions, RBI Assistant Mains 2026",
-   "url": "https://www.bankersadda.com/ga-questions-asked-in-rbi-assistant-mains-exam-2026/"
-  },
-  {
-   "title": "Career Power – RBI Assistant Mains 2026 analysis",
-   "url": "https://www.careerpower.in/blog/rbi-assistant-mains-exam-analysis-2026"
-  },
-  {
-   "title": "Oliveboard – RBI Assistant Mains analysis (2026 GA count and attempts)",
-   "url": "https://www.oliveboard.in/blog/rbi-assistant-mains-exam-analysis-31st-december-2023"
-  },
-  {
-   "title": "Adda247 – GK questions, NABARD Grade A 2025",
-   "url": "https://www.adda247.com/exams/bank/gk-questions-asked-in-nabard-grade-a-exam"
-  },
-  {
-   "title": "Bankersadda – GA questions, NABARD Grade A 2025",
-   "url": "https://www.bankersadda.com/ga-questions-asked-in-nabard-grade-a-2025/"
-  },
-  {
-   "title": "Bankersadda – GA topics, NABARD Grade A 2024",
-   "url": "https://bankersadda.com/ga-questions-asked-in-nabard-grade-a-2024"
-  },
-  {
-   "title": "C4S Courses – NABARD Grade A 2023 PYQ (ESI)",
-   "url": "https://c4scourses.in/nabard-grade-a/pyq-2023/"
-  },
-  {
-   "title": "EduTap – SEBI Grade A exam analysis (GA tables)",
-   "url": "https://edutap.in/sebi-grade-a/exam-analysis/"
-  },
-  {
-   "title": "Bankersadda – GA questions, SEBI Grade A 2024",
-   "url": "https://www.bankersadda.com/ga-questions-asked-in-sebi-grade-a-exam-2024/"
-  },
-  {
-   "title": "Adda247 – SEBI Grade A exam analysis, 10 Jan 2026",
-   "url": "https://www.adda247.com/exams/bank/sebi-grade-a-exam-analysis-2026-for-10th-jan"
-  },
-  {
-   "title": "Oliveboard – SEBI Grade A Phase 1 exam analysis",
-   "url": "https://www.oliveboard.in/blog/sebi-grade-a-phase-1-exam-analysis/"
-  },
-  {
-   "title": "AffairsCloud – GA questions, IBPS PO Mains 2024",
-   "url": "https://affairscloud.com/ga-questions-asked-in-ibps-po-mains-exam-2024-november-30/"
-  },
-  {
-   "title": "AffairsCloud – GA questions, IBPS PO Mains 2025",
-   "url": "https://affairscloud.com/ga-questions-asked-in-ibps-po-mains-exam-2025-october-12/"
-  },
-  {
-   "title": "Adda247 – GA questions, IBPS PO Mains 2026 (4 Oct)",
-   "url": "https://www.adda247.com/exams/bank/general-awareness-questions-asked-in-ibps-po-mains-exam-2026-on-4th-october-2026/"
-  },
-  {
-   "title": "AffairsCloud – GA questions, SBI PO Mains May 2025",
-   "url": "https://affairscloud.com/ga-questions-asked-in-sbi-po-mains-exam-2024-2025-may-5/"
-  },
-  {
-   "title": "AffairsCloud – GA questions, SBI PO Mains Sep 2025",
-   "url": "https://affairscloud.com/ga-questions-asked-in-sbi-po-mains-exam-2025-september-13/"
-  },
-  {
-   "title": "AffairsCloud – GA questions, SBI PO Mains Sep 2026",
-   "url": "https://affairscloud.com/ga-questions-asked-in-sbi-po-mains-exam-2026-september-12/"
-  }
- ]
+  "asOf": "2026-12-29",
+  "intro": "What GA has looked like in RBI Grade B Phase 1 (2021–2026), RBI Assistant Mains, NABARD and SEBI Grade A Phase 1, and the banking part of IBPS/SBI PO Mains, built from coaching sites' memory-based recalls (not official papers). In RBI Grade B, banking, payments, RBI rules and the economy made up about 35–50% of GA; general current affairs and static GK were about 40% in 2025 and 2026. Most questions are one-liners about the last 3–6 months.",
+  "notes": "**Note:** all question lists are candidates' memory-based recalls posted by coaching sites (some recalled answers are wrong, and several pages give no answers). Use them to learn *what kind* of question comes, not as an answer key.\n\n### How GA is set in these exams\n- **RBI Grade B Phase 1:** 80 GA questions in 25 minutes. This is the closest model for your Paper I (50 questions, 30 minutes, 5 options, −1/3).\n- **RBI Assistant Mains:** 40 GA questions, mostly current affairs (CA) plus a little banking.\n- **NABARD Grade A and SEBI Grade A Phase 1:** only 20 GA questions each. NABARD is mostly general CA. SEBI mixes finance, schemes and current affairs.\n- **IBPS PO and SBI PO Mains:** 35–60 GA questions. Banking and finance make up roughly a third to a half of them.\n\n### RBI Grade B Phase 1 GA: question counts by area (out of 80)\nCounts are EduTap's per-year tags, grouped into six areas.\n\n| Area | 2023 | 2024 | 2025 | 2026 |\n|---|---|---|---|---|\n| RBI notifications + finance and banking (static and CA) | 19 | 30 | 24 | 14 |\n| Economy, social and agriculture CA | 18 | 8 | 15 | 15 |\n| Reports and indices | 12 | 15 | 7 | 10 |\n| Government schemes and initiatives | 10 | 7 | 2 | 7 |\n| Static GK | 7 | 4 | 7 | 16 |\n| General CA (sports, awards, defence, S&T, days, people, firsts) | 14 | 14 | 25 | 18 |\n\n2024 totals 78 (as in EduTap's table). Adda247's own mapping shows RBI/banking regulation rising 8 → 20 (2019 → 2024) while pure CA fell 46 → 14.\n\n### The trend\n- **Up to 2024:** the paper leaned more on RBI and banking rules (19 questions in 2023, 30 in 2024). With economy, reports and schemes, that block was about 60 of 80 in both years.\n- **2025 and 2026:** the paper swung back towards general CA and static GK. In 2026, static GK made up 16 of 80 questions.\n- **Bank PO Mains (2024–2026):** banking and finance questions are usually about 16–22 of the 35–53 recalled. They are mostly RBI rules, payment systems and bank news.\n\n**Takeaway:** expect a large banking, payments and economy block, but plan for about 40% general CA and static GK, as in 2025 and 2026.\n\n### What keeps coming back\nExact facts recur less than *types* of fact:\n- **Numeric limits:** RTGS minimum, UPI Lite/123PAY limits, minimum NOF/net worth (NBFC, HFC, payment aggregator, MFI), DICGC cover, Local Area Bank and UCB tier limits, Mudra.\n- **Index weights:** FI-Index (Usage heaviest), RBI-DPI (Payment Performance heaviest).\n- **Who runs or regulates what:** RBI vs NPCI systems, AIFIs, SEBI, PFRDA, NCFE.\n- **RBI's new portals/frameworks** (PRAVAAH, FREE-AI, MuleHunter.AI, SAKSHAM), **e-Rupee**, **SGB and gold loans**, **DEA Fund**.\n- **General CA (most frequent of all):** India's rank in global reports, grouping members, heads of bodies, acronym expansions.\n- **Static GK:** dams–rivers, parks and Ramsar sites, Constitution schedules, UNESCO sites, days.\n\n**Exact facts that came back:** RTGS minimum, ₹2 lakh (RBI Gr B 2021, 2026); ISRO's founding year, 1969 (RBI Gr B 2025, NABARD 2025); CWG 2030 host, Ahmedabad (NABARD 2025, SBI PO 2026); Local Area Bank bulk deposit, ₹1 crore and above (RBI Gr B 2024, SBI PO May 2025); CD minimum maturity, 7 days (SBI PO May 2025, 2026); PRAVAAH, RBI's portal for licence applications (three exams, 2025–26).\n\n### Question styles\n- **About 75–85% direct one-liners** (\"minimum…\", \"who launched…\", \"where is…\").\n- **About 10–20% statement or multi-select** (\"which are correct\", \"all of the above\"; about nine \"all of the above\" answers in RBI Gr B 2024).\n- **About 3–5% matching** (dam–river, revolution–pioneer, institution–role).\n- **Negative stems are common** (\"which is NOT a member/component/AIFI\"; about eight in RBI Gr B 2026).\n- **Exact numbers decide the hard ones:** limits, weights, net worth, counts.\n\n### How far back current affairs go\n- **Mostly the last 3–6 months**, with a few items up to 8 months old (RBI Gr B 2025: 6 months; SBI/IBPS PO: 4–5; SEBI: 3–4, a few 5–8).\n- **Budget, Economic Survey, RBI Annual Report and FSR go back about a year.**\n- **For 18 Jan 2027:** focus on Jul 2026–Jan 2027, plus Budget 2026-27, Economic Survey 2025-26, RBI Annual Report 2025-26 and the Jun/Dec 2026 FSRs.\n\n### Difficulty and good attempts (as reported)\n| Exam | Difficulty | Good attempts |\n|---|---|---|\n| RBI Grade B 2024 | moderate | – |\n| RBI Grade B 2025 | moderate–difficult | – |\n| RBI Grade B 2026 | moderate | about 35–40 of 80 (Shift 1) |\n| RBI Assistant Mains 2026 | moderate | about 27–32 of 40 |\n| SEBI 2026 GA | – | about 10–12 of 20 |\n\nGood attempts ranged from about **45% to 80% of the section**: lower in Grade B and SEBI, higher in RBI Assistant.\n\n### Attempt strategy for 50 questions in 30 minutes, −1/3\n**The time budget is 36 seconds a question.** GA is pure recall: you either know it in a few seconds or you don't.\n\n1. **First pass (about 15 min):** answer everything you are sure of; don't linger.\n2. **Second pass:** return to questions where you can cut options.\n3. **Guess only after cutting options** (simple arithmetic, not a coaching claim): a blind guess among 5 loses about 0.07 marks on average; among 3 it gains about 0.11; between 2 about 0.33.\n4. **Read negative stems twice** (\"NOT\", \"incorrect\", \"exception\").\n5. **\"All of the above\" was often right in recalled keys**, but check each statement.\n6. **Leave the rest blank**, especially limits or dates you have no feel for.",
+  "repeats": [
+    {
+      "theme": "Full form or one letter of an acronym",
+      "detail": "What does a given letter stand for in a scheme, portal, regulator or mission name (e.g. the 'V' in PRAVAAH, the 'R' in CRA or DRHP, the 'E' in AERB). New acronyms appear every cycle, so learn the expansions of every new RBI/GoI portal and scheme you read.",
+      "kind": "update",
+      "topic": "rbi-in-news",
+      "seen": "RBI Gr B 2021, 2022, 2023, 2025, 2026; SEBI 2024, Jan 2026; RBI Asst Mains 2026; SBI PO Mains May 2025, Sep 2025, 2026; IBPS PO Mains 2024, 2025, 2026",
+      "rank": 1
+    },
+    {
+      "theme": "Heads and appointments",
+      "detail": "Who currently heads a body or was newly appointed (SEBI, NSE, BSE, LIC, CBIC, ICMR, CII, service chiefs, G20/B20 roles, WTO/FATF heads, India's EDs at World Bank/NDB). Asked as 'who is the current…' or 'X was earlier head of which bank'.",
+      "kind": "update",
+      "topic": "ca-people-awards",
+      "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2025, 2026; SEBI Jan 2026; RBI Asst Mains 2026; NABARD 2025; SBI PO Mains Sep 2025, 2026; IBPS PO Mains 2024",
+      "rank": 2
+    },
+    {
+      "theme": "Climate, energy missions and summits",
+      "detail": "Ethanol blending target and year, Green Hydrogen Mission period, renewable targets, net-zero year, COP and IUCN hosts, Panchamrit, BBNJ (High Seas Treaty).",
+      "kind": "update",
+      "topic": "ca-sports-sci-defence",
+      "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2025, 2026; NABARD 2024, 2025; RBI Asst Mains 2023; IBPS PO Mains 2024; SBI PO Mains May 2025",
+      "rank": 3
+    },
+    {
+      "theme": "Macro data: GDP, GST, FDI, exports, CAD, ratings",
+      "detail": "Latest GDP growth and India's nominal GDP rank; monthly GST collections and top states; top FDI sources and destination states; top export sector/state; current account deficit; sovereign rating; NSO surveys (AIDIS, ASUSE, NFHS).",
+      "kind": "update",
+      "topic": "economy-data",
+      "seen": "RBI Gr B 2022, 2023, 2024, 2025, 2026; NABARD 2024; RBI Asst Mains 2026; SBI PO Mains May 2025, Sep 2025; IBPS PO Mains 2025",
+      "rank": 4
+    },
+    {
+      "theme": "India's rank / top country in global reports",
+      "detail": "India's rank, the top country, or who publishes a report (Global Gender Gap, GII, HDI, EPI, Global Peace Index, Press Freedom, SDG Index, Travel & Tourism, Commitment to Development, Global Economic Prospects). Often 'which country is NOT in the top 5'. Learn the latest edition only.",
+      "kind": "update",
+      "topic": "reports-indices",
+      "seen": "RBI Gr B 2021, 2023, 2024, 2025, 2026; NABARD 2025; SEBI 2024; SBI PO Mains 2026; IBPS PO Mains 2025",
+      "rank": 5
+    },
+    {
+      "theme": "Membership of groupings",
+      "detail": "Which country is / is not a member of a grouping, or common to two groupings (BIMSTEC and ASEAN, OPEC, OECD, BRICS and its partners, SCO, EFTA, Five Eyes, Commonwealth, EAEU, Colombo Security Conclave), newest member, year founded. Memberships change, so check the current list.",
+      "kind": "update",
+      "topic": "intl-orgs",
+      "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2025, 2026; NABARD 2025; IBPS PO Mains 2025; SBI PO Mains May 2025",
+      "rank": 6
+    },
+    {
+      "theme": "International financial institutions and foreign banks",
+      "detail": "HQ, founding year, role or members of ECB, US Fed, BIS, FSB, IMF, World Bank, ADB, NDB; post-WW2 exchange-rate system; country of origin of foreign banks and agencies (e.g. BNP Paribas, Mitsui, CTBC, R&I).",
+      "kind": "static",
+      "topic": "intl-orgs",
+      "seen": "RBI Gr B 2021, 2022, 2023, 2025, 2026; SEBI 2024; RBI Asst Mains 2026; SBI PO Mains Sep 2025, 2026",
+      "rank": 7
+    },
+    {
+      "theme": "Banking news: tie-ups, launches, penalties, licences",
+      "detail": "Which bank signed an MoU / launched a product / opened an overseas branch; which entity RBI penalised or licensed (NBFC penalties, fintech NBFC licence, payments bank action, AD-II licence).",
+      "kind": "update",
+      "topic": "banking-news",
+      "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2026; IBPS PO Mains 2024, 2026; SBI PO Mains 2026",
+      "rank": 8
+    },
+    {
+      "theme": "Union Budget allocations and fiscal numbers",
+      "detail": "Allocation to a scheme or sector, new funds announced, fiscal deficit target, FRBM, Finance Commission chair and award period. Asked from the latest Budget only.",
+      "kind": "update",
+      "topic": "budget-schemes",
+      "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2026; SEBI Jan 2026; SBI PO Mains May 2025; IBPS PO Mains 2024",
+      "rank": 9
+    },
+    {
+      "theme": "Which regulator does what; market rules",
+      "detail": "Regulator of VCFs, REITs/InvITs, pensions, IFSC (GIFT City); T+1 settlement; SME IPO price band cap; F&O limits; basic demat thresholds; FDI cap in insurance; depository promoters.",
+      "kind": "update",
+      "topic": "markets-regulators",
+      "seen": "RBI Gr B 2022, 2024, 2025; NABARD 2024; SEBI 2024, Jan 2026; RBI Asst Mains 2026; IBPS PO Mains 2024",
+      "rank": 10
+    },
+    {
+      "theme": "National parks, tiger reserves, Ramsar sites, biosphere reserves",
+      "detail": "Which state has a park; largest / second-largest Ramsar site; Project Tiger (reserves then vs now, densest reserves); Project Cheetah site; biosphere reserves; biodiversity hotspots.",
+      "kind": "static",
+      "topic": "static-gk",
+      "seen": "RBI Gr B 2021, 2023, 2026; NABARD 2025; RBI Asst Mains 2023, 2026; SBI PO Mains Sep 2025, 2026",
+      "rank": 11
+    },
+    {
+      "theme": "Constitution, polity and national history",
+      "detail": "Schedules (4th, 7th, 10th), fundamental rights, posts not appointed by the President, VP vacancy rules, bicameral states, Lok Sabha seats (543 now; the 107th Amendment Act, 2026 raised the maximum to 850); founding-era personalities and dates (first/second President, Sardar title, memorials).",
+      "kind": "update",
+      "topic": "static-gk",
+      "seen": "RBI Gr B 2021, 2023, 2024, 2025, 2026; RBI Asst Mains 2023, 2026; SBI PO Mains 2026",
+      "rank": 12
+    },
+    {
+      "theme": "Important days and their themes",
+      "detail": "Date of a national/international day (World Water Day, Environment Day, Yoga Day, Milk Day, Human Rights Day, Coal Miners' Day, GST Day, Parakram Diwas, Consumer Rights Day). Dates are static; the year's theme changes.",
+      "kind": "static",
+      "topic": "ca-people-awards",
+      "seen": "RBI Gr B 2021, 2022, 2025, 2026; NABARD 2025; RBI Asst Mains 2026; SBI PO Mains 2026; IBPS PO Mains 2026",
+      "rank": 13
+    },
+    {
+      "theme": "Space missions and ISRO",
+      "detail": "ISRO founding year and first chairman, mission names and partner agencies, launch year of planned missions (Venus orbiter), Aditya-L1 orbit, expansions of mission names, first-of-kind vehicles and submersibles.",
+      "kind": "update",
+      "topic": "ca-sports-sci-defence",
+      "seen": "RBI Gr B 2022, 2023, 2024, 2025; NABARD 2025; IBPS PO Mains 2024, 2025; SBI PO Mains 2026",
+      "rank": 14
+    },
+    {
+      "theme": "Sportspersons, titles and records",
+      "detail": "Player–sport pairs, recent champions (chess, badminton, tennis Grand Slams, hockey Asia Cup), cricket history (1983 World Cup final), IPL captains, record holders.",
+      "kind": "update",
+      "topic": "ca-sports-sci-defence",
+      "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2025, 2026; SEBI Jan 2026; RBI Asst Mains 2026",
+      "rank": 15
+    },
+    {
+      "theme": "e-Rupee (CBDC)",
+      "detail": "Pilot launch dates (wholesale and retail), whether it pays interest, minimum wallet balance, which banks/platforms offer it, its official name (e₹).",
+      "kind": "update",
+      "topic": "payments",
+      "seen": "RBI Gr B 2023, 2025, 2026; SBI PO Mains Sep 2025, 2026; IBPS PO Mains 2025, 2026",
+      "rank": 16
+    },
+    {
+      "theme": "RBI portals, frameworks and campaigns",
+      "detail": "Who launched it and what it does: PRAVAAH, UDGAM, Antardrishti, FREE-AI (sutras and pillars), MuleHunter.AI, Mission SAKSHAM, Utkarsh strategy, DICGC's Daava Soochak, RBI financial-awareness mascot.",
+      "kind": "update",
+      "topic": "rbi-in-news",
+      "seen": "RBI Gr B 2023, 2025, 2026; SBI PO Mains May 2025, Sep 2025; IBPS PO Mains 2024, 2025",
+      "rank": 17
+    },
+    {
+      "theme": "NPS, APY and PFRDA",
+      "detail": "Pension regulator; APY entry age and contribution; NPS partial withdrawal; CRA and custodian roles; PFRDA's new portals.",
+      "kind": "update",
+      "topic": "markets-regulators",
+      "seen": "RBI Gr B 2021, 2022, 2023, 2024; RBI Asst Mains 2026; IBPS PO Mains 2024; SBI PO Mains 2026",
+      "rank": 18
+    },
+    {
+      "theme": "Tax rules and thresholds",
+      "detail": "the old Section 80C limit (₹1.5 lakh; now under the Income-tax Act, 2025) and what it covers, ITR forms, e-way bill and e-invoice thresholds, GST rate changes, TDS-covered payments, new forms replacing old ones.",
+      "kind": "update",
+      "topic": "budget-schemes",
+      "seen": "RBI Gr B 2021, 2022, 2023, 2025, 2026; SEBI 2024; IBPS PO Mains 2026",
+      "rank": 19
+    },
+    {
+      "theme": "Insurance sector",
+      "detail": "Domestic systemically important insurers (criteria/list), largest general insurers, LIC records and leadership, insurance riders, FDI in insurance, Insurance Information Bureau.",
+      "kind": "update",
+      "topic": "markets-regulators",
+      "seen": "RBI Gr B 2022, 2023, 2024, 2025; SEBI Jan 2026; IBPS PO Mains 2024; SBI PO Mains 2026",
+      "rank": 20
+    },
+    {
+      "theme": "MSME and micro-credit schemes",
+      "detail": "Mudra categories and the top loan limit, PM SVANidhi outlay and end date, CGTMSE ceiling and MLIs, ECLGS expansion. Limits get revised.",
+      "kind": "update",
+      "topic": "budget-schemes",
+      "seen": "RBI Gr B 2022, 2023, 2024; NABARD 2023; IBPS PO Mains 2024, 2025, 2026",
+      "rank": 21
+    },
+    {
+      "theme": "Debt and money-market instruments",
+      "detail": "T-bill tenors (91/182/364 days), CD/CP minimum maturity, call/notice/term money borrowing limits, FAR bonds (eligible tenors), RBI Retail Direct, WMA limit, bond price-yield relation, duration.",
+      "kind": "update",
+      "topic": "markets-regulators",
+      "seen": "RBI Gr B 2022, 2023, 2024; SEBI Jan 2026; SBI PO Mains May 2025, Sep 2025, 2026",
+      "rank": 22
+    },
+    {
+      "theme": "Awards and honours",
+      "detail": "Nobel (which field has none; Economics prize added 1968), Bharat Ratna (who is / is not a recipient), Booker / International Booker, National Film Awards, Padma awards.",
+      "kind": "update",
+      "topic": "ca-people-awards",
+      "seen": "RBI Gr B 2025, 2026; RBI Asst Mains 2023, 2026; IBPS PO Mains 2024, 2025; SBI PO Mains 2026",
+      "rank": 23
+    },
+    {
+      "theme": "Books and authors",
+      "detail": "Author of a newly released book or biography.",
+      "kind": "update",
+      "topic": "ca-people-awards",
+      "seen": "RBI Gr B 2022, 2025, 2026; NABARD 2025; RBI Asst Mains 2026; IBPS PO Mains 2024; SBI PO Mains 2026",
+      "rank": 24
+    },
+    {
+      "theme": "Minimum net owned fund / net worth thresholds",
+      "detail": "Minimum NOF or net worth for NBFCs, HFCs, Nidhi companies, MFIs, payment aggregators (at application and by year 3), fintech SROs; HFC public-deposit ceiling and tenure. Thresholds get revised, so learn the current figure.",
+      "kind": "update",
+      "topic": "banking-regulation",
+      "seen": "RBI Gr B 2021, 2022, 2023, 2024, 2025; IBPS PO Mains 2024",
+      "rank": 25
+    },
+    {
+      "theme": "Policy rates and the LAF corridor",
+      "detail": "Current repo, SDF, MSF and Bank Rate; size of the latest change or cumulative change in a cycle; which rate is NOT a policy rate; SDF is overnight; the absorption rate.",
+      "kind": "update",
+      "topic": "monetary-policy",
+      "seen": "RBI Gr B 2021, 2022, 2024; NABARD 2024; SBI PO Mains 2026; IBPS PO Mains 2026",
+      "rank": 26
+    },
+    {
+      "theme": "Financial literacy: NCFE and campaigns",
+      "detail": "Promoters of NCFE (RBI, SEBI, IRDAI, PFRDA), its legal form (Section 8 company), NSFE strategy, NCFE programmes (e.g. FEPA) and target groups, RBI awareness campaigns.",
+      "kind": "static",
+      "topic": "markets-regulators",
+      "seen": "RBI Gr B 2021, 2022, 2023, 2025; SEBI 2024; IBPS PO Mains 2024",
+      "rank": 27
+    },
+    {
+      "theme": "UPI features and limits",
+      "detail": "Per-transaction limits of UPI Lite, UPI 123PAY, UPI ATM withdrawals, NFC; offline variant; number of countries where UPI is live; BHIM languages.",
+      "kind": "update",
+      "topic": "payments",
+      "seen": "RBI Gr B 2024, 2026; RBI Asst Mains 2023; IBPS PO Mains 2024, 2026; SBI PO Mains 2026",
+      "rank": 28
+    },
+    {
+      "theme": "Who operates which payment system",
+      "detail": "RBI runs RTGS, NEFT and e-Kuber; NPCI runs IMPS, AePS, NACH, UPI, BBPS; which entity is / is not a payment system operator; owner of NDS-OM and ULI; NACH and BBPS features.",
+      "kind": "static",
+      "topic": "payments",
+      "seen": "RBI Gr B 2023, 2024, 2026; IBPS PO Mains 2025, 2026; SBI PO Mains Sep 2025",
+      "rank": 29
+    },
+    {
+      "theme": "SHG-bank linkage and rural livelihoods",
+      "detail": "NABARD pioneered SHG-BLP; SHG loan limits, minimum members, income criteria; DAY-NRLM, Lakhpati Didi ministry and target; NABARD funds and schemes.",
+      "kind": "update",
+      "topic": "budget-schemes",
+      "seen": "RBI Gr B 2022, 2026; NABARD 2023; RBI Asst Mains 2026; IBPS PO Mains 2024, 2026",
+      "rank": 30
+    },
+    {
+      "theme": "Brand and company rankings",
+      "detail": "Top brands (Brand Finance, Kantar), top employers, Forbes / Hurun lists, celebrity brand value: usually 'which is NOT in the top 5'.",
+      "kind": "update",
+      "topic": "reports-indices",
+      "seen": "RBI Gr B 2021, 2023, 2024, 2026; SEBI 2024; RBI Asst Mains 2023",
+      "rank": 31
+    },
+    {
+      "theme": "Domestic indices and rankings",
+      "detail": "Top states in State Food Safety Index, India Innovation Index, LEADS, NIRF top institutions, Swachh Vayu Survekshan cities, SDG India Index.",
+      "kind": "update",
+      "topic": "reports-indices",
+      "seen": "RBI Gr B 2021, 2023; RBI Asst Mains 2023; IBPS PO Mains 2024, 2025, 2026",
+      "rank": 32
+    },
+    {
+      "theme": "Gold-linked schemes and gold loans",
+      "detail": "SGB (no new tranche since Feb 2024): issuer (RBI for GoI), tenure, premature redemption window, purity used, incorrect statement; Gold Monetisation Scheme (which tenure was discontinued); LTV on small gold loans; banks allowed to import gold.",
+      "kind": "update",
+      "topic": "markets-regulators",
+      "seen": "RBI Gr B 2022, 2023, 2024; SBI PO Mains May 2025, Sep 2025; IBPS PO Mains 2025",
+      "rank": 33
+    },
+    {
+      "theme": "Small savings schemes",
+      "detail": "PPF tenure and minimum deposit, SSY rules, NSC (no upper limit), SCSS; which scheme pays the highest rate this quarter (rates reset quarterly).",
+      "kind": "update",
+      "topic": "markets-regulators",
+      "seen": "RBI Gr B 2021, 2023, 2026; SEBI 2024; RBI Asst Mains 2026; IBPS PO Mains 2024",
+      "rank": 34
+    },
+    {
+      "theme": "Financial inclusion: FI-Index, PMJDY, BSBDA, lead bank",
+      "detail": "FI-Index dimensions and weights (Access 35, Usage 45, Quality 20) and what 'Quality' covers; PMJDY facts; BSBDA rules; NSFI goals; Lead Bank Scheme committees and SLBC members.",
+      "kind": "update",
+      "topic": "reports-indices",
+      "seen": "RBI Gr B 2022, 2024, 2025, 2026; IBPS PO Mains 2024, 2025",
+      "rank": 35
+    },
+    {
+      "theme": "UNESCO sites, GI tags and culture",
+      "detail": "Newest UNESCO World Heritage Site and India's total; which site is in which state; GI-tagged products (rice, saffron, crafts); UNESCO creative cities and World Book Capital.",
+      "kind": "update",
+      "topic": "static-gk",
+      "seen": "RBI Gr B 2025; SEBI 2024; RBI Asst Mains 2023, 2026; SBI PO Mains 2026; IBPS PO Mains 2026",
+      "rank": 36
+    },
+    {
+      "theme": "Defence exercises",
+      "detail": "Partner country, venue or frequency of an exercise (Yudh Abhyas, Ajeya Warrior, Ekuverin, Sea Dragon, Zapad), named operations and expeditions, naval bases.",
+      "kind": "update",
+      "topic": "ca-sports-sci-defence",
+      "seen": "RBI Gr B 2021, 2025; NABARD 2025; SBI PO Mains May 2025, Sep 2025; IBPS PO Mains 2025",
+      "rank": 37
+    },
+    {
+      "theme": "Cyclones and weather systems",
+      "detail": "Name of a recent cyclone, which country named it, next name in the list, landfall state; El Niño / La Niña / IOD links.",
+      "kind": "update",
+      "topic": "ca-sports-sci-defence",
+      "seen": "RBI Gr B 2021, 2022, 2023, 2024; IBPS PO Mains 2024, 2025",
+      "rank": 38
+    },
+    {
+      "theme": "Trade agreements and trade policy",
+      "detail": "Latest FTA/CEPA signed and with whom; which FTA is not yet signed; Foreign Trade Policy pillars and towns of export excellence; RoDTEP.",
+      "kind": "update",
+      "topic": "intl-orgs",
+      "seen": "RBI Gr B 2021, 2023, 2024, 2026; IBPS PO Mains 2024, 2026",
+      "rank": 39
+    },
+    {
+      "theme": "Headquarters, capitals and currencies",
+      "detail": "HQ of Indian bodies (GSI, boards, IIB); capitals and currencies (country with three capitals; wrong currency pair).",
+      "kind": "static",
+      "topic": "static-gk",
+      "seen": "RBI Gr B 2025, 2026; NABARD 2025; RBI Asst Mains 2026; SBI PO Mains Sep 2025, 2026",
+      "rank": 40
+    },
+    {
+      "theme": "Urban co-operative banks",
+      "detail": "Four-tier framework: tier-wise housing-loan and exposure limits, CRAR, PSL target; UCB licensing (reopened on tap on 30 Nov 2026 after a freeze since 2004); Mission SAKSHAM. Limits get revised.",
+      "kind": "update",
+      "topic": "banking-regulation",
+      "seen": "RBI Gr B 2023, 2025, 2026; IBPS PO Mains 2024, 2026",
+      "rank": 41
+    },
+    {
+      "theme": "All-India Financial Institutions",
+      "detail": "Which of NABARD, SIDBI, EXIM, NHB, NaBFID is an AIFI and which is not (DICGC, ECGC are not); their roles; IIFCL; matching institutions to functions.",
+      "kind": "static",
+      "topic": "markets-regulators",
+      "seen": "RBI Gr B 2024, 2025, 2026; SEBI Jan 2026; RBI Asst Mains 2023",
+      "rank": 42
+    },
+    {
+      "theme": "RBI as an institution",
+      "detail": "Paid-up capital (₹5 crore), number of departments, Citizens' Charter, Department of Regulation scope, publication frequency (Report on Currency and Finance etc.).",
+      "kind": "update",
+      "topic": "rbi-basics",
+      "seen": "RBI Gr B 2024, 2025; IBPS PO Mains 2024, 2025; SBI PO Mains 2026",
+      "rank": 43
+    },
+    {
+      "theme": "Farmer schemes: PM-KISAN, PM-KUSUM, PMFBY",
+      "detail": "Who is ineligible for PM-KISAN, allocation; PM-KUSUM components (which is not a feature); PMFBY coverage.",
+      "kind": "update",
+      "topic": "budget-schemes",
+      "seen": "RBI Gr B 2021, 2022, 2023; NABARD 2023; IBPS PO Mains 2024",
+      "rank": 44
+    },
+    {
+      "theme": "Farm output leaders and MSP",
+      "detail": "Top producing state for rice and other crops (advance estimates / Economic Survey), MSP formula (1.5x cost), highest MSP crop.",
+      "kind": "update",
+      "topic": "budget-schemes",
+      "seen": "RBI Gr B 2023, 2025; NABARD 2025; SBI PO Mains May 2025, Sep 2025",
+      "rank": 45
+    },
+    {
+      "theme": "Basel III and systemic importance",
+      "detail": "Basel III elements (LCR, NSFR, leverage ratio, CRAR) and where they don't apply; D-SIB list and bucket changes; D-SII insurers.",
+      "kind": "update",
+      "topic": "banking-regulation",
+      "seen": "RBI Gr B 2023, 2024, 2025; IBPS PO Mains 2024; SBI PO Mains 2026",
+      "rank": 46
+    },
+    {
+      "theme": "Hosts of upcoming sports events",
+      "detail": "Host city/country of Commonwealth Games 2030, Asian Games, Winter Olympics/Paralympics, FIFA Women's World Cup, T20 World Cup ambassadors.",
+      "kind": "update",
+      "topic": "ca-sports-sci-defence",
+      "seen": "RBI Gr B 2021; NABARD 2025; SEBI 2024; IBPS PO Mains 2025; SBI PO Mains 2026",
+      "rank": 47
+    },
+    {
+      "theme": "RTGS and NEFT rules",
+      "detail": "RTGS minimum is ₹2 lakh with no upper limit; NEFT has no minimum; both run by RBI and available 24x7; UTR length; statement questions on limits. The exact RTGS-minimum fact was asked in 2021 and again in 2026.",
+      "kind": "static",
+      "topic": "payments",
+      "seen": "RBI Gr B 2021, 2026; SBI PO Mains Sep 2025, 2026",
+      "rank": 48
+    },
+    {
+      "theme": "Deposit insurance (DICGC)",
+      "detail": "Current cover per depositor per bank, payout timeline, which deposits are NOT insured, premium basis, bank group with highest insured share, Daava Soochak.",
+      "kind": "update",
+      "topic": "banking-regulation",
+      "seen": "RBI Gr B 2022, 2024; IBPS PO Mains 2024, 2025",
+      "rank": 49
+    },
+    {
+      "theme": "CRR and SLR",
+      "detail": "Legal basis (CRR: Sec 42 RBI Act; SLR: Sec 24 BR Act, ceiling 40%), current rate, effective date of the latest change, SLR maintained on a daily basis.",
+      "kind": "update",
+      "topic": "monetary-policy",
+      "seen": "RBI Gr B 2021, 2022; IBPS PO Mains 2024; SBI PO Mains 2026",
+      "rank": 50
+    },
+    {
+      "theme": "Small finance banks",
+      "detail": "Licensing capital, PSL target, conversion to universal bank (eligibility), IPO/listing rules, statement questions, mergers.",
+      "kind": "update",
+      "topic": "banking-regulation",
+      "seen": "RBI Gr B 2021, 2024, 2025; IBPS PO Mains 2024",
+      "rank": 51
+    },
+    {
+      "theme": "Payments banks and Local Area Banks",
+      "detail": "Payments bank balance cap per customer and what it cannot do (lend, issue KCC/credit cards); payments bank in RBI action; Local Area Bank paid-up capital and bulk-deposit threshold.",
+      "kind": "update",
+      "topic": "banking-regulation",
+      "seen": "RBI Gr B 2024, 2026; SBI PO Mains May 2025; IBPS PO Mains 2025",
+      "rank": 52
+    },
+    {
+      "theme": "Priority sector lending",
+      "detail": "Targets by bank type (40% of ANBC; higher for SFBs/RRBs/UCBs), which banks/loans are not covered, sub-targets.",
+      "kind": "update",
+      "topic": "banking-regulation",
+      "seen": "RBI Gr B 2023; SBI PO Mains May 2025; IBPS PO Mains 2024, 2026",
+      "rank": 53
+    },
+    {
+      "theme": "Customer grievance: RBI Ombudsman",
+      "detail": "RB-IOS 2026 (from 1 Jul 2026; replaced RB-IOS 2021, \"One Nation One Ombudsman\"), ombudsman tenure, compensation caps (now ₹30 lakh and ₹3 lakh), NBFC coverage threshold, history of the Banking Ombudsman scheme.",
+      "kind": "update",
+      "topic": "banking-regulation",
+      "seen": "RBI Gr B 2021, 2024, 2025; IBPS PO Mains 2024",
+      "rank": 54
+    },
+    {
+      "theme": "Currency management",
+      "detail": "Note presses (BRBNMPL at Mysuru/Salboni; SPMCIL at Nashik/Dewas), metals in commemorative coins, frozen-series coins, legal tender status, currency chests, counterfeit/soiled-note rules.",
+      "kind": "static",
+      "topic": "rbi-basics",
+      "seen": "RBI Gr B 2023, 2026; IBPS PO Mains 2025, 2026",
+      "rank": 55
+    },
+    {
+      "theme": "Recovery laws: SARFAESI, DRT, IBC",
+      "detail": "SARFAESI year (2002) and who may use it, number of DRTs and filing threshold, IBC statements.",
+      "kind": "static",
+      "topic": "banking-regulation",
+      "seen": "RBI Gr B 2022, 2024, 2025; IBPS PO Mains 2024",
+      "rank": 56
+    },
+    {
+      "theme": "Housing schemes (PMAY)",
+      "detail": "PMAY-U 2.0 subsidy/allocation, PMAY-G unit assistance and outlay, CLSS.",
+      "kind": "update",
+      "topic": "budget-schemes",
+      "seen": "RBI Gr B 2024; NABARD 2023, 2024; IBPS PO Mains 2024",
+      "rank": 57
+    },
+    {
+      "theme": "CPSE status: Maharatna / Navratna",
+      "detail": "Number of Maharatnas; which CPSE got Navratna status recently; which is not a defence PSU.",
+      "kind": "update",
+      "topic": "static-gk",
+      "seen": "RBI Gr B 2025; RBI Asst Mains 2023; SBI PO Mains 2026; IBPS PO Mains 2026",
+      "rank": 58
+    },
+    {
+      "theme": "Digital Payments Index and Payments Vision",
+      "detail": "RBI-DPI parameters and weights (Payment Performance highest at 45%; base March 2018 = 100), which is not a parameter; theme and goalposts of RBI's payments vision document.",
+      "kind": "update",
+      "topic": "payments",
+      "seen": "RBI Gr B 2021, 2023, 2024; IBPS PO Mains 2024",
+      "rank": 59
+    },
+    {
+      "theme": "LRS, FEMA and cross-border remittances",
+      "detail": "Who can remit under LRS and the annual limit; FEMA 1999; Indo-Nepal Remittance Facility per-transaction cap.",
+      "kind": "update",
+      "topic": "monetary-policy",
+      "seen": "IBPS PO Mains 2024, 2025, 2026; SBI PO Mains Sep 2025",
+      "rank": 60
+    },
+    {
+      "theme": "Dams and rivers",
+      "detail": "Match dams to rivers; river of a bridge or project; border rivers; country–river matching.",
+      "kind": "static",
+      "topic": "static-gk",
+      "seen": "RBI Gr B 2022, 2025, 2026; SEBI 2024",
+      "rank": 61
+    },
+    {
+      "theme": "Crop seasons and agricultural revolutions",
+      "detail": "Kharif vs rabi crops (forage crops too); revolution–pioneer and revolution–product matching (Green, White, Blue, Yellow).",
+      "kind": "static",
+      "topic": "static-gk",
+      "seen": "RBI Gr B 2023, 2025, 2026; SBI PO Mains May 2025",
+      "rank": 62
+    },
+    {
+      "theme": "Unclaimed deposits and DEA Fund",
+      "detail": "Deposits unclaimed for 10 years go to the DEA Fund (Sec 26A, BR Act); which accounts are covered; UDGAM portal for search.",
+      "kind": "static",
+      "topic": "rbi-basics",
+      "seen": "RBI Gr B 2024; SBI PO Mains Sep 2025; IBPS PO Mains 2026",
+      "rank": 63
+    },
+    {
+      "theme": "Regional Rural Banks",
+      "detail": "Ownership split (Centre 50 : sponsor bank 35 : state 15); which bank sponsors no RRB; Basel III capital norms not applicable to RRBs. Sponsors change after amalgamations.",
+      "kind": "update",
+      "topic": "banking-regulation",
+      "seen": "RBI Gr B 2022, 2025; IBPS PO Mains 2026",
+      "rank": 64
+    },
+    {
+      "theme": "Forex reserves",
+      "detail": "Components (FCA, gold, SDRs, IMF reserve tranche) and what is NOT one; latest level, import cover in months, gold share.",
+      "kind": "update",
+      "topic": "monetary-policy",
+      "seen": "RBI Gr B 2023, 2024, 2026",
+      "rank": 65
+    },
+    {
+      "theme": "KYC and CKYC",
+      "detail": "KYC norms, Central KYC Registry run by CERSAI, what C-KYC means.",
+      "kind": "static",
+      "topic": "banking-regulation",
+      "seen": "RBI Gr B 2023; IBPS PO Mains 2024, 2026",
+      "rank": 66
+    },
+    {
+      "theme": "ATM rules",
+      "detail": "Free transactions at other banks' ATMs in metros, the fee cap after free use, white-label ATMs.",
+      "kind": "update",
+      "topic": "payments",
+      "seen": "RBI Gr B 2021; SBI PO Mains May 2025, 2026",
+      "rank": 67
+    },
+    {
+      "theme": "TReDS",
+      "detail": "Platform names (e.g. RXIL), purpose (MSME invoice discounting), mandatory-onboarding turnover threshold for buyers.",
+      "kind": "update",
+      "topic": "payments",
+      "seen": "RBI Gr B 2023, 2024; IBPS PO Mains 2024",
+      "rank": 68
+    },
+    {
+      "theme": "RBI publications and their data",
+      "detail": "Facts from the Financial Stability Report (GNPA level), Annual Report, Monetary Policy Report and MPC projections (GDP, CPI), SPF forecasts, bank credit growth; publication frequency.",
+      "kind": "update",
+      "topic": "reports-indices",
+      "seen": "RBI Gr B 2023, 2026; SBI PO Mains 2026",
+      "rank": 69
+    },
+    {
+      "theme": "MPC and inflation targeting",
+      "detail": "MPC: 6 members (3 RBI including the Governor, 3 appointed by the Centre for 4 years), quorum 4, Governor's casting vote; CPI target 4% ±2%; failure = inflation outside the band for 3 consecutive quarters; MPC's baseline assumptions.",
+      "kind": "static",
+      "topic": "monetary-policy",
+      "seen": "RBI Gr B 2022, 2023",
+      "rank": 70
+    }
+  ],
+  "sources": [
+    {
+      "title": "EduTap – RBI Grade B exam analysis, GA topic tables 2023–2026",
+      "url": "https://edutap.in/rbi-grade-b/exam-analysis/"
+    },
+    {
+      "title": "EduTap – RBI Grade B Phase 1 2026 complete GA analysis",
+      "url": "https://edutap.in/news/rbi-grade-b-phase-1-2026-exam-complete-ga-analysis/"
+    },
+    {
+      "title": "EduTap – RBI Grade B 2024 Phase 1 analysis",
+      "url": "https://edutap.in/rbi-grade-b/exam-analysis/2024-phase-1-analysis/"
+    },
+    {
+      "title": "EduTap – RBI Grade B GA 2023 PYQs",
+      "url": "https://edutap.in/rbi-grade-b/previous-year-questions/rbi-grade-b-general-awareness-2023-pyqs/"
+    },
+    {
+      "title": "EduTap – RBI Grade B Phase 1 GA PYQ book 2021–2025 (PDF)",
+      "url": "https://edutap.in/wp-content/uploads/2026/04/RBI-Grade-B-Phase-1-PYQs-2021-2025-Genera-Awareness-book.pdf"
+    },
+    {
+      "title": "Adda247 – RBI Grade B GA PYQ analysis 2019–2024",
+      "url": "https://currentaffairs.adda247.com/rbi-grade-b-general-awareness-pyq-analysis-2019-2024/amp/"
+    },
+    {
+      "title": "Adda247 – RBI Grade B 2024 Phase 1 GA questions",
+      "url": "https://currentaffairs.adda247.com/previous-year-ga-questions-of-the-rbi-grade-b-2024-phase-1-exam"
+    },
+    {
+      "title": "Bankersadda – GA questions, RBI Grade B 2022",
+      "url": "https://bankersadda.com/ga-questions-asked-in-rbi-grade-b-exam-2022"
+    },
+    {
+      "title": "Bankersadda – GA questions, RBI Grade B 2023",
+      "url": "https://bankersadda.com/ga-questions-asked-in-rbi-grade-b-exam-2023"
+    },
+    {
+      "title": "Bankersadda – GA questions, RBI Grade B 2024",
+      "url": "https://bankersadda.com/ga-questions-asked-in-rbi-grade-b-2024"
+    },
+    {
+      "title": "Bankersadda – GA questions, RBI Grade B 2025",
+      "url": "https://www.bankersadda.com/ga-questions-asked-in-rbi-grade-b-exam-2025/"
+    },
+    {
+      "title": "Oliveboard – RBI Grade B exam analysis (good attempts)",
+      "url": "https://www.oliveboard.in/blog/rbi-grade-b-exam-analysis"
+    },
+    {
+      "title": "ixamBee – RBI Grade B Phase 1 2025 analysis",
+      "url": "https://www.ixambee.com/blog/rbi-grade-b-phase-1-exam-analysis-2025"
+    },
+    {
+      "title": "AffairsCloud – GA questions, RBI Assistant Mains 2023",
+      "url": "https://affairscloud.com/ga-questions-asked-in-rbi-assistant-mains-exam-2023-december-31/"
+    },
+    {
+      "title": "Bankersadda – GA questions, RBI Assistant Mains 2026",
+      "url": "https://www.bankersadda.com/ga-questions-asked-in-rbi-assistant-mains-exam-2026/"
+    },
+    {
+      "title": "Career Power – RBI Assistant Mains 2026 analysis",
+      "url": "https://www.careerpower.in/blog/rbi-assistant-mains-exam-analysis-2026"
+    },
+    {
+      "title": "Oliveboard – RBI Assistant Mains analysis (2026 GA count and attempts)",
+      "url": "https://www.oliveboard.in/blog/rbi-assistant-mains-exam-analysis-31st-december-2023"
+    },
+    {
+      "title": "Adda247 – GK questions, NABARD Grade A 2025",
+      "url": "https://www.adda247.com/exams/bank/gk-questions-asked-in-nabard-grade-a-exam"
+    },
+    {
+      "title": "Bankersadda – GA questions, NABARD Grade A 2025",
+      "url": "https://www.bankersadda.com/ga-questions-asked-in-nabard-grade-a-2025/"
+    },
+    {
+      "title": "Bankersadda – GA topics, NABARD Grade A 2024",
+      "url": "https://bankersadda.com/ga-questions-asked-in-nabard-grade-a-2024"
+    },
+    {
+      "title": "C4S Courses – NABARD Grade A 2023 PYQ (ESI)",
+      "url": "https://c4scourses.in/nabard-grade-a/pyq-2023/"
+    },
+    {
+      "title": "EduTap – SEBI Grade A exam analysis (GA tables)",
+      "url": "https://edutap.in/sebi-grade-a/exam-analysis/"
+    },
+    {
+      "title": "Bankersadda – GA questions, SEBI Grade A 2024",
+      "url": "https://www.bankersadda.com/ga-questions-asked-in-sebi-grade-a-exam-2024/"
+    },
+    {
+      "title": "Adda247 – SEBI Grade A exam analysis, 10 Jan 2026",
+      "url": "https://www.adda247.com/exams/bank/sebi-grade-a-exam-analysis-2026-for-10th-jan"
+    },
+    {
+      "title": "Oliveboard – SEBI Grade A Phase 1 exam analysis",
+      "url": "https://www.oliveboard.in/blog/sebi-grade-a-phase-1-exam-analysis/"
+    },
+    {
+      "title": "AffairsCloud – GA questions, IBPS PO Mains 2024",
+      "url": "https://affairscloud.com/ga-questions-asked-in-ibps-po-mains-exam-2024-november-30/"
+    },
+    {
+      "title": "AffairsCloud – GA questions, IBPS PO Mains 2025",
+      "url": "https://affairscloud.com/ga-questions-asked-in-ibps-po-mains-exam-2025-october-12/"
+    },
+    {
+      "title": "Adda247 – GA questions, IBPS PO Mains 2026 (4 Oct)",
+      "url": "https://www.adda247.com/exams/bank/general-awareness-questions-asked-in-ibps-po-mains-exam-2026-on-4th-october-2026/"
+    },
+    {
+      "title": "AffairsCloud – GA questions, SBI PO Mains May 2025",
+      "url": "https://affairscloud.com/ga-questions-asked-in-sbi-po-mains-exam-2024-2025-may-5/"
+    },
+    {
+      "title": "AffairsCloud – GA questions, SBI PO Mains Sep 2025",
+      "url": "https://affairscloud.com/ga-questions-asked-in-sbi-po-mains-exam-2025-september-13/"
+    },
+    {
+      "title": "AffairsCloud – GA questions, SBI PO Mains Sep 2026",
+      "url": "https://affairscloud.com/ga-questions-asked-in-sbi-po-mains-exam-2026-september-12/"
+    }
+  ]
 }

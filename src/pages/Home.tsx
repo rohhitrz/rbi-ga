@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { CONTENT_AS_OF, GROUPS, LOAD_BY_TOPIC, PATTERNS, REPEATS_BY_TOPIC, TOPICS, TOTALS } from '../data';
+import { CONTENT_AS_OF, GROUPS, LOAD_BY_TOPIC, PATTERNS, TOPIC_BY_ID, TOPICS, TOTALS } from '../data';
 import { isCore } from '../content';
 import { formatMinutes, plural } from '../lib/reading';
 import { daysToExam, formatDate } from '../lib/dates';
@@ -58,6 +58,10 @@ function buildIndex(): SearchEntry[] {
 }
 
 const MAX_RESULTS = 40;
+
+/** Notes section that lists the figures due for a new release before the exam. */
+const UPDATES = { topic: 'economy-data', heading: 'update-before-the-exam' };
+const HAS_UPDATES = extractHeadings(TOPIC_BY_ID.get(UPDATES.topic)?.notes ?? '').some((h) => h.slug === UPDATES.heading);
 
 export function Home() {
   const days = useDaysLeft();
@@ -124,6 +128,14 @@ export function Home() {
             </a>
           </li>
         )}
+        {HAS_UPDATES && (
+          <li>
+            <a href={href.topic(UPDATES.topic, 'notes', UPDATES.heading)}>
+              <span className="ql-title">Update before the exam</span>
+              <span className="ql-sub">Figures that get a new release before 18 Jan, with the dates</span>
+            </a>
+          </li>
+        )}
         <li>
           <a href={href.marked()}>
             <span className="ql-title">Marked questions</span>
@@ -182,13 +194,11 @@ export function Home() {
               {g.topics.map((t) => {
                 const l = LOAD_BY_TOPIC.get(t.id)!;
                 const s = score(t.mcqs.filter(isCore), answers);
-                const often = (REPEATS_BY_TOPIC.get(t.id)?.length ?? 0) > 0;
                 return (
                   <li key={t.id}>
                     <a className="topic-row" href={href.topic(t.id)}>
                       <span className="topic-title">
                         {t.title}
-                        {often && <span className="often">Asked often</span>}
                       </span>
                       {t.blurb && <span className="topic-blurb">{t.blurb}</span>}
                       <span className="topic-load num">

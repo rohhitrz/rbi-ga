@@ -5,8 +5,8 @@ A static, offline-friendly study site for the RBI Grade A (General) 2026 Phase I
 `research/DESIGN.md` in the shared project folder.
 
 - **Home**: exam line, "Start a mixed quiz", total load (crash course, all notes, must-do questions), tools
-  (crash course, revise my mistakes, most asked, marked), search, and a plain topic list with reading time and progress.
-- **Topic page** (`#/t/<id>`): blurb and date, "Asked often in past papers" (when patterns exist), key points
+  (crash course, revise my mistakes, most asked, "Update before the exam", marked), search, and a plain topic list with reading time and progress.
+- **Topic page** (`#/t/<id>`): blurb and date, "Themes asked in past papers" (when patterns exist), key points
   (collapsible, with a "Hide key terms" self-test), notes, then "Practise this topic" with a Must-do set and an optional
   Extra practice set, then sources. Deep links: `/keypoints`, `/notes/<heading>`, `/mcq`, `/extra`.
 - **MCQs**: tap an option to check it, or press "Show answer"; both reveal the answer and explanation under the same
@@ -18,7 +18,7 @@ A static, offline-friendly study site for the RBI Grade A (General) 2026 Phase I
 - **Mixed practice** (`#/practice`): 10, 25 or 50 questions from chosen groups/topics, must-do only by default
   (tick to include extra), optional exam-pace timer (36 seconds a question, pausable). The end shows correct, wrong,
   skipped and net score (correct minus wrong / 3).
-- **Most asked** (`#/patterns`): ranked repeat themes from past papers. Hidden when `content/meta/patterns.json` is missing.
+- **Most asked** (`#/patterns`): ranked repeat themes from past papers (first 25 shown, the rest folded). Hidden when `content/meta/patterns.json` is missing.
 - **Marked** (`#/marked`).
 
 Fonts: Literata for notes, IBM Plex Sans for everything else (self-hosted via @fontsource, latin + latin-ext for the
@@ -76,7 +76,7 @@ One JSON file per topic in `./content/`. The build reads only this folder, so co
 - `group` is one of `RBI & Banking`, `Economy & Finance`, `Current Affairs`, `Static GK` (shown in that order).
 - Topics within a group follow `TOPIC_ORDER` in `src/content.ts`; unknown ids come after.
 - MCQ ids must be unique across all files (progress is stored by id). `answer` is the 0-based index.
-- `level` is `"core"` (must-do) or `"extra"` (optional); missing means core. `often: true` shows an "Asked often" tag.
+- `level` is `"core"` (must-do) or `"extra"` (optional); missing means core. `often: true` shows an "Asked often" tag; use it only when that exact subject was reported in at least two past papers.
 - Optional `content/meta/patterns.json` (never read as a topic):
   `{ "asOf", "intro", "notes" (markdown), "repeats": [{ "theme", "detail", "kind": "static" | "update", "topic", "seen", "rank" }], "sources": [{ "title", "url" }] }`.
   Repeats show on `#/patterns` in rank order and, for their `topic`, near the top of that topic page.

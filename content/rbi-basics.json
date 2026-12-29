@@ -10,7 +10,7 @@
     "**Sanjay Malhotra** is the **26th Governor**, since **11 Dec 2024** for three years, succeeding Shaktikanta Das.",
     "First Governor **Sir Osborne Smith**; first Indian Governor **C D Deshmukh**; longest-serving **Benegal Rama Rau**.",
     "Deputy Governors (max **four**): **Swaminathan J, Poonam Gupta, S C Murmu, Rohit Jain** (Jain since **4 May 2026**).",
-    "Central Board: **10** nominated, **2** Govt officials, **4** Local Board directors; **4-year** term; meets **6 times** a year.",
+    "Central Board: **10** nominated, **2** Govt officials, **4** Local Board directors; **4-year** term; meets **at least 6 times** a year.",
     "**Section 7**: Centre can direct RBI in public interest **after consulting the Governor**; **BFS** set up **Nov 1994**.",
     "RBI Act: **22** sole note issue, **33** Minimum Reserve (**₹200 crore**, gold **₹115 crore**), **42** CRR, **45ZB** MPC, **47** surplus.",
     "BR Act: **5(b)** banking defined, **22(4)** licence cancellation, **24** SLR, **26A** DEA Fund, **35A** RBI directions.",
@@ -36,8 +36,7 @@
       "src": "https://rbi.org.in/Scripts/AboutUsDisplay.aspx",
       "tag": "history",
       "id": "rbi-basics-001",
-      "level": "core",
-      "often": true
+      "level": "core"
     },
     {
       "q": "Which commission recommended setting up a central bank called the 'Reserve Bank of India'?",
@@ -53,8 +52,7 @@
       "src": "https://www.rbi.org.in/commonman/english/history/Scripts/Brief_Chro1926to1935.aspx",
       "tag": "history",
       "id": "rbi-basics-002",
-      "level": "core",
-      "often": true
+      "level": "core"
     },
     {
       "q": "Where was RBI's Central Office first located before it moved permanently to Mumbai in 1937?",
@@ -102,8 +100,7 @@
       "src": "https://www.indiacode.nic.in/bitstream/123456789/2398/1/english1934.pdf",
       "tag": "rbi-act",
       "id": "rbi-basics-005",
-      "level": "core",
-      "often": true
+      "level": "core"
     },
     {
       "q": "Who is the current (26th) Governor of the Reserve Bank of India?",
@@ -119,8 +116,7 @@
       "src": "https://rbi.org.in/Scripts/governors.aspx",
       "tag": "people",
       "id": "rbi-basics-006",
-      "level": "core",
-      "often": true
+      "level": "core"
     },
     {
       "q": "Who was the first Indian Governor of RBI?",
@@ -136,8 +132,7 @@
       "src": "https://rbi.org.in/Scripts/governors.aspx",
       "tag": "people",
       "id": "rbi-basics-007",
-      "level": "core",
-      "often": true
+      "level": "core"
     },
     {
       "q": "Which RBI Governor is described by RBI as its longest-serving Governor?",
@@ -185,8 +180,7 @@
       "src": "https://www.rbi.org.in/scripts/deputygovernors.aspx",
       "tag": "people",
       "id": "rbi-basics-010",
-      "level": "extra",
-      "often": true
+      "level": "extra"
     },
     {
       "q": "Match the Deputy Governor with a portfolio held (May 2026 allocation):\n1. Poonam Gupta  2. Shirish Chandra Murmu  3. Rohit Jain  4. Swaminathan J\na. Department of Supervision  b. Monetary Policy Department  c. Foreign Exchange Department  d. Department of Regulation",
@@ -458,8 +452,7 @@
       "src": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=136",
       "tag": "currency",
       "id": "rbi-basics-029",
-      "level": "core",
-      "often": true
+      "level": "core"
     },
     {
       "q": "Which of the following is NOT one of the four SPMCIL mints that make Indian coins?",
@@ -475,8 +468,7 @@
       "src": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=136",
       "tag": "currency",
       "id": "rbi-basics-030",
-      "level": "extra",
-      "often": true
+      "level": "extra"
     },
     {
       "q": "Consider the following statements:\nI. Coins in India are issued by the Government of India under the Coinage Act, 2011.\nII. The Re 1 note is issued by RBI.\nIII. Coins of Re 1 and above are legal tender up to ₹1,000 in a single transaction.\nWhich is/are correct?",
@@ -557,7 +549,8 @@
       "src": "https://dicgc.org.in/FAQs",
       "tag": "subsidiaries",
       "id": "rbi-basics-035",
-      "level": "extra"
+      "level": "extra",
+      "often": true
     },
     {
       "q": "The Reserve Bank Innovation Hub (RBIH), which developed MuleHunter.AI, is located in:",
@@ -589,8 +582,7 @@
       "src": "https://www.business-standard.com/amp/finance/news/what-is-mulehunter-ai-rbi-s-latest-tool-against-financial-fraud-explained-124120600865_1.html",
       "tag": "initiatives",
       "id": "rbi-basics-037",
-      "level": "extra",
-      "often": true
+      "level": "extra"
     },
     {
       "q": "RBI changed its accounting year from July-June to April-March. Which period was the transition year?",
@@ -654,8 +646,7 @@
       "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62542",
       "tag": "initiatives",
       "id": "rbi-basics-041",
-      "level": "core",
-      "often": true
+      "level": "core"
     },
     {
       "q": "What does RBI's PRAVAAH portal, launched on 28 May 2024, do?",

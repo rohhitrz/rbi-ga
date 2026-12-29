@@ -19,7 +19,10 @@ export function useTheme() {
   useEffect(() => applyTheme(theme), [theme]);
   const cycle = () => {
     const next: ThemeChoice = theme === 'system' ? 'light' : theme === 'light' ? 'dark' : 'system';
-    themeStore.set(next);
+    keepReadingPosition(() => {
+      applyTheme(next);
+      themeStore.set(next);
+    });
   };
   return { theme, cycle };
 }
@@ -31,4 +34,32 @@ export function scrollBehavior(): ScrollBehavior {
   } catch {
     return 'auto';
   }
+}
+
+/**
+ * Run a change that can reflow the page (the dark theme uses bolder headings) and keep the
+ * text the reader was looking at in the same place on screen.
+ */
+export function keepReadingPosition(change: () => void) {
+  let anchor: Element | null = null;
+  let before = 0;
+  try {
+    const header = document.querySelector('header');
+    const y = (header?.getBoundingClientRect().bottom ?? 0) + 8;
+    anchor = window.scrollY > 0 ? document.elementFromPoint(window.innerWidth / 2, y) : null;
+    before = anchor?.getBoundingClientRect().top ?? 0;
+  } catch {
+    anchor = null;
+  }
+  change();
+  if (!anchor) return;
+  const fix = () => {
+    if (!anchor || !anchor.isConnected) return;
+    const delta = anchor.getBoundingClientRect().top - before;
+    if (Math.abs(delta) > 1) window.scrollBy({ top: delta, behavior: 'auto' });
+  };
+  requestAnimationFrame(() => {
+    fix();
+    requestAnimationFrame(fix);
+  });
 }

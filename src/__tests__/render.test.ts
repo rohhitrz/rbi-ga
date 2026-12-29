@@ -102,7 +102,7 @@ describe('pages render', () => {
       expect(html).toContain('Practise this topic');
     }
     const withRepeats = TOPICS.find((x) => (REPEATS_BY_TOPIC.get(x.id) ?? []).length > 0);
-    if (withRepeats) expect(render(`#/t/${withRepeats.id}`)).toContain('Asked often in past papers');
+    if (withRepeats) expect(render(`#/t/${withRepeats.id}`)).toContain('Themes asked in past papers');
   });
 
   it('most asked page', () => {
