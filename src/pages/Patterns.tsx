@@ -63,7 +63,7 @@ function RepeatRow({ r, store }: { r: Repeat; store: AnswerStore }) {
       <p className="rep-meta small">
         {r.seen && <span className="muted">Seen: {r.seen}. </span>}
         <span className="muted">{r.kind === 'update' ? 'Changes often, so check the latest figure.' : 'Static fact.'} </span>
-        {t && <a href={href.topic(t.id)}>Read: {t.title}</a>}
+        {t && <a href={href.tab(t.id, 'notes')}>Read: {t.title}</a>}
       </p>
       {a && (a.facts.length > 0 || items.length > 0) && (
         <div className="rep-actions">

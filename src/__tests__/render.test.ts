@@ -24,11 +24,13 @@ let REPEATS_BY_TOPIC: typeof import('../data').REPEATS_BY_TOPIC;
 let mainAnswers: typeof import('../lib/store').mainAnswers;
 let clozeStore: typeof import('../lib/store').clozeStore;
 let KeyPointList: typeof import('../components/KeyPoints').KeyPointList;
+let TOPIC_ORDER: typeof import('../data').TOPIC_ORDER;
+const TOPICS_ORDERED = () => TOPIC_ORDER;
 
 beforeAll(async () => {
   (globalThis as unknown as { window: unknown }).window = fakeWindow;
   ({ App } = await import('../App'));
-  ({ TOPICS, PATTERNS, REPEATS_BY_TOPIC } = await import('../data'));
+  ({ TOPICS, PATTERNS, REPEATS_BY_TOPIC, TOPIC_ORDER } = await import('../data'));
   ({ mainAnswers, clozeStore } = await import('../lib/store'));
   ({ KeyPointList } = await import('../components/KeyPoints'));
 });
@@ -41,53 +43,113 @@ function render(hash: string) {
 const strip = (html: string) => html.replace(/<!-- -->/g, '');
 
 describe('pages render', () => {
-  it('home: plain topic list, load totals, links', () => {
+  it('home: Continue only when there is something to continue, then four cards', () => {
     const html = strip(render('#/'));
     expect(html).toContain('RBI Grade A General Awareness');
     expect(html).toContain('Mon 18 Jan 2027');
-    expect(html).toContain('Start a mixed quiz');
-    expect(html).toContain('Crash course');
-    expect(html).toContain('Revise my mistakes');
-    expect(html).toContain('must-do questions');
-    expect(html).toMatch(/all notes <b>\d+\u00A0(min|h)/);
+    expect(html).not.toContain('Start a mixed quiz');
+    expect(html).not.toContain('class="topic-list"');
+    expect(html).not.toContain('card-continue'); // first visit
+    expect(html).toMatch(/Start here\. \d+ points in \d+ topics/);
+    expect(html).toContain('href="#/topics"');
+    expect(html).toContain('href="#/practice"');
+    expect(html).toContain('my mistakes (0), marked (0)');
     expect(html).toContain('Content checked up to');
-    expect(html).toContain('class="topic-list"');
-    for (const t of TOPICS) expect(html).toContain(t.title.replace(/&/g, '&amp;'));
     if (PATTERNS) expect(html).toContain('href="#/patterns"');
     else expect(html).not.toContain('href="#/patterns"');
   });
 
-  it('crash course with the hide-key-terms toggle', () => {
+  it('home: Continue returns to the notes heading last read, or the next part once ticked', async () => {
+    const { lastPlaceStore, readStore } = await import('../lib/store');
+    const [a, b] = [TOPICS_ORDERED()[0], TOPICS_ORDERED()[1]];
+    try {
+      lastPlaceStore.set({ topic: a.id, tab: 'notes', heading: 'x-heading' });
+      let html = strip(render('#/'));
+      expect(html).toContain('card-continue');
+      expect(html).toContain(`href="#/t/${a.id}/notes/x-heading"`);
+      expect(html).toContain('Notes, topic 1 of');
+      readStore.set({ [a.id]: { notes: true } });
+      html = strip(render('#/'));
+      expect(html).toContain(`href="#/t/${b.id}/notes"`);
+      expect(html).toContain('Notes, topic 2 of');
+      lastPlaceStore.set({ topic: a.id, tab: 'crash' });
+      readStore.set({ [a.id]: { cc: true } });
+      html = strip(render('#/'));
+      expect(html).toContain(`href="#/t/${b.id}/crash"`);
+      expect(html).toMatch(/1 of \d+ topics read/);
+    } finally {
+      lastPlaceStore.set(null);
+      readStore.set({});
+    }
+  });
+
+  it('topics page: numbered rows with one status line, never "Not started" for a read part', async () => {
+    const { readStore } = await import('../lib/store');
+    const first = TOPICS_ORDERED()[0];
+    readStore.set({ [first.id]: { cc: true } });
+    try {
+      const html = strip(render('#/topics'));
+      for (const t of TOPICS) expect(html).toContain(t.title.replace(/&/g, '&amp;'));
+      expect(html).not.toContain('Not started');
+      expect(html).toContain(`href="#/t/${first.id}/notes"`);
+      expect(html).toMatch(/Crash course <span aria-hidden="true">✓<\/span>/);
+    } finally {
+      readStore.set({});
+    }
+  });
+
+  it('one-page crash course with the self-test toggle', () => {
     const html = render('#/summary');
-    expect(html).toContain('Crash course');
-    expect(html).toContain('Hide key terms');
+    expect(html).toContain('All crash course points on one page');
+    expect(html).toContain('Test myself: hide the bold words');
+    expect(html).not.toMatch(/1\u00A0min read/);
     for (const t of TOPICS) expect(html).toContain(`id="kp-${t.id}"`);
   });
 
-  it('every topic: key points, notes, then must-do questions, in that order', () => {
+  it('every topic: three tabs, one part on screen, the current tab marked; old links still work', () => {
+    const tabHtml = (html: string) => html.slice(html.indexOf('class="tabs"'), html.indexOf('</nav>', html.indexOf('class="tabs"')));
     for (const t of TOPICS) {
-      for (const hash of [`#/t/${t.id}`, `#/t/${t.id}/keypoints`, `#/t/${t.id}/notes`, `#/t/${t.id}/mcq`]) {
+      const cases: [string, string][] = [
+        [`#/t/${t.id}`, 'Notes'],
+        [`#/t/${t.id}/notes`, 'Notes'],
+        [`#/t/${t.id}/keypoints`, 'Crash course'],
+        [`#/t/${t.id}/crash`, 'Crash course'],
+        [`#/summary/${t.id}`, 'Crash course'],
+        [`#/t/${t.id}/mcq`, 'Questions'],
+      ];
+      for (const [hash, part] of cases) {
         const html = strip(render(hash));
-        const kp = html.indexOf('id="sec-keypoints"');
-        const notes = html.indexOf('id="sec-notes"');
-        const mcq = html.indexOf('id="sec-mcq"');
-        expect(kp).toBeGreaterThan(0);
-        expect(notes).toBeGreaterThan(kp);
-        expect(mcq).toBeGreaterThan(notes);
-        expect(html).toContain('kp-list');
-        expect(html).toContain('Reading time: key points');
+        expect(html, hash).toMatch(/Topic \d+ of \d+/);
+        expect(tabHtml(html), hash).toMatch(new RegExp(`aria-current="page"[^>]*>${part}`));
+        expect(tabHtml(html)).not.toContain('Key points');
         const core = t.mcqs.filter((m) => m.level !== 'extra').length;
-        if (core) {
-          expect(html).toContain(`Question 1 of ${core}`);
-          expect(html).toContain('Show answer');
-          expect(html).toContain('Tap an option to check it');
-          expect(html).not.toContain('Answer A:');
+        if (part === 'Crash course') {
+          expect(html).toContain('kp-list');
+          expect(html).toContain('points to remember');
+          expect(html).not.toContain('class="quiz"');
+          expect(html).toMatch(/Next topic: |Finish crash course/);
+        } else if (part === 'Notes') {
+          expect(html).not.toContain('kp-list');
+          expect(html).not.toContain('class="quiz"');
+          expect(html).toContain('The full detail behind the points');
+          expect(html).toContain('Practise this topic');
+          if (t.notes.includes('\n## ')) expect(html).toMatch(/<h2 id="h-/);
+        } else {
+          expect(html).not.toContain('kp-list');
+          if (core) {
+            expect(html).toContain(`Question 1 of ${core}`);
+            expect(html).toContain('Show answer');
+            expect(html).not.toContain('Answer A:');
+          }
+          const extra = t.mcqs.length - core;
+          if (extra) expect(html).toContain(`Extra practice <span class="num">(${extra})</span>`);
         }
-        const extra = t.mcqs.length - core;
-        if (extra) expect(html).toContain(`Extra practice <span class="num">(${extra})</span>`);
       }
-      if (t.notes.includes('\n## ')) expect(render(`#/t/${t.id}`)).toMatch(/<h2 id="h-/);
     }
+    // Topic 14: the crash course ends with "Finish crash course", the others with "All topics".
+    const last = TOPICS_ORDERED()[TOPICS_ORDERED().length - 1];
+    expect(strip(render(`#/t/${last.id}/crash`))).toContain('Finish crash course');
+    expect(strip(render(`#/t/${last.id}/mcq`))).toContain('>All topics<');
   });
 
   it('topic extra sub-tab shows only extra questions', () => {
@@ -104,10 +166,14 @@ describe('pages render', () => {
     if (t) {
       // The tag shows on the question card (first must-do question may not be the tagged one, so use list view text).
       const html = render(`#/t/${t.id}/mcq`);
-      expect(html).toContain('Practise this topic');
+      expect(html).toContain('must-do question');
     }
     const withRepeats = TOPICS.find((x) => (REPEATS_BY_TOPIC.get(x.id) ?? []).length > 0);
-    if (withRepeats) expect(render(`#/t/${withRepeats.id}`)).toContain('Themes asked in past papers');
+    if (withRepeats) {
+      const html = strip(render(`#/t/${withRepeats.id}`));
+      expect(html).toContain('What past papers asked on this topic');
+      expect(html).not.toMatch(/<details class="asked"[^>]* open/);
+    }
   });
 
   it('most asked page', () => {
@@ -123,8 +189,10 @@ describe('pages render', () => {
   });
 
   it('practice, marked, mistakes and unknown routes', () => {
-    const p = render('#/practice');
+    const p = strip(render('#/practice'));
     expect(p).toContain('How many questions?');
+    expect(p).toContain('My mistakes <span class="num">(0)</span>');
+    expect(p).toContain('50 questions in 30 minutes');
     expect(p).toContain('Include extra practice questions');
     expect(p).toContain('Exam-pace timer');
     expect(render('#/marked')).toContain('Nothing marked yet');
@@ -143,8 +211,9 @@ describe('pages render', () => {
 
     const sum = render('#/summary');
     expect(sum).toMatch(/class="term"[^>]*>SDF</);
-    const topic = render('#/t/monetary-policy');
-    expect(topic).toMatch(/class="term"[^>]*>(SDF|Standing Deposit Facility)</);
+    expect(render('#/t/monetary-policy/crash')).toMatch(/class="term"[^>]*>(SDF|repo|Standing Deposit Facility)</);
+    expect(render('#/t/monetary-policy')).toMatch(/class="term"[^>]*>(SDF|Standing Deposit Facility)</);
+    const topic = render('#/t/monetary-policy/mcq');
     // Questions and options: no term cards, before or after the answer is shown.
     const quizPart = (html: string) => html.slice(html.indexOf('class="quiz"'));
     const before = quizPart(topic);
@@ -153,7 +222,7 @@ describe('pages render', () => {
     const first = TOPICS.find((t) => t.id === 'monetary-policy')!.mcqs.find((m) => m.level === 'core')!;
     mainAnswers.reveal(first.id);
     try {
-      const after = quizPart(render('#/t/monetary-policy'));
+      const after = quizPart(render('#/t/monetary-policy/mcq'));
       expect(after).toContain('Hide answer');
       expect(after).not.toContain('class="term');
     } finally {
@@ -161,7 +230,7 @@ describe('pages render', () => {
     }
   });
 
-  it('"Hide key terms" self-test shows no term cards (they could give the answer away)', () => {
+  it('self-test ("hide the bold words") shows no term cards (they could give the answer away)', () => {
     clozeStore.set(true);
     try {
       const html = render('#/summary');
@@ -220,7 +289,7 @@ describe('pages render', () => {
   });
 
   it('skip link and a focusable main on every page', () => {
-    for (const hash of ['#/', '#/summary', '#/practice', '#/patterns', '#/mistakes', '#/marked', '#/terms', `#/t/${TOPICS[0].id}`]) {
+    for (const hash of ['#/', '#/summary', '#/topics', '#/practice', '#/patterns', '#/mistakes', '#/marked', '#/terms', `#/t/${TOPICS[0].id}`]) {
       const html = render(hash);
       expect(html).toContain('Skip to content');
       expect(html).toContain('id="main" tabindex="-1"');

@@ -1,4 +1,5 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, type MouseEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type MouseEvent } from 'react';
+import { flushSync } from 'react-dom';
 import type { Topic } from '../types';
 import { LOAD_BY_TOPIC, nextTopic, REPEATS_BY_TOPIC, topicLoad } from '../data';
 import { isCore } from '../content';
@@ -42,7 +43,6 @@ export function TopicPage({ topic, section, heading }: { topic: Topic; section?:
 
   // Each tab keeps its own scroll spot during the visit.
   const spots = useRef(new Map<TopicTab, number>());
-  const pendingScroll = useRef<number | null>(null);
 
   // Follow the address (Back, Forward, links to a part or a notes heading).
   useEffect(() => {
@@ -58,21 +58,14 @@ export function TopicPage({ topic, section, heading }: { topic: Topic; section?:
     else if (!heading) setLastPlace({ topic: topic.id, tab });
   }, [tab]);
 
-  useLayoutEffect(() => {
-    if (pendingScroll.current !== null) {
-      window.scrollTo(0, pendingScroll.current);
-      pendingScroll.current = null;
-    }
-  }, [tab]);
-
   /** Changing tabs replaces the address, so it adds no Back step. */
   const switchTab = (t: TopicTab, e?: MouseEvent) => {
     e?.preventDefault();
     if (t === tab) return;
     spots.current.set(tab, window.scrollY);
-    pendingScroll.current = spots.current.get(t) ?? 0;
     setHashQuietly(href.tab(topic.id, t));
-    setTab(t);
+    flushSync(() => setTab(t));
+    window.scrollTo(0, spots.current.get(t) ?? 0);
   };
 
   const noteHeadings = useMemo(() => extractHeadings(topic.notes).filter((h) => h.level <= 2), [topic]);

@@ -1,4 +1,4 @@
-import { useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import { TOPIC_NUM, TOPIC_ORDER } from '../data';
 import { href, type TopicTab } from '../lib/router';
 import { memory, readStore, useStore } from '../lib/store';
@@ -43,6 +43,24 @@ export function TopicPicker({ id, title }: { id: string; title: string }) {
   const tab = useStore(topicTabStore);
   const ref = useRef<HTMLDetailsElement>(null);
   const num = TOPIC_NUM.get(id) ?? 0;
+  // Close on a tap outside or Escape.
+  useEffect(() => {
+    const close = (e: Event) => {
+      const d = ref.current;
+      if (!d?.open) return;
+      if (e instanceof KeyboardEvent) {
+        if (e.key !== 'Escape') return;
+        d.open = false;
+        d.querySelector('summary')?.focus();
+      } else if (!d.contains(e.target as Node)) d.open = false;
+    };
+    document.addEventListener('pointerdown', close);
+    document.addEventListener('keydown', close);
+    return () => {
+      document.removeEventListener('pointerdown', close);
+      document.removeEventListener('keydown', close);
+    };
+  }, []);
   return (
     <details className="topic-picker" ref={ref}>
       <summary aria-label={`Topic ${num} of ${TOPIC_ORDER.length}: ${title}. Open the list of topics.`}>

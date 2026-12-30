@@ -34,7 +34,7 @@ function titleFor(route: Route): string {
     case 'topic':
       return TOPIC_BY_ID.get(route.id)?.title ?? 'Topic';
     case 'practice':
-      return 'Mixed practice';
+      return 'Practice';
     case 'marked':
       return 'Marked questions';
     case 'mistakes':

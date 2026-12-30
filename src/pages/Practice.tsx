@@ -3,6 +3,7 @@ import { ALL_ITEMS, GROUPS, ITEM_BY_ID, TOPICS } from '../data';
 import { isCore } from '../content';
 import {
   markedStore,
+  mistakesStore,
   positionStore,
   practiceAnswers,
   practicePrefs,
@@ -24,35 +25,57 @@ const QUIZ_KEY = 'practice';
 
 export function Practice() {
   const session = useStore(practiceStore);
-  const [showSetup, setShowSetup] = useState(false);
+  const marked = useStore(markedStore);
+  const mistakes = useStore(mistakesStore);
+  // Practice always opens on the setup page; a set in progress or a finished one is one tap away.
+  const [showSession, setShowSession] = useState(false);
 
   const items: QuizItem[] = useMemo(
     () => (session ? session.ids.map((id) => ITEM_BY_ID.get(id)).filter((x): x is QuizItem => !!x) : []),
     [session],
   );
+  const answers = useStore(practiceAnswers.value);
 
-  if (!session || items.length === 0 || showSetup) {
+  if (!session || items.length === 0 || !showSession) {
+    const answered = items.filter((i) => typeof answers[i.mcq.id]?.c === 'number').length;
     return (
       <main id="main" tabIndex={-1} className="page practice">
         <header className="page-head">
-          <h1>Mixed practice</h1>
-          <p className="meta">
-            Random questions from the topics you pick. Scored like the exam: 1 mark for a right answer, 1/3 off for a wrong
-            one, 0 for a skip.
-          </p>
+          <h1>Practice</h1>
         </header>
-        <Setup
-          onStart={() => setShowSetup(false)}
-          onCancel={session && items.length ? () => setShowSetup(false) : undefined}
-        />
+        <ul className="practice-links">
+          <li>
+            <a href={href.mistakes()}>
+              My mistakes <span className="num">({Object.keys(mistakes).length})</span>
+            </a>
+          </li>
+          <li>
+            <a href={href.marked()}>
+              Marked <span className="num">({marked.length})</span>
+            </a>
+          </li>
+          {session && items.length > 0 && (
+            <li>
+              <button type="button" className="link-btn" onClick={() => setShowSession(true)}>
+                {session.finished ? 'See last result' : `Back to the current set (${answered} of ${items.length} answered)`}
+              </button>
+            </li>
+          )}
+        </ul>
+        <h2 className="setup-h">Mixed quiz</h2>
+        <p className="meta">
+          Random questions from the topics you pick, scored like the exam: 1 mark for a right answer, 1/3 off for a wrong
+          one, 0 for a skip. In the exam, General Awareness is 50 questions in 30 minutes.
+        </p>
+        <Setup onStart={() => setShowSession(true)} />
       </main>
     );
   }
 
-  return <Session session={session} items={items} onNew={() => setShowSetup(true)} />;
+  return <Session session={session} items={items} onNew={() => setShowSession(false)} />;
 }
 
-function Setup({ onStart, onCancel }: { onStart: () => void; onCancel?: () => void }) {
+function Setup({ onStart }: { onStart: () => void }) {
   const prefs = useStore(practicePrefs);
   const size = SIZES.includes(prefs.size) ? prefs.size : 25;
   const picked = useMemo(() => new Set(TOPICS.map((t) => t.id).filter((id) => !prefs.off.includes(id))), [prefs.off]);
@@ -160,11 +183,6 @@ function Setup({ onStart, onCancel }: { onStart: () => void; onCancel?: () => vo
           Start {count} question{count === 1 ? '' : 's'}
           {prefs.timer && count > 0 ? `, ${formatClock(count * SECONDS_PER_QUESTION)}` : ''}
         </button>
-        {onCancel && (
-          <button type="button" className="btn" onClick={onCancel}>
-            Back to current set
-          </button>
-        )}
         <p className="muted small num">{pool.length} questions available in your selection.</p>
       </div>
     </div>
@@ -213,12 +231,25 @@ function Session({ session, items, onNew }: { session: PracticeSession; items: Q
 
   const skipped = s.total - s.attempted;
   const accuracy = s.attempted ? Math.round((s.correct / s.attempted) * 100) : 0;
-  const usedSec = timer ? Math.round(usedMs(timer, Date.now()) / 1000) : 0;
+  const usedSec = timer ? Math.min(timer.limit, Math.round(usedMs(timer, Date.now()) / 1000)) : 0;
+
+  // Leaving the page or closing the tab pauses the clock, so time away doesn't count.
+  useEffect(() => {
+    const pause = () => {
+      const cur = practiceStore.get();
+      if (cur?.timer && !cur.finished && cur.timer.since !== null) practiceStore.set({ ...cur, timer: pauseTimer(cur.timer, Date.now()) });
+    };
+    window.addEventListener('pagehide', pause);
+    return () => {
+      window.removeEventListener('pagehide', pause);
+      pause();
+    };
+  }, []);
 
   return (
     <main id="main" tabIndex={-1} className="page practice">
       <header className="page-head">
-        <h1>Mixed practice</h1>
+        <h1>Mixed quiz</h1>
         <p className="meta num">
           {items.length} questions from {session.label === 'All topics' ? 'all topics' : session.label}
           {timer ? `, timed at ${SECONDS_PER_QUESTION} seconds a question` : ''}.
