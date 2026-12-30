@@ -5,5 +5,26 @@
     "title": "Repo rate kya hota hai?",
     "sub": "Zero se shuru: RBI ke 8 sabse zaroori shabd",
     "secs": 273
+  },
+  {
+    "id": "kt-2",
+    "for": "terms",
+    "title": "Bank ka paisa dooba, toh aapka?",
+    "sub": "Zero se: NPA, CRAR, PCA, DICGC, aur UPI, NEFT, RTGS",
+    "secs": 313
+  },
+  {
+    "id": "ma-1",
+    "for": "asked",
+    "title": "6 sawaal: RBI aur repo",
+    "sub": "Pehle socho, phir jawab, phir poori wajah",
+    "secs": 336
+  },
+  {
+    "id": "ma-2",
+    "for": "asked",
+    "title": "7 sawaal: bank aur payments",
+    "sub": "Limit, din, aur kaun kya chalata hai",
+    "secs": 353
   }
 ]
