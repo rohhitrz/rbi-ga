@@ -22,6 +22,10 @@ function VideoItem({ v, open, onOpen, onEnd }: { v: Video; open: boolean; onOpen
             poster={videoPoster(v)}
             src={videoFile(v)}
             aria-label={v.title}
+            onPlay={(e) => {
+              const me = e.currentTarget;
+              document.querySelectorAll('video').forEach((o) => o !== me && o.pause());
+            }}
             onEnded={() => {
               markWatched(v.id);
               onEnd?.();
