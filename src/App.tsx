@@ -11,6 +11,7 @@ import { Mistakes } from './pages/Mistakes';
 import { Patterns } from './pages/Patterns';
 import { Terms } from './pages/Terms';
 import { Topics } from './pages/Topics';
+import { Videos } from './pages/Videos';
 import { TopicPicker } from './components/TopicNav';
 import { clozeStore, mainAnswers } from './lib/store';
 import { TermCard } from './components/Terms';
@@ -43,6 +44,8 @@ function titleFor(route: Route): string {
       return 'Most asked';
     case 'terms':
       return 'Key terms';
+    case 'videos':
+      return 'Videos';
     default:
       return 'Not found';
   }
@@ -99,6 +102,9 @@ export function App() {
       break;
     case 'terms':
       page = <Terms term={route.term} />;
+      break;
+    case 'videos':
+      page = <Videos />;
       break;
     default:
       page = <NotFound />;

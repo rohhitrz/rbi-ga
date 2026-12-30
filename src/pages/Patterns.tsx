@@ -6,6 +6,8 @@ import { markedStore, memoryAnswerStore, recordPick, toggleMarked, useStore, typ
 import { Md } from '../components/Md';
 import { Inline } from '../components/Inline';
 import { QuestionCard } from '../components/Quiz';
+import { VideoList } from '../components/Videos';
+import { videosFor } from '../videos';
 import type { QuizItem, Repeat } from '../types';
 
 /** Themes shown at once; the rest are folded to keep the page light. */
@@ -142,6 +144,7 @@ export function Patterns() {
         </p>
         {p.asOf && <p className="meta">Checked up to {formatDate(p.asOf)}.</p>}
       </header>
+      <VideoList videos={videosFor('asked')} />
       {p.repeats.length > 0 && (
         <section aria-labelledby="rep-h">
           <h2 id="rep-h">Themes that repeat, most asked first</h2>

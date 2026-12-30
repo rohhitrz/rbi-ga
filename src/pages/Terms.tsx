@@ -6,6 +6,8 @@ import { href } from '../lib/router';
 import { IconSearch } from '../components/Icons';
 import { Highlight } from '../components/Inline';
 import { scrollToId, Toc } from '../components/Toc';
+import { VideoList } from '../components/Videos';
+import { videosFor } from '../videos';
 
 const byTerm = (a: Term, b: Term) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' });
 
@@ -89,6 +91,7 @@ export function Terms({ term }: { term?: string }) {
             {GLOSSARY.asOf && ` Checked up to ${formatDate(GLOSSARY.asOf)}.`}
           </p>
         </header>
+        <VideoList videos={videosFor('terms')} />
         <div className="search">
           <label htmlFor="term-search" className="sr-only">
             Search key terms

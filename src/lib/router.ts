@@ -15,6 +15,7 @@ export type Route =
   | { name: 'mistakes' }
   | { name: 'patterns' }
   | { name: 'terms'; term?: string }
+  | { name: 'videos' }
   | { name: 'notfound'; path: string };
 
 const SECTION_WORDS: Record<string, TopicSection> = {
@@ -58,6 +59,8 @@ export function parseHash(hash: string): Route {
       return { name: 'patterns' };
     case 'terms':
       return { name: 'terms', term: parts[1] };
+    case 'videos':
+      return { name: 'videos' };
     case 't': {
       if (!parts[1]) return { name: 'topics' };
       const section = SECTION_WORDS[parts[2] ?? ''];
@@ -80,6 +83,7 @@ export const href = {
   marked: () => '#/marked',
   mistakes: () => '#/mistakes',
   patterns: () => '#/patterns',
+  videos: () => '#/videos',
   terms: (id?: string) => (id ? `#/terms/${encodeURIComponent(id)}` : '#/terms'),
 };
 

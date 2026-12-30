@@ -9,12 +9,14 @@ import {
   readStore,
   restartCrashCourse,
   useStore,
+  watchedStore,
   type LastPlace,
   type ReadMap,
 } from '../lib/store';
 import { extractHeadings, plainInline } from '../lib/text';
 import { Highlight } from '../components/Inline';
 import { IconSearch } from '../components/Icons';
+import { VIDEOS, videoMinutes } from '../videos';
 
 function useDaysLeft() {
   const [days, setDays] = useState(() => daysToExam());
@@ -102,6 +104,7 @@ export function Home() {
   const mistakes = useStore(mistakesStore);
   const read = useStore(readStore);
   const last = useStore(lastPlaceStore);
+  const watched = useStore(watchedStore);
   const [query, setQuery] = useState('');
   const index = useMemo(buildIndex, []);
   const terms = query.trim().toLowerCase().split(/\s+/).filter((t) => t.length > 0);
@@ -199,6 +202,15 @@ export function Home() {
               </button>
             )}
           </div>
+          {VIDEOS.length > 0 && (
+            <a className="card" href={href.videos()}>
+              <span className="card-title">Videos</span>
+              <span className="card-sub">Watch it as a story, in Hinglish.</span>
+              <span className="card-status num">
+                {VIDEOS.filter((v) => watched.includes(v.id)).length} of {VIDEOS.length} watched, {videoMinutes(VIDEOS)} min in all
+              </span>
+            </a>
+          )}
           <a className="card" href={href.topics()}>
             <span className="card-title">Topics</span>
             <span className="card-sub">Full notes and questions.</span>

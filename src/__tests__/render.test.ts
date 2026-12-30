@@ -43,7 +43,7 @@ function render(hash: string) {
 const strip = (html: string) => html.replace(/<!-- -->/g, '');
 
 describe('pages render', () => {
-  it('home: Continue only when there is something to continue, then four cards', () => {
+  it('home: Continue only when there is something to continue, then the cards', () => {
     const html = strip(render('#/'));
     expect(html).toContain('RBI Grade A General Awareness');
     expect(html).toContain('Mon 18 Jan 2027');
@@ -81,6 +81,23 @@ describe('pages render', () => {
       lastPlaceStore.set(null);
       readStore.set({});
     }
+  });
+
+  it('videos: page in watching order, on their topic, and nothing but stills before a tap', async () => {
+    const { VIDEOS } = await import('../videos');
+    expect(VIDEOS.length).toBeGreaterThan(0);
+    const html = strip(render('#/videos'));
+    expect(html).not.toContain('<video');
+    let at = -1;
+    for (const v of VIDEOS) {
+      const p = html.indexOf(`./videos/${v.id}.jpg`);
+      expect(p, v.id).toBeGreaterThan(at);
+      at = p;
+      const hash = v.for === 'terms' ? '#/terms' : v.for === 'asked' ? '#/patterns' : `#/t/${v.for}/crash`;
+      expect(strip(render(hash)), v.id).toContain(`./videos/${v.id}.jpg`);
+      for (const ext of ['mp4', 'jpg']) expect(readdirSync(join(__dirname, '../../public/videos')), v.id).toContain(`${v.id}.${ext}`);
+    }
+    expect(strip(render('#/'))).toContain('href="#/videos"');
   });
 
   it('topics page: numbered rows with one status line, never "Not started" for a read part', async () => {

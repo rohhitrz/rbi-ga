@@ -21,6 +21,8 @@ import { Md } from '../components/Md';
 import { Quiz } from '../components/Quiz';
 import { ClozeToggle, KeyPointList } from '../components/KeyPoints';
 import { scrollToId, Toc } from '../components/Toc';
+import { VideoList } from '../components/Videos';
+import { videosFor } from '../videos';
 import { TopicList, topicTabStore } from '../components/TopicNav';
 
 type McqSet = 'core' | 'extra';
@@ -111,6 +113,7 @@ export function TopicPage({ topic, section, heading }: { topic: Topic; section?:
 
         {tab === 'crash' && (
           <section className="tabpanel" aria-label="Crash course">
+            <VideoList videos={videosFor(topic.id)} />
             <p className="tab-lead num">{plural(topic.keyPoints.length, 'point')} to remember</p>
             {topic.keyPoints.length > 0 ? (
               <>

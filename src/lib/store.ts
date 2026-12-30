@@ -194,6 +194,13 @@ export function restartCrashCourse() {
   readStore.set(next);
 }
 
+/** Videos watched to the end. */
+export const watchedStore = persisted<string[]>('watched', []);
+export function markWatched(id: string) {
+  const cur = watchedStore.get();
+  if (!cur.includes(id)) watchedStore.set([...cur, id]);
+}
+
 /** The last place read, for the Continue card. A heading slug, not pixels, so it survives content changes. */
 export interface LastPlace {
   topic: string;

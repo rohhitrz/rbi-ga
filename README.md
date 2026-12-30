@@ -25,6 +25,8 @@ A static, offline-friendly study site for the RBI Grade A (General) 2026 Phase I
   where its match forms hit (every hit, not only the first per section), run `node scripts/glossary-hits.mjs [content/meta/glossary.json] [id ...]`. `npm run validate` also checks the glossary.
 - **Most asked** (`#/patterns`): ranked repeat themes from past papers (first 25 shown, the rest folded). Hidden when `content/meta/patterns.json` is missing.
 - **Marked** (`#/marked`).
+- **Videos** (`#/videos`): short Hinglish explainers in watching order, also at the top of the matching Crash course tab, Key terms
+  and Most asked. List: `src/videos.json`; files: `public/videos/<id>.mp4` and `.jpg`. Only the stills load before a tap.
 
 Fonts: Literata for notes, IBM Plex Sans for everything else (self-hosted via @fontsource, latin + latin-ext for the
 rupee sign; regular weights preloaded). Light theme is white paper; dark theme is black with #161616 cards.
