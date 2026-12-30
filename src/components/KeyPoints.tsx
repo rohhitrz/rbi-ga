@@ -15,9 +15,11 @@ export function ClozeToggle() {
 /** Key points list. With "Hide key terms" on, bold terms are blanks until tapped. */
 export function KeyPointList({ points, numbered }: { points: string[]; numbered?: boolean }) {
   const on = useStore(clozeStore);
+  // Mark each glossary term at its first use in this list only.
+  const terms = new Set<string>();
   const items = points.map((k, i) => (
     <li key={`${on ? 'c' : 'p'}-${i}`}>
-      <Inline text={k} cloze={on} />
+      <Inline text={k} cloze={on} terms={terms} />
     </li>
   ));
   return numbered ? <ol className="kp-list numbered">{items}</ol> : <ul className="kp-list">{items}</ul>;

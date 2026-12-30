@@ -2,6 +2,7 @@ import { Children, isValidElement, memo, useMemo, type ReactNode } from 'react';
 import ReactMarkdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { extractHeadings, softBreaks } from '../lib/text';
+import { rehypeTerms, TermLink } from './Terms';
 
 interface Props {
   children: string;
@@ -10,6 +11,8 @@ interface Props {
   className?: string;
   /** Give ## / ### headings ids (for a table of contents). */
   anchors?: boolean;
+  /** Mark glossary terms (first use per section) with tap cards. Never for questions. */
+  terms?: boolean;
 }
 
 const MONTH = '(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\.?';
@@ -47,7 +50,7 @@ export function withDateLead(children: ReactNode): ReactNode {
 
 type HeadingProps = { node?: { position?: { start: { line: number } } }; children?: ReactNode };
 
-function MdImpl({ children, breaks, className, anchors }: Props) {
+function MdImpl({ children, breaks, className, anchors, terms }: Props) {
   const source = breaks ? softBreaks(children) : children;
   const components = useMemo<Components>(() => {
     const byLine = new Map<number, string>();
@@ -80,12 +83,15 @@ function MdImpl({ children, breaks, className, anchors }: Props) {
       img: ({ alt }) => <span>{alt}</span>,
       li: ({ children: c }) => <li>{withDateLead(c)}</li>,
       p: ({ children: c }) => <p>{withDateLead(c)}</p>,
-    };
+      gterm: ({ children: c, ...rest }: { children?: ReactNode; 'data-term'?: string }) => (
+        <TermLink id={rest['data-term'] ?? ''}>{c}</TermLink>
+      ),
+    } as Components;
   }, [source, anchors]);
 
   return (
     <div className={className ? `md ${className}` : 'md'}>
-      <ReactMarkdown remarkPlugins={[remarkGfm]} components={components}>
+      <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={terms ? [rehypeTerms] : undefined} components={components}>
         {source}
       </ReactMarkdown>
     </div>

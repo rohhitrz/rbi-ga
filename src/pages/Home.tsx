@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { CONTENT_AS_OF, GROUPS, LOAD_BY_TOPIC, PATTERNS, TOPIC_BY_ID, TOPICS, TOTALS } from '../data';
+import { CONTENT_AS_OF, GLOSSARY, GROUPS, LOAD_BY_TOPIC, PATTERNS, TOPIC_BY_ID, TOPICS, TOTALS } from '../data';
 import { isCore } from '../content';
 import { formatMinutes, plural } from '../lib/reading';
 import { daysToExam, formatDate } from '../lib/dates';
@@ -112,6 +112,16 @@ export function Home() {
             </span>
           </a>
         </li>
+        {GLOSSARY.entries.length > 0 && (
+          <li>
+            <a href={href.terms()}>
+              <span className="ql-title">Key terms</span>
+              <span className="ql-sub num">
+                {GLOSSARY.entries.length} terms with full forms and plain meanings, like repo, SDF, CET1 and UDGAM
+              </span>
+            </a>
+          </li>
+        )}
         <li>
           <a href={href.mistakes()}>
             <span className="ql-title">Revise my mistakes</span>

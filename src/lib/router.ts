@@ -10,6 +10,7 @@ export type Route =
   | { name: 'marked' }
   | { name: 'mistakes' }
   | { name: 'patterns' }
+  | { name: 'terms'; term?: string }
   | { name: 'notfound'; path: string };
 
 const SECTIONS: TopicSection[] = ['keypoints', 'notes', 'mcq', 'extra'];
@@ -35,6 +36,8 @@ export function parseHash(hash: string): Route {
       return { name: 'mistakes' };
     case 'patterns':
       return { name: 'patterns' };
+    case 'terms':
+      return { name: 'terms', term: parts[1] };
     case 't': {
       if (!parts[1]) return { name: 'home' };
       const section = SECTIONS.includes(parts[2] as TopicSection) ? (parts[2] as TopicSection) : undefined;
@@ -54,6 +57,7 @@ export const href = {
   marked: () => '#/marked',
   mistakes: () => '#/mistakes',
   patterns: () => '#/patterns',
+  terms: (id?: string) => (id ? `#/terms/${encodeURIComponent(id)}` : '#/terms'),
 };
 
 export function useRoute(): Route {

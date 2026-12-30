@@ -127,7 +127,7 @@ export function TopicPage({ topic, section, heading }: { topic: Topic; section?:
             variant="mobile"
           />
           {topic.notes.trim() ? (
-            <Md anchors className="prose">
+            <Md anchors terms className="prose">
               {topic.notes}
             </Md>
           ) : (

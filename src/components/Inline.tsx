@@ -1,4 +1,5 @@
 import { Fragment, useState, type ReactNode } from 'react';
+import { TermText } from './Terms';
 
 const TOKEN = /(\*\*[^*\n]+?\*\*|`[^`\n]+`|\*[^*\s][^*\n]*?\*)/g;
 
@@ -18,18 +19,22 @@ function Cloze({ text }: { text: string }) {
   );
 }
 
-/** Lightweight inline markdown: **bold**, *italic*, `code`. Used for key points and options. */
-export function Inline({ text, cloze }: { text: string; cloze?: boolean }) {
+/**
+ * Lightweight inline markdown: **bold**, *italic*, `code`. Used for key points and options.
+ * With `terms`, glossary terms get tap cards (first use per `terms` set only).
+ */
+export function Inline({ text, cloze, terms }: { text: string; cloze?: boolean; terms?: Set<string> }) {
+  const plain = (t: string) => (terms ? <TermText text={t} seen={terms} /> : t);
   const parts = text.split(TOKEN);
   return (
     <>
       {parts.map((p, i) => {
         if (!p) return null;
-        let node: ReactNode = p;
+        let node: ReactNode = plain(p);
         if (p.startsWith('**') && p.endsWith('**') && p.length > 4)
-          node = cloze ? <Cloze text={p.slice(2, -2)} /> : <strong>{p.slice(2, -2)}</strong>;
+          node = cloze ? <Cloze text={p.slice(2, -2)} /> : <strong>{plain(p.slice(2, -2))}</strong>;
         else if (p.startsWith('`') && p.endsWith('`') && p.length > 2) node = <code>{p.slice(1, -1)}</code>;
-        else if (p.startsWith('*') && p.endsWith('*') && p.length > 2) node = <em>{p.slice(1, -1)}</em>;
+        else if (p.startsWith('*') && p.endsWith('*') && p.length > 2) node = <em>{plain(p.slice(1, -1))}</em>;
         return <Fragment key={i}>{node}</Fragment>;
       })}
     </>

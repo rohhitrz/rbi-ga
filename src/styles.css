@@ -1633,3 +1633,121 @@ main:focus {
     animation: none !important;
   }
 }
+
+/* ---------- Key terms: dotted terms in text, the floating card, the Key terms page ---------- */
+.term {
+  cursor: pointer;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--muted);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.22em;
+  border-radius: 3px;
+  -webkit-tap-highlight-color: transparent;
+}
+.term:hover,
+.term.open {
+  text-decoration-color: var(--accent);
+  color: var(--accent);
+}
+.term.open {
+  background: var(--accent-soft);
+}
+.term:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+/* Hidden key terms (self-test) must not show a dotted term. */
+.cloze .term {
+  text-decoration: none;
+}
+
+.term-card {
+  position: fixed;
+  z-index: 90;
+  width: min(340px, calc(100vw - 16px));
+  max-height: min(60vh, 420px);
+  overflow-y: auto;
+  padding: 12px 14px 10px;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.45;
+}
+:root[data-theme='dark'] .term-card {
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.6);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .term-card {
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.6);
+  }
+}
+.term-card p {
+  margin: 0 0 6px;
+}
+.term-card-head b {
+  color: var(--text-strong);
+  font-size: 16px;
+  margin-right: 6px;
+}
+.term-full,
+.te-full {
+  color: var(--muted);
+}
+.term-note,
+.te-note {
+  color: var(--muted);
+  font-style: italic;
+}
+.term-example,
+.te-example {
+  color: var(--muted);
+  font-size: 14px;
+}
+.term-example::before,
+.te-example::before {
+  content: 'Example: ';
+  font-weight: 600;
+}
+.term-links,
+.te-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin-top: 8px !important;
+  font-size: 14px;
+}
+
+.terms-page .term-group h2 {
+  margin-top: 28px;
+}
+.term-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.term-entry {
+  padding: 12px 10px;
+  margin: 0 -10px;
+  border-bottom: 1px solid var(--border);
+  border-radius: 6px;
+  font-family: var(--sans);
+}
+.term-entry p {
+  margin: 0 0 4px;
+}
+.term-entry.active {
+  background: var(--accent-soft);
+}
+.te-term {
+  color: var(--text-strong);
+  margin-right: 8px;
+  font-size: 17px;
+}
+.te-meaning {
+  line-height: 1.5;
+}

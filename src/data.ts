@@ -1,4 +1,5 @@
 import { buildTopics, groupTopics, isCore, maxAsOf, normalisePatterns, unwrapModule } from './content';
+import { buildMatcher, normaliseGlossary, type Glossary } from './lib/glossary';
 import { countWords, readingMinutes } from './lib/reading';
 import type { Patterns, QuizItem, Repeat, Topic } from './types';
 
@@ -79,3 +80,12 @@ export const TOTALS = (() => {
     keyPoints: TOPICS.reduce((n, t) => n + t.keyPoints.length, 0),
   };
 })();
+
+// Key terms (glossary) for the Key terms page and the tap cards in notes and the crash course.
+const glossaryModules = import.meta.glob('../content/meta/glossary.json', { eager: true });
+export const GLOSSARY: Glossary = (() => {
+  const first = Object.values(glossaryModules)[0];
+  return normaliseGlossary(first === undefined ? null : unwrapModule(first));
+})();
+export const TERM_BY_ID = new Map(GLOSSARY.entries.map((t) => [t.id, t]));
+export const TERM_MATCHER = buildMatcher(GLOSSARY);

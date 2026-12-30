@@ -42,23 +42,25 @@ if (bad.length) {
   process.exitCode = 1;
 }
 
-// "Most asked" data: meta/patterns.json.
+// Meta data: meta/patterns.json ("Most asked") and meta/glossary.json (Key terms).
 // Valid -> copied. Missing in the source -> removed here too. Invalid JSON -> the current copy is kept.
-const metaSrc = join(src, 'meta', 'patterns.json');
 const metaDir = join(dest, 'meta');
-const metaDest = join(metaDir, 'patterns.json');
-if (existsSync(metaSrc)) {
-  const text = readFileSync(metaSrc, 'utf8');
-  try {
-    JSON.parse(text);
-    mkdirSync(metaDir, { recursive: true });
-    writeFileSync(metaDest, text);
-    console.log('  ✓ meta/patterns.json');
-  } catch (err) {
-    console.log(`  ✗ meta/patterns.json: invalid JSON (${err instanceof Error ? err.message : err}); kept the current copy`);
-    process.exitCode = 1;
+for (const name of ['patterns.json', 'glossary.json']) {
+  const metaSrc = join(src, 'meta', name);
+  const metaDest = join(metaDir, name);
+  if (existsSync(metaSrc)) {
+    const text = readFileSync(metaSrc, 'utf8');
+    try {
+      JSON.parse(text);
+      mkdirSync(metaDir, { recursive: true });
+      writeFileSync(metaDest, text);
+      console.log(`  ✓ meta/${name}`);
+    } catch (err) {
+      console.log(`  ✗ meta/${name}: invalid JSON (${err instanceof Error ? err.message : err}); kept the current copy`);
+      process.exitCode = 1;
+    }
+  } else if (existsSync(metaDest)) {
+    unlinkSync(metaDest);
+    console.log(`  - meta/${name} removed (not in the source folder)`);
   }
-} else if (existsSync(metaDest)) {
-  unlinkSync(metaDest);
-  console.log('  - meta/patterns.json removed (not in the source folder)');
 }

@@ -9,6 +9,11 @@ import { Practice } from './pages/Practice';
 import { Marked } from './pages/Marked';
 import { Mistakes } from './pages/Mistakes';
 import { Patterns } from './pages/Patterns';
+import { Terms } from './pages/Terms';
+import { TermCard } from './components/Terms';
+import { initScrollRestore, takeRestore } from './lib/scrollRestore';
+
+initScrollRestore();
 
 function titleFor(route: Route): string {
   switch (route.name) {
@@ -26,6 +31,8 @@ function titleFor(route: Route): string {
       return 'Revise my mistakes';
     case 'patterns':
       return 'Most asked';
+    case 'terms':
+      return 'Key terms';
     default:
       return 'Not found';
   }
@@ -33,6 +40,7 @@ function titleFor(route: Route): string {
 
 function routeKey(r: Route): string {
   if (r.name === 'topic') return `topic/${r.id}/${r.section ?? ''}/${r.heading ?? ''}`;
+  if (r.name === 'terms') return `terms/${r.term ?? ''}`;
   return r.name;
 }
 
@@ -42,8 +50,15 @@ export function App() {
   const title = titleFor(route);
 
   useEffect(() => {
-    const deepLink = (route.name === 'topic' && (route.section || route.heading)) || (route.name === 'summary' && route.topic);
-    if (!deepLink) window.scrollTo(0, 0);
+    const deepLink =
+      (route.name === 'topic' && (route.section || route.heading)) ||
+      (route.name === 'summary' && route.topic) ||
+      (route.name === 'terms' && route.term);
+    const back = takeRestore();
+    if (back !== null) {
+      // Back to a page we left: return to the same spot, after any deep-link scroll has run.
+      requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo(0, back)));
+    } else if (!deepLink) window.scrollTo(0, 0);
     document.title = route.name === 'home' ? 'RBI Grade A General Awareness' : `${title}, RBI GA revision`;
   }, [key]);
 
@@ -72,6 +87,9 @@ export function App() {
     case 'patterns':
       page = <Patterns />;
       break;
+    case 'terms':
+      page = <Terms term={route.term} />;
+      break;
     default:
       page = <NotFound />;
   }
@@ -83,6 +101,7 @@ export function App() {
       </a>
       <TopBar title={title} isHome={route.name === 'home'} />
       <div className="shell">{page}</div>
+      <TermCard />
     </>
   );
 }

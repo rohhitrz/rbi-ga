@@ -18,6 +18,11 @@ A static, offline-friendly study site for the RBI Grade A (General) 2026 Phase I
 - **Mixed practice** (`#/practice`): 10, 25 or 50 questions from chosen groups/topics, must-do only by default
   (tick to include extra), optional exam-pace timer (36 seconds a question, pausable). The end shows correct, wrong,
   skipped and net score (correct minus wrong / 3).
+- **Key terms** (`#/terms`, `#/terms/<id>`): every glossary term with its full form, a plain meaning and a link to the
+  notes, grouped by topic and searchable. In the crash course, key points and notes, the first use of a term in each
+  section gets a dotted underline; hover, keyboard focus or a tap opens a small card (Esc closes it). Questions and
+  options never get term cards. Back returns to the same reading spot. Data: `content/meta/glossary.json`; to see
+  where a term's match forms hit, run `node scripts/glossary-hits.mjs content/meta/glossary.json [id ...]`.
 - **Most asked** (`#/patterns`): ranked repeat themes from past papers (first 25 shown, the rest folded). Hidden when `content/meta/patterns.json` is missing.
 - **Marked** (`#/marked`).
 
@@ -31,7 +36,7 @@ No backend. Progress, marks, mistakes and theme are kept in the browser's `local
 ```bash
 npm install          # once
 npm run dev          # local dev server
-npm run sync         # copy topic JSON (and meta/patterns.json) from /mnt/project-files/rbi-ga/content (or $CONTENT_SRC)
+npm run sync         # copy topic JSON (and meta/patterns.json, meta/glossary.json) from /mnt/project-files/rbi-ga/content (or $CONTENT_SRC)
 CONTENT_SRC=scripts/samples npm run sync   # load the small dev samples instead (incl. meta/patterns.json)
 npm run validate     # check ./content/*.json and ./content/meta/patterns.json; per-topic table; non-zero exit on errors
 npm test             # unit + render tests (vitest)

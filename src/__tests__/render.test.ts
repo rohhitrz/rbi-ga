@@ -128,8 +128,26 @@ describe('pages render', () => {
     expect(render('#/t/does-not-exist')).toContain('Page not found');
   });
 
+  it('key terms page, and dotted terms in the crash course and notes but never in questions', () => {
+    const page = strip(render('#/terms'));
+    expect(page).toContain('Key terms');
+    expect(page).toContain('id="term-sdf"');
+    expect(page).toContain('Standing Deposit Facility');
+    expect(strip(render('#/terms/sdf'))).toContain('term-entry anchor active');
+    expect(strip(render('#/'))).toContain('href="#/terms"');
+
+    const sum = render('#/summary');
+    expect(sum).toMatch(/class="term"[^>]*>SDF</);
+    const topic = render('#/t/monetary-policy');
+    expect(topic).toMatch(/class="term"[^>]*>(SDF|Standing Deposit Facility)</);
+    // Questions and options: no term cards before (or after) the answer is shown.
+    const qs = topic.split('class="quiz')[1] ?? '';
+    expect(qs.length).toBeGreaterThan(0);
+    expect(qs).not.toContain('class="term"');
+  });
+
   it('skip link and a focusable main on every page', () => {
-    for (const hash of ['#/', '#/summary', '#/practice', '#/patterns', '#/mistakes', '#/marked', `#/t/${TOPICS[0].id}`]) {
+    for (const hash of ['#/', '#/summary', '#/practice', '#/patterns', '#/mistakes', '#/marked', '#/terms', `#/t/${TOPICS[0].id}`]) {
       const html = render(hash);
       expect(html).toContain('Skip to content');
       expect(html).toContain('id="main" tabindex="-1"');
