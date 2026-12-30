@@ -281,7 +281,7 @@ export function Quiz({
   );
 }
 
-interface CardProps {
+export interface CardProps {
   item: QuizItem;
   index: number;
   total: number;
@@ -299,7 +299,7 @@ interface CardProps {
   footer: ReactNode;
 }
 
-function QuestionCard({
+export function QuestionCard({
   item,
   index,
   total,

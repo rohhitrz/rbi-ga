@@ -73,6 +73,50 @@ export function answerStore(key: string): AnswerStore {
 }
 
 /** Progress in topic pages, crash course, marked list. */
+/** Same as answerStore, but kept in memory only: every visit starts with all answers hidden. */
+export function memoryAnswerStore(): AnswerStore {
+  let value: AnswerMap = {};
+  const listeners = new Set<Listener>();
+  const box = {
+    get: () => value,
+    set(next: AnswerMap) {
+      value = next;
+      listeners.forEach((l) => l());
+    },
+    subscribe(l: Listener) {
+      listeners.add(l);
+      return () => listeners.delete(l);
+    },
+  };
+  const update = (id: string, next: AnswerState | null) => {
+    const cur = { ...value };
+    if (next) cur[id] = next;
+    else delete cur[id];
+    box.set(cur);
+  };
+  return {
+    value: box,
+    choose(id, option) {
+      const cur = value[id];
+      if (cur && (cur.r || typeof cur.c === 'number')) return false;
+      update(id, { c: option, r: true });
+      return true;
+    },
+    reveal(id) {
+      update(id, { ...value[id], r: true });
+    },
+    hide(id) {
+      update(id, null);
+    },
+    clear(ids) {
+      if (!ids) return box.set({});
+      const cur = { ...value };
+      for (const id of ids) delete cur[id];
+      box.set(cur);
+    },
+  };
+}
+
 export const mainAnswers = answerStore('answers');
 /** Separate answers for the current mixed-practice session (starts fresh each session). */
 export const practiceAnswers = answerStore('practice-answers');

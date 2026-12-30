@@ -1616,6 +1616,60 @@ main:focus {
   margin: 0;
 }
 
+/* Key answers and practice questions under each theme: closed on every visit, opened by a tap. */
+.rep-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 2px;
+}
+.rep-actions .btn.on {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.rep-facts ul {
+  margin: 10px 0 4px;
+  padding: 12px 14px 12px 1.9em;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+.rep-facts li + li {
+  margin-top: 6px;
+}
+.rep-facts .src-link {
+  color: var(--muted);
+}
+.rep-questions {
+  display: grid;
+  gap: 12px;
+  margin-top: 10px;
+}
+.how-set {
+  margin-top: 28px;
+}
+.how-set > p {
+  max-width: 68ch;
+}
+
+/* A short fade and slide when something opens on a tap (answers, key answers). */
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.reveal-panel,
+.answer {
+  animation: reveal-in 160ms ease-out;
+}
+
 .empty {
   padding: 18px;
   border: 1px dashed var(--border-strong);

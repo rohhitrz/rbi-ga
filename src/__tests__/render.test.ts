@@ -197,6 +197,28 @@ describe('pages render', () => {
     expect(html).toContain('aria-label="NBFCs: show meaning"');
   });
 
+  it('Most asked: every theme has key answers and questions, all hidden when the page opens', async () => {
+    const { ANSWERS_BY_THEME, PATTERNS: P, ITEM_BY_ID } = await import('../data');
+    for (const r of P!.repeats) {
+      const a = ANSWERS_BY_THEME.get(r.theme);
+      expect(a, r.theme).toBeTruthy();
+      expect(a!.facts.length, r.theme).toBeGreaterThan(2);
+      expect(a!.mcqs.length + a!.newMcqs.length, r.theme).toBeGreaterThan(0);
+      for (const q of a!.newMcqs) expect(ITEM_BY_ID.get(q.id)?.mcq.q).toBe(q.q);
+    }
+    mainAnswers.reveal('payments-001'); // a reveal elsewhere on the site must not show here
+    try {
+      const html = render('#/patterns');
+      expect(html).toContain('Show key answers');
+      expect(html).toContain('Practice questions (');
+      expect(html).not.toContain('class="reveal-panel');
+      expect(html).not.toContain('class="answer"');
+      expect(html.indexOf('Themes that repeat')).toBeLessThan(html.indexOf('How these papers are set'));
+    } finally {
+      mainAnswers.clear(['payments-001']);
+    }
+  });
+
   it('skip link and a focusable main on every page', () => {
     for (const hash of ['#/', '#/summary', '#/practice', '#/patterns', '#/mistakes', '#/marked', '#/terms', `#/t/${TOPICS[0].id}`]) {
       const html = render(hash);

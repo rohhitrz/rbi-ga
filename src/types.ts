@@ -63,3 +63,14 @@ export interface Patterns {
   repeats: Repeat[];
   sources: Source[];
 }
+
+/** Key answers and practice questions for one "Most asked" theme (matched by theme text). */
+export interface PatternAnswer {
+  rank: number;
+  theme: string;
+  facts: { text: string; src?: string }[];
+  /** Ids of site questions that test the theme. */
+  mcqs: string[];
+  /** Questions written for the theme (ids "pat-NN-x"). */
+  newMcqs: Mcq[];
+}

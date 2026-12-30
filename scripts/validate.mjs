@@ -2,7 +2,7 @@
 // Validate every ./content/*.json file. Usage: npm run validate [-- --dir path] [--quiet]
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { validateAll, validateGlossary, validatePatterns } from './validate-lib.mjs';
+import { validateAll, validateGlossary, validatePatternAnswers, validatePatterns } from './validate-lib.mjs';
 
 const args = process.argv.slice(2);
 const quiet = args.includes('--quiet');
@@ -119,6 +119,32 @@ if (existsSync(glossaryFile)) {
   if (!quiet) gr.warnings.slice(0, 25).forEach((w) => console.log(`  ! ${w}`));
 } else {
   console.log('\nmeta/glossary.json: not present (Key terms and term cards are hidden)');
+}
+
+// Key answers and practice questions for the Most asked themes.
+const answersFile = join(dir, 'meta', 'pattern-answers.json');
+if (existsSync(answersFile)) {
+  let data;
+  let parseError = '';
+  try {
+    data = JSON.parse(readFileSync(answersFile, 'utf8'));
+  } catch (err) {
+    parseError = err instanceof Error ? err.message : String(err);
+  }
+  let pat = null;
+  try {
+    pat = JSON.parse(readFileSync(join(dir, 'meta', 'patterns.json'), 'utf8'));
+  } catch {
+    /* checked above */
+  }
+  const topics = results.map((r) => r.data).filter(Boolean);
+  const ar = parseError ? { errors: [`invalid JSON: ${parseError}`], warnings: [] } : validatePatternAnswers(data, pat, topics);
+  metaErrors += ar.errors.length;
+  metaWarnings += ar.warnings.length;
+  const n = data && Array.isArray(data.themes) ? data.themes.length : 0;
+  console.log(`\nmeta/pattern-answers.json: ${n} themes, ${ar.errors.length} error(s), ${ar.warnings.length} warning(s)`);
+  ar.errors.slice(0, 40).forEach((e) => console.log(`  ✗ ${e}`));
+  if (!quiet) ar.warnings.slice(0, 25).forEach((w) => console.log(`  ! ${w}`));
 }
 
 const allOk = ok && metaErrors === 0;

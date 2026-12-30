@@ -256,3 +256,57 @@ export function validateGlossary(g, topics = []) {
   }
   return { errors, warnings };
 }
+
+/**
+ * Check content/meta/pattern-answers.json against the themes (patterns) and the site's question ids.
+ */
+export function validatePatternAnswers(a, patterns, topics = []) {
+  const errors = [];
+  const warnings = [];
+  if (!a || typeof a !== 'object' || !Array.isArray(a.themes)) {
+    errors.push('top level must be an object { asOf, themes: [] }');
+    return { errors, warnings };
+  }
+  const themes = new Set((patterns?.repeats ?? []).map((r) => r.theme));
+  const ids = new Set(topics.flatMap((t) => (t.mcqs ?? []).map((m) => m.id)));
+  const seenThemes = new Set();
+  const newIds = new Set();
+  for (const [i, t] of a.themes.entries()) {
+    const at = `themes[${i}]${t && t.rank ? ` (rank ${t.rank})` : ''}`;
+    if (!t || typeof t.theme !== 'string') {
+      errors.push(`${at}: missing "theme"`);
+      continue;
+    }
+    if (themes.size && !themes.has(t.theme)) errors.push(`${at}: theme "${t.theme}" is not in patterns.json`);
+    if (seenThemes.has(t.theme)) errors.push(`${at}: theme listed twice`);
+    seenThemes.add(t.theme);
+    const facts = Array.isArray(t.facts) ? t.facts : [];
+    if (!facts.length) warnings.push(`${at}: no key answers`);
+    for (const [j, f] of facts.entries()) {
+      if (!f || typeof f.text !== 'string' || !f.text.trim()) errors.push(`${at}: facts[${j}] has no text`);
+      else if (/[\u2013\u2014]/.test(f.text)) errors.push(`${at}: facts[${j}] has an en or em dash`);
+      if (f && f.src != null && !/^https:\/\//.test(f.src)) errors.push(`${at}: facts[${j}].src must start with https://`);
+    }
+    for (const id of Array.isArray(t.mcqs) ? t.mcqs : []) {
+      if (ids.size && !ids.has(id)) errors.push(`${at}: question id "${id}" does not exist`);
+    }
+    for (const [j, q] of (Array.isArray(t.newMcqs) ? t.newMcqs : []).entries()) {
+      const qa = `${at}: newMcqs[${j}]${q && q.id ? ` (${q.id})` : ''}`;
+      if (!q || typeof q.id !== 'string' || !q.id) {
+        errors.push(`${qa}: missing id`);
+        continue;
+      }
+      if (ids.has(q.id) || newIds.has(q.id)) errors.push(`${qa}: duplicate id`);
+      newIds.add(q.id);
+      if (typeof q.q !== 'string' || !q.q.trim()) errors.push(`${qa}: missing question`);
+      if (!Array.isArray(q.options) || q.options.length !== 5) errors.push(`${qa}: needs 5 options`);
+      else if (new Set(q.options.map((o) => String(o).trim().toLowerCase())).size !== q.options.length)
+        errors.push(`${qa}: repeated option`);
+      if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= (q.options?.length ?? 0)) errors.push(`${qa}: bad answer index`);
+      if (typeof q.explain !== 'string' || !q.explain.trim()) errors.push(`${qa}: missing explanation`);
+      if (!q.src || !/^https:\/\//.test(q.src)) errors.push(`${qa}: src must start with https://`);
+    }
+  }
+  for (const th of themes) if (!seenThemes.has(th)) warnings.push(`theme "${th}" has no answers yet`);
+  return { errors, warnings };
+}

@@ -1,4 +1,4 @@
-import type { Mcq, Patterns, Repeat, Topic } from './types';
+import type { Mcq, Patterns, Repeat, Topic, PatternAnswer } from './types';
 
 export const GROUP_ORDER = ['RBI & Banking', 'Economy & Finance', 'Current Affairs', 'Static GK'];
 
@@ -151,6 +151,38 @@ export function normalisePatterns(raw: unknown): Patterns | null {
       .map((s) => ({ title: str(s.title) || str(s.url), url: str(s.url) }))
       .filter((s) => /^https?:\/\//.test(s.url)),
   };
+}
+
+/** Answers for the "Most asked" themes. Bad entries are dropped, never fatal. */
+export function normalisePatternAnswers(raw: unknown): PatternAnswer[] {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return [];
+  const themes = (raw as Record<string, unknown>).themes;
+  if (!Array.isArray(themes)) return [];
+  const https = (v: unknown) => (typeof v === 'string' && /^https:\/\//.test(v) ? v : undefined);
+  return themes
+    .filter((t): t is Record<string, unknown> => !!t && typeof t === 'object')
+    .map((t) => ({
+      rank: typeof t.rank === 'number' ? t.rank : 0,
+      theme: str(t.theme).trim(),
+      facts: (Array.isArray(t.facts) ? t.facts : [])
+        .filter((f): f is Record<string, unknown> => !!f && typeof f === 'object' && !!str(f.text).trim())
+        .map((f) => ({ text: str(f.text).trim(), src: https(f.src) })),
+      mcqs: (Array.isArray(t.mcqs) ? t.mcqs : []).filter((x): x is string => typeof x === 'string'),
+      newMcqs: (Array.isArray(t.newMcqs) ? t.newMcqs : [])
+        .filter((q): q is Record<string, unknown> => !!q && typeof q === 'object')
+        .filter((q) => !!str(q.id) && !!str(q.q) && Array.isArray(q.options) && q.options.length >= 2)
+        .filter((q) => typeof q.answer === 'number' && q.answer >= 0 && q.answer < (q.options as unknown[]).length)
+        .map((q) => ({
+          id: str(q.id),
+          q: str(q.q),
+          options: (q.options as unknown[]).map((o) => str(o)),
+          answer: q.answer as number,
+          explain: str(q.explain),
+          src: https(q.src),
+          level: 'core' as const,
+        })),
+    }))
+    .filter((t) => t.theme);
 }
 
 export function unwrapModule(mod: unknown): unknown {

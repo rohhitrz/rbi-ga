@@ -1,12 +1,14 @@
-import { buildTopics, groupTopics, isCore, maxAsOf, normalisePatterns, unwrapModule } from './content';
+import { buildTopics, groupTopics, isCore, maxAsOf, normalisePatternAnswers, normalisePatterns, unwrapModule } from './content';
 import { buildMatcher, normaliseGlossary, type Glossary } from './lib/glossary';
 import { countWords, readingMinutes } from './lib/reading';
-import type { Patterns, QuizItem, Repeat, Topic } from './types';
+import type { PatternAnswer, Patterns, QuizItem, Repeat, Topic } from './types';
 
 // Every JSON file directly in ./content is a topic (the glob is not recursive, so content/meta/* is excluded).
 const modules = import.meta.glob('../content/*.json', { eager: true });
 // Optional "Most asked" data from past papers.
 const metaModules = import.meta.glob('../content/meta/patterns.json', { eager: true });
+// Optional key answers and practice questions for those themes.
+const answerModules = import.meta.glob('../content/meta/pattern-answers.json', { eager: true });
 
 export const TOPICS: Topic[] = buildTopics(modules);
 export const GROUPS = groupTopics(TOPICS);
@@ -32,7 +34,28 @@ export const REPEATS_BY_TOPIC: Map<string, Repeat[]> = (() => {
 export const ALL_ITEMS: QuizItem[] = TOPICS.flatMap((t) =>
   t.mcqs.map((mcq) => ({ topicId: t.id, topicTitle: t.title, mcq })),
 );
-export const ITEM_BY_ID = new Map(ALL_ITEMS.map((i) => [i.mcq.id, i]));
+
+/** Key answers per "Most asked" theme (by theme text). Linked ids that no longer exist are dropped. */
+export const ANSWERS_BY_THEME: Map<string, PatternAnswer> = (() => {
+  const first = Object.values(answerModules)[0];
+  const list = first === undefined ? [] : normalisePatternAnswers(unwrapModule(first));
+  const ids = new Set(ALL_ITEMS.map((i) => i.mcq.id));
+  return new Map(list.map((a) => [a.theme, { ...a, mcqs: a.mcqs.filter((id) => ids.has(id)) }]));
+})();
+
+/** Questions written for the Most asked page. They sit outside the topics' practice pools, but can be
+ * marked or land in My mistakes, so they are findable by id; each points to its theme's topic. */
+export const PATTERN_ITEMS: QuizItem[] = (() => {
+  const out: QuizItem[] = [];
+  for (const r of PATTERNS?.repeats ?? []) {
+    const a = ANSWERS_BY_THEME.get(r.theme);
+    const t = TOPIC_BY_ID.get(r.topic);
+    for (const mcq of a?.newMcqs ?? []) out.push({ topicId: t?.id ?? '', topicTitle: t?.title ?? 'Most asked', mcq });
+  }
+  return out;
+})();
+
+export const ITEM_BY_ID = new Map([...ALL_ITEMS, ...PATTERN_ITEMS].map((i) => [i.mcq.id, i]));
 
 export interface TopicLoad {
   notesWords: number;

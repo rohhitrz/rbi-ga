@@ -42,10 +42,10 @@ if (bad.length) {
   process.exitCode = 1;
 }
 
-// Meta data: meta/patterns.json ("Most asked") and meta/glossary.json (Key terms).
+// Meta data: meta/patterns.json ("Most asked"), meta/pattern-answers.json (its answers) and meta/glossary.json (Key terms).
 // Valid -> copied. Missing in the source -> removed here too. Invalid JSON -> the current copy is kept.
 const metaDir = join(dest, 'meta');
-for (const name of ['patterns.json', 'glossary.json']) {
+for (const name of ['patterns.json', 'glossary.json', 'pattern-answers.json']) {
   const metaSrc = join(src, 'meta', name);
   const metaDest = join(metaDir, name);
   if (existsSync(metaSrc)) {

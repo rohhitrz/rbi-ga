@@ -1,0 +1,3251 @@
+{
+  "asOf": "2026-12-30",
+  "themes": [
+    {
+      "rank": 1,
+      "theme": "Full form or one letter of an acronym",
+      "facts": [
+        {
+          "text": "**PRAVAAH** = Platform for Regulatory Application, VAlidation and AutHorisation: RBI's online portal for licences and approvals, launched 28 May 2024.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=57990"
+        },
+        {
+          "text": "**UDGAM** = Unclaimed Deposits, Gateway to Access inforMation: RBI portal to search unclaimed deposits across banks, launched 17 Aug 2023.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=56216"
+        },
+        {
+          "text": "**FREE-AI** = Framework for Responsible and Ethical Enablement of AI (RBI committee, 13 Aug 2025). **RAAI** = Responsible Adoption of AI (RBI guidance, 10 Dec 2026).",
+          "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13782&Mode=0"
+        },
+        {
+          "text": "**Q-SAFE** = Quantum Secure and Adaptive Financial Ecosystem: RBI committee whose report (9 Dec 2026) gave the SETU framework and post-quantum cryptography by 2029.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62803"
+        },
+        {
+          "text": "**CRA** (in NPS) = **Central Recordkeeping Agency**, registered with PFRDA. The CRAs are CAMS, KFin Technologies and Protean eGov Technologies.",
+          "src": "https://pfrda.org.in/web/pfrda/intermediaries/central-record-keeping-agency"
+        },
+        {
+          "text": "**DRHP** = **Draft Red Herring Prospectus**: the draft offer document a company files with SEBI before an IPO.",
+          "src": "https://www.business-standard.com/about/what-is-draft-red-herring-prospectus"
+        },
+        {
+          "text": "**AERB** = **Atomic Energy Regulatory Board**, constituted on 15 Nov 1983 under the Atomic Energy Act, 1962.",
+          "src": "https://aerb.gov.in/english/about-us"
+        }
+      ],
+      "mcqs": [
+        "rbi-basics-042",
+        "rbi-basics-043",
+        "rbi-in-news-028",
+        "rbi-in-news-030"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 2,
+      "theme": "Heads and appointments",
+      "facts": [
+        {
+          "text": "**SEBI** Chairman **Tuhin Kanta Pandey**; **IRDAI** **Ajay Seth**; **PFRDA** **Sivasubramanian Ramann** (as of Dec 2026).",
+          "src": "https://www.sebi.gov.in/about-sebi.html"
+        },
+        {
+          "text": "Service chiefs: **CDS Gen N S Raja Subramani** (3rd), **Army Gen Dhiraj Seth** (31st), **Navy Adm Krishna Swaminathan** (27th), **Air ACM Ashutosh Dixit** (29th).",
+          "src": "https://newsonair.gov.in/general-n-s-raja-subramani-assumes-charge-as-the-countrys-new-cds/"
+        },
+        {
+          "text": "**NSE** MD & CEO **Ashishkumar Chauhan** (since Jul 2022) was earlier **MD & CEO of BSE**.",
+          "src": "https://www.businesstoday.in/markets/stocks/story/nse-ipo-ashishkumar-chauhan-set-to-add-another-feather-to-his-cap-with-5th-listing-554292-2026-09-09"
+        },
+        {
+          "text": "**LIC** CEO & MD: **R. Doraiswamy**, in charge since 14 Jul 2025.",
+          "src": "https://www.licindia.in/documents/d/guest/rd-ceo-md"
+        },
+        {
+          "text": "**WTO** DG **Ngozi Okonjo-Iweala**; **FATF** President **Giles Thomson** (UK), 1 Jul 2026 to 30 Jun 2028.",
+          "src": "https://www.fatf-gafi.org/en/the-fatf/fatf-presidency/FATF-Presidency-Giles-Thomson.html"
+        },
+        {
+          "text": "**NDB** President **Dilma Rousseff** (first: **K.V. Kamath**); **AIIB** President **Zou Jiayi**; **ADB** President **Masato Kanda**.",
+          "src": "https://www.aiib.org/en/news-events/news/2026/zou-jiayi-assumes-presidency-asian-infrastructure-investment-bank.html"
+        },
+        {
+          "text": "**SBI** Chairman **C.S. Setty** is also **IBA** Chairman. **HDFC Bank** MD & CEO **Anup Bagchi** (from 27 Oct 2026) earlier headed **ICICI Prudential Life**.",
+          "src": "https://www.business-standard.com/companies/people/hdfc-bank-board-appoints-anup-bagchi-as-md-ceo-with-effect-from-october-27-126100101096_1.html"
+        }
+      ],
+      "mcqs": [
+        "markets-regulators-004",
+        "ca-sports-sci-defence-028",
+        "ca-people-awards-015",
+        "banking-news-011",
+        "intl-orgs-042"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 3,
+      "theme": "Climate, energy missions and summits",
+      "facts": [
+        {
+          "text": "**Net zero by 2070**. India's 2035 NDC (Mar 2026): cut emissions intensity **47%** from 2005 and reach **60%** non-fossil power capacity.",
+          "src": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-indias-nationally-determined-contribution-2031-2035-to-be-communicated-to-the-united-nations-framework-convention-on-climate-change/"
+        },
+        {
+          "text": "**Panchamrit** (COP26, Glasgow, Nov 2021): **500 GW** non-fossil capacity and **50%** of energy from renewables by 2030; net zero by **2070**.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1768712"
+        },
+        {
+          "text": "**Ethanol**: India reached **20% blending** in petrol in **2025**, five years ahead of the original **2030** target.",
+          "src": "https://www.newsonair.gov.in/india-hits-20-ethanol-blending-in-petrol-5-years-ahead-of-target-union-minister-hardeep-singh-puri"
+        },
+        {
+          "text": "**National Green Hydrogen Mission** (approved 4 Jan 2023): outlay **₹19,744 crore**; at least **5 MMT** of green hydrogen a year by **2030**.",
+          "src": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-national-green-hydrogen-mission/"
+        },
+        {
+          "text": "**COP31**: **Antalya, Türkiye** (9 to 22 Nov 2026), President Murat Kurum. **COP32**: **Ethiopia**, 2027.",
+          "src": "https://unfccc.int/node/665908"
+        },
+        {
+          "text": "**BBNJ** (High Seas Treaty): adopted June 2023; entered into force on **17 Jan 2026** after **60** ratifications.",
+          "src": "https://news.un.org/en/story/2025/09/1165901"
+        },
+        {
+          "text": "**IUCN World Conservation Congress 2025** was held in **Abu Dhabi, UAE** (closed 15 Oct 2025).",
+          "src": "https://iucn.org/press-release/202510/iucn-world-conservation-congress-concludes-abu-dhabi-ambitious-vision-nature"
+        }
+      ],
+      "mcqs": [
+        "intl-orgs-035",
+        "intl-orgs-037",
+        "reports-indices-036"
+      ],
+      "newMcqs": [
+        {
+          "id": "pat-03-a",
+          "q": "Under the National Green Hydrogen Mission, approved by the Union Cabinet in January 2023, India aims to build green hydrogen production capacity of at least how much per year by 2030?",
+          "options": [
+            "5 million metric tonnes",
+            "1 million metric tonnes",
+            "2 million metric tonnes",
+            "10 million metric tonnes",
+            "50 million metric tonnes"
+          ],
+          "answer": 0,
+          "explain": "The Mission (outlay ₹19,744 crore) targets at least 5 MMT of green hydrogen a year by 2030.",
+          "src": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-national-green-hydrogen-mission/",
+          "level": "core"
+        },
+        {
+          "id": "pat-03-b",
+          "q": "India achieved 20% ethanol blending in petrol in 2025. What was the original target year for 20% blending, which India beat by five years?",
+          "options": [
+            "2030",
+            "2025",
+            "2027",
+            "2028",
+            "2035"
+          ],
+          "answer": 0,
+          "explain": "The Petroleum Minister said 20% blending was reached in 2025, five years ahead of the original 2030 target.",
+          "src": "https://www.newsonair.gov.in/india-hits-20-ethanol-blending-in-petrol-5-years-ahead-of-target-union-minister-hardeep-singh-puri",
+          "level": "core"
+        },
+        {
+          "id": "pat-03-c",
+          "q": "Which of the following was NOT among the 'Panchamrit' commitments India announced at COP26 in Glasgow (2021)?",
+          "options": [
+            "Net zero emissions by 2050",
+            "500 GW of non-fossil energy capacity by 2030",
+            "50% of energy requirements from renewable energy by 2030",
+            "Cutting projected carbon emissions by one billion tonnes till 2030",
+            "Net zero emissions by 2070"
+          ],
+          "answer": 0,
+          "explain": "India's net-zero year is 2070, not 2050. The other four are among the five Panchamrit pledges.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1768712",
+          "level": "core"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "theme": "Macro data: GDP, GST, FDI, exports, CAD, ratings",
+      "facts": [
+        {
+          "text": "Real GDP grew **7.9%** in Q2 FY27 (Jul to Sep 2026); FY26 growth **7.8%** (new base 2022-23). FY27 First Advance Estimates due **7 Jan 2027**.",
+          "src": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+        },
+        {
+          "text": "India is the **6th largest economy** by nominal GDP (IMF, 2026), projected **4th in 2027**; **3rd by PPP**.",
+          "src": "https://www.business-standard.com/economy/news/india-gdp-ranking-imf-2026-rupee-depreciation-base-revision-126041600790_1.html"
+        },
+        {
+          "text": "Gross **GST** collection, Nov 2026: **₹2.16 lakh crore** (+27.2%); net ₹1.78 lakh crore. December figure due about 1 Jan 2027.",
+          "src": "https://www.moneylife.in/article/indias-gross-gst-collection-rises-272-percentage-to-216-lakh-crore-in-november-refunds-more-than-double/82327.html"
+        },
+        {
+          "text": "**FDI** equity, Apr to Sep 2026: **$42.33 bn** (+20%); top sources **Singapore**, Mauritius, then **Japan** (overtook the US).",
+          "src": "https://www.greaterkashmir.com/business/fdi-equity-inflows-rise-20-to-usd-4233-bn-in-apr-sep-dpiit-data-12875423"
+        },
+        {
+          "text": "**Current account deficit**, Q2 FY27: **$19.2 bn = 2.0% of GDP**; H1 FY27: 1.4% (RBI, 1 Dec 2026).",
+          "src": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=5&prid=64095"
+        },
+        {
+          "text": "Trade: Oct 2026 merchandise exports **$49.47 bn**, the highest-ever month; Nov 2026 trade deficit a record **$49.6 bn**.",
+          "src": "https://www.business-standard.com/economy/news/india-s-trade-deficit-balloons-to-record-49-6-billion-as-imports-surge-126121401381_1.html"
+        },
+        {
+          "text": "Sovereign rating: **S&P** affirmed India at **BBB** with a stable outlook in **Aug 2026**.",
+          "src": "https://timesofoman.com/article/176096-sp-maintains-india-rating-on-policy-stability-infrastructure-push"
+        }
+      ],
+      "mcqs": [
+        "economy-data-002",
+        "economy-data-014",
+        "economy-data-041",
+        "economy-data-046",
+        "economy-data-047"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 5,
+      "theme": "India's rank / top country in global reports",
+      "facts": [
+        {
+          "text": "**Human Development Report 2026 (UNDP)**: India **127/193**, HDI **0.700**, now 'High' human development; **Iceland** 1st.",
+          "src": "https://business-standard.com/india-news/india-breaks-into-high-human-development-league-for-the-first-time-126120101256_1.html"
+        },
+        {
+          "text": "**Global Gender Gap 2026 (WEF)**: India **131/145**; **Iceland** 1st.",
+          "src": "https://dailypioneer.com/india/india-global-gender-gap-index-2026-rank-131"
+        },
+        {
+          "text": "**Global Innovation Index 2026 (WIPO)**: India **38/139**; **Switzerland** 1st.",
+          "src": "https://www.wipo.int/edocs/gii-ranking/2026/in.pdf"
+        },
+        {
+          "text": "**Environmental Performance Index 2026 (Yale and Columbia)**: India **176/177**; **Estonia** 1st.",
+          "src": "https://thewire.in/environment/india-second-from-lowest-in-environment-performance-index"
+        },
+        {
+          "text": "**Global Peace Index 2026 (Institute for Economics & Peace)**: India **127/163**; **Iceland** most peaceful, **Russia** least.",
+          "src": "https://www.drishtiias.com/state-pcs-current-affairs/global-peace-index-2026/print_manually"
+        },
+        {
+          "text": "**World Press Freedom Index 2026 (RSF)**: India **157/180**; **Norway** 1st.",
+          "src": "https://scroll.in/latest/1092488/india-ranks-157-out-of-180-countries-in-2026-world-press-freedom-index"
+        },
+        {
+          "text": "**World Happiness Report 2026**: India **116/147**; **Finland** 1st for the 9th year.",
+          "src": "https://www.deccanherald.com/india/india-ranks-116th-in-world-happiness-report-2026-behind-pakistan-bangladesh-3938004"
+        }
+      ],
+      "mcqs": [
+        "reports-indices-026",
+        "reports-indices-029",
+        "reports-indices-030",
+        "reports-indices-034",
+        "reports-indices-038"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 6,
+      "theme": "Membership of groupings",
+      "facts": [
+        {
+          "text": "**OPEC**: **11** members after the **UAE left on 1 May 2026**; HQ Vienna; founded 1960.",
+          "src": "https://www.pbs.org/newshour/world/united-arab-emirates-will-leave-opec-on-may-1"
+        },
+        {
+          "text": "Member counts: **ASEAN 11** (Timor-Leste joined Oct 2025), **OECD 38**, **Commonwealth 56**, **SCO 10**, **EFTA 4** (Switzerland, Norway, Iceland, Liechtenstein).",
+          "src": "https://asean.org/secretary-general-of-asean-officiates-59th-asean-day-celebrations"
+        },
+        {
+          "text": "**BIMSTEC**: founded **6 Jun 1997** (Bangkok Declaration); **7** members. **Myanmar and Thailand** are in both BIMSTEC and ASEAN.",
+          "src": "https://bimstec.org/history"
+        },
+        {
+          "text": "**BRICS**: **11** members per India's 2026 presidency: Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Iran, UAE, **Saudi Arabia** (never formally confirmed) and **Indonesia** (newest, Jan 2025).",
+          "src": "https://mybharat.gov.in/pages/brics_2026"
+        },
+        {
+          "text": "**BRICS partner countries (10)**: Belarus, Bolivia, Cuba, Kazakhstan, Malaysia, Nigeria, Thailand, Uganda, Uzbekistan and **Vietnam**.",
+          "src": "https://www.businesstoday.in/india/story/bt-explainerbrics-decoded-the-origin-evolution-members-partners-and-future-of-the-summit-554110-2026-09-10"
+        },
+        {
+          "text": "**Five Eyes**: **US, UK, Canada, Australia and New Zealand**.",
+          "src": "https://asd.gov.au/75th-anniversary/stories/2022-03-16-intelligence-partnerships"
+        },
+        {
+          "text": "**Colombo Security Conclave** members: **India, Sri Lanka, Maldives, Mauritius, Bangladesh** and **Seychelles**, the newest, which joined as a full member (welcomed Nov 2025, confirmed by PM Modi Feb 2026).",
+          "src": "https://www.tribuneindia.com/news/world/pm-modi-calls-defence-cooperation-maritime-security-important-pillars-of-cooperation-welcomes-seychelles-as-full-time-member-of-colombo-security-conclave/"
+        }
+      ],
+      "mcqs": [
+        "intl-orgs-034",
+        "intl-orgs-047"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 7,
+      "theme": "International financial institutions and foreign banks",
+      "facts": [
+        {
+          "text": "**Bretton Woods** (Jul 1944): currencies pegged to the **US dollar**, the dollar fixed to gold at **$35 an ounce**; it created the **IMF** and the **IBRD** (World Bank).",
+          "src": "https://www.federalreservehistory.org/essays/bretton_woods_created"
+        },
+        {
+          "text": "**IMF**: Washington DC, **191** members, MD **Kristalina Georgieva**. **World Bank** President **Ajay Banga** (14th).",
+          "src": "https://www.imf.org/en/About/senior-officials/Bios/kristalina-georgieva"
+        },
+        {
+          "text": "**BIS**: **Basel**, founded **1930**, 63 central banks; Acting GM **Andréa Maechler** since 18 Dec 2026. **FSB** (Basel) is chaired by **Andrew Bailey**.",
+          "src": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central"
+        },
+        {
+          "text": "**ECB**: set up **1998**, HQ **Frankfurt**. **Pablo Hernández de Cos** (ex-BIS GM) becomes President on **8 Feb 2027**, succeeding Lagarde.",
+          "src": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/ecb_en"
+        },
+        {
+          "text": "**ADB**: founded **1966**, HQ Manila (Mandaluyong), **69** members. **NDB** (BRICS bank): HQ **Shanghai**, first President **K.V. Kamath**.",
+          "src": "https://www.adb.org/about/history"
+        },
+        {
+          "text": "**R&I** = **Rating and Investment Information**, a **Japanese** rating agency; it upgraded India to **BBB+** in Sep 2025.",
+          "src": "https://www.newsonair.gov.in/japanese-agency-ri-upgrades-indias-sovereign-rating-to-bbb"
+        },
+        {
+          "text": "**CTBC Bank** is **Taiwanese**: it became the first Taiwanese bank in **GIFT City** (May 2026). **SMBC** and **MUFG** are Japanese.",
+          "src": "https://www.tribuneindia.com/news/business/ctbc-bank-becomes-first-taiwanese-bank-to-open-branch-at-gift-city/"
+        }
+      ],
+      "mcqs": [
+        "intl-orgs-043",
+        "intl-orgs-026",
+        "intl-orgs-044",
+        "static-gk-012"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 8,
+      "theme": "Banking news: tie-ups, launches, penalties, licences",
+      "facts": [
+        {
+          "text": "**Emirates NBD** completed buying **60% of RBL Bank** on 18 Jun 2026; merger of its India branches into RBL deferred to **1 Apr 2027**.",
+          "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64085"
+        },
+        {
+          "text": "**MUFG** bought **20% of Shriram Finance** (Apr 2026); **SMBC** holds **24.99% of Yes Bank**.",
+          "src": "https://www.business-standard.com/companies/news/mufg-bank-acquires-20-percent-stake-shriram-finance-deal-126040801287_1.html"
+        },
+        {
+          "text": "**IDBI Bank**: Cabinet cleared sale of **60.72%** (Govt + LIC) to **Fairfax** for **₹52,878 crore** at ₹81 a share; RBI approval pending.",
+          "src": "https://www.moneylife.in/article/idbi-bank-strategic-sale-govt-lic-to-sell-6072-percentage-stake-for-52878-crore-to-fairfax-subsidiary/81942.html"
+        },
+        {
+          "text": "RBI allowed **Kotak Mahindra Bank** to buy **up to 9.99% of IndusInd Bank** (Dec 2026).",
+          "src": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18"
+        },
+        {
+          "text": "**Paytm Payments Bank**: licence cancelled **24 Apr 2026**; Delhi High Court winding-up orders **8 and 22 Jul 2026**; **5** payments banks remain.",
+          "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63249"
+        },
+        {
+          "text": "Licences: **UCB licensing** reopened on tap (final guidelines **30 Nov 2026**, net worth **₹300 crore**); **SFB to universal bank** needs net worth **₹1,000 crore** (3 Dec 2026).",
+          "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13772&Mode=0"
+        },
+        {
+          "text": "**Bank of Baroda** won The Banker's **'Bank of the Year 2026 - India'** (2nd year running); **SBI** opened a US branch in **Frisco, Texas** (Nov 2026).",
+          "src": "https://indianmasterminds.com/news/bank-of-baroda-bank-of-the-year-2026-india-award-second-year-255341/"
+        }
+      ],
+      "mcqs": [
+        "banking-news-001",
+        "banking-news-005",
+        "banking-news-007",
+        "rbi-in-news-039",
+        "banking-news-038"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 9,
+      "theme": "Union Budget allocations and fiscal numbers",
+      "facts": [
+        {
+          "text": "**Fiscal deficit** target **4.3% of GDP** for 2026-27 (RE 2025-26: 4.4%); revenue deficit **1.5%**, primary deficit **0.7%**.",
+          "src": "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf"
+        },
+        {
+          "text": "Budget 2026-27: total spending **₹53.47 lakh crore**; capex **₹12.2 lakh crore**; effective capex **₹17.15 lakh crore**; debt-to-GDP **55.6%**.",
+          "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202621776101.pdf"
+        },
+        {
+          "text": "**Defence ₹7.85 lakh crore**, the highest of any ministry; **Railways** record capex **₹2.93 lakh crore**.",
+          "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202621776101.pdf"
+        },
+        {
+          "text": "New funds: **Biopharma SHAKTI ₹10,000 crore** over 5 years, **CCUS ₹20,000 crore** over 5 years, **SME Growth Fund ₹10,000 crore**.",
+          "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202621776101.pdf"
+        },
+        {
+          "text": "Rupee comes from: **borrowings 24 paise** (largest), income tax 21. Rupee goes to: **States' share 22**, **interest 20**.",
+          "src": "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf"
+        },
+        {
+          "text": "**16th Finance Commission**: chair **Arvind Panagariya**; award period **2026-27 to 2030-31**; States' share kept at **41%**.",
+          "src": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
+        },
+        {
+          "text": "**FRBM Act, 2003**: its 2004 rules set the Centre's fiscal deficit goal at **3% of GDP**. The Budget now targets debt of about **50% of GDP by Mar 2031**.",
+          "src": "https://ies.gov.in/index.php/arthapedia/concept/fiscal-responsibility-and-budget-management-frbm-act"
+        }
+      ],
+      "mcqs": [
+        "budget-schemes-001",
+        "budget-schemes-003",
+        "budget-schemes-002",
+        "economy-data-042",
+        "economy-data-043"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 10,
+      "theme": "Which regulator does what; market rules",
+      "facts": [
+        {
+          "text": "**IFSCA** (27 Apr 2020, GIFT City) regulates IFSCs, doing the work of RBI, SEBI, IRDAI and PFRDA there; chair **K. Rajaraman**.",
+          "src": "https://ifsca.gov.in/pages/contents/about_us"
+        },
+        {
+          "text": "**PFRDA** regulates pensions (**NPS** and **APY**); statutory under the PFRDA Act 2013.",
+          "src": "https://www.pfrda.org.in/web/pfrda/about-us/history"
+        },
+        {
+          "text": "**SEBI** regulates **REITs, InvITs and AIFs**; **venture capital funds** are Category I AIFs since the AIF Regulations, 2012 replaced the VCF Regulations, 1996.",
+          "src": "https://www.sebi.gov.in/media/press-releases/may-2012/sebi-notifies-sebi-alternative-investment-funds-regulations-2012_22799.html"
+        },
+        {
+          "text": "**T+1** is the default settlement cycle; optional **T+0** began **28 Mar 2024** with 25 scrips.",
+          "src": "https://www.businesstoday.in/markets/top-story/story/sebi-go-ahead-for-same-day-settlement-on-select-stocks-from-march-28-422434-2024-03-21"
+        },
+        {
+          "text": "**FDI in insurers** raised from **74% to 100%** (Sabka Bima Sabki Raksha Act, in force 5 Feb 2026); **LIC** foreign investment capped at **20%**.",
+          "src": "https://www.skadden.com/insights/publications/2026/02/indias-landmark-insurance-sector-reforms"
+        },
+        {
+          "text": "SME IPOs (SEBI Board, 22 Dec 2026, effective once notified): minimum application **₹1 lakh** (was ₹2 lakh); above **₹4,000 crore** market cap must list on the **Main Board**.",
+          "src": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797943932566.pdf"
+        },
+        {
+          "text": "**Securities Markets Code, 2025** (a Bill, not yet passed) would merge the **SCRA 1956, SEBI Act 1992 and Depositories Act 1996**.",
+          "src": "https://prsindia.org/billtrack/the-securities-markets-code-2025"
+        }
+      ],
+      "mcqs": [
+        "markets-regulators-003",
+        "markets-regulators-036",
+        "markets-regulators-042",
+        "markets-regulators-029",
+        "markets-regulators-044"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 11,
+      "theme": "National parks, tiger reserves, Ramsar sites, biosphere reserves",
+      "facts": [
+        {
+          "text": "India has **103 Ramsar sites** (latest: Sukhna, Chandigarh and Sauj Jheel, UP, Oct 2026); **Tamil Nadu** has the most (20).",
+          "src": "https://newsonair.gov.in/indias-ramsar-site-tally-reaches-103-with-inclusion-of-chandigarhs-sukhna-lake-ups-sauj-jheel-says-union-minister-kirti-vardhan-singh/"
+        },
+        {
+          "text": "Largest Ramsar site: **Sundarbans** (West Bengal, 4,23,000 ha); second largest: **Vembanad-Kol** (Kerala, 1,51,250 ha).",
+          "src": "https://moef.gov.in/uploads/2024/03/80-Ramsar-sites-of-India-31-01-2024.pdf"
+        },
+        {
+          "text": "**58 tiger reserves**; newest **Madhav** (MP); largest **Nagarjunsagar-Srisailam** (AP); **MP** has the most (9).",
+          "src": "https://ntca.gov.in/tiger-reserves"
+        },
+        {
+          "text": "**Project Tiger** was launched in **1973** with **9** tiger reserves.",
+          "src": "https://ntca.gov.in/faqs"
+        },
+        {
+          "text": "**Project Cheetah**: cheetahs from Namibia released at **Kuno NP (MP)** on **17 Sep 2022**.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1860055"
+        },
+        {
+          "text": "**18 biosphere reserves**, **13** in UNESCO's network (latest **Cold Desert**, HP, Sep 2025); the first was **Nilgiri** (1986).",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2185715"
+        },
+        {
+          "text": "India has parts of **4 biodiversity hotspots**: **Himalaya, Indo-Burma, Western Ghats and Sri Lanka, Sundaland**.",
+          "src": "https://moef.gov.in/uploads/2018/04/India_Fourth_National_Report-FINAL_2.pdf"
+        }
+      ],
+      "mcqs": [
+        "static-gk-001",
+        "static-gk-006",
+        "static-gk-008",
+        "static-gk-040",
+        "static-gk-010"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 12,
+      "theme": "Constitution, polity and national history",
+      "facts": [
+        {
+          "text": "**Fourth Schedule**: Rajya Sabha seats by state/UT. **Seventh**: Union, State and Concurrent lists. **Tenth**: anti-defection, added by the **52nd Amendment, 1985**.",
+          "src": "https://www.drishtijudiciary.com/ttp-constitution-of-india/schedules-of-indian-constitution"
+        },
+        {
+          "text": "**Lok Sabha**: **543** elected seats now; the **107th Amendment Act, 2026** (in force 12 Dec 2026) raised the maximum to **850**.",
+          "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348833&reg=48&lang=2"
+        },
+        {
+          "text": "**Six states** have a Legislative Council: **Andhra Pradesh, Telangana, Karnataka, Maharashtra, Bihar, Uttar Pradesh**.",
+          "src": "https://www.drishtiias.com/daily-updates/daily-news-analysis/legislative-council-vidhan-parishad-role-and-relevance"
+        },
+        {
+          "text": "**Vice-President** vacancy (Art 68): the election is held **as soon as possible**, and the person elected gets a **full five-year term**.",
+          "src": "https://www.constitutionofindia.net/articles/article-68-time-of-holding-election-to-fill-vacancy-in-the-office-of-vice-president-and-the-term-of-office-of-person-elected-to-fill-casual-vacancy"
+        },
+        {
+          "text": "**First President**: Dr **Rajendra Prasad**; **second**: Dr **Sarvepalli Radhakrishnan**.",
+          "src": "https://presidentofindia.gov.in/former-presidents"
+        },
+        {
+          "text": "**Art 148**: CAG (now **K. Sanjay Murthy**). **Art 279A**: GST Council, added by the **101st Amendment, 2016**.",
+          "src": "https://www.constitutionofindia.net/parts/part-xii"
+        },
+        {
+          "text": "**106th Amendment** (one-third seats for women) in force **16 Apr 2026**, but the quota applies only after delimitation.",
+          "src": "https://www.newsonair.gov.in/nari-shakti-vandan-adhiniyam-comes-into-force-ensuring-one-third-reservation-for-women/"
+        }
+      ],
+      "mcqs": [
+        "static-gk-049",
+        "static-gk-047",
+        "static-gk-048"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 13,
+      "theme": "Important days and their themes",
+      "facts": [
+        {
+          "text": "**World Water Day: 22 March**, held every year since 1993.",
+          "src": "https://www.unwater.org/our-work/world-water-day"
+        },
+        {
+          "text": "**International Day of Yoga: 21 June**, set by UN General Assembly resolution 69/131 (Dec 2014).",
+          "src": "https://indonesia.un.org/en/237081-international-day-yoga-21-june"
+        },
+        {
+          "text": "**Human Rights Day: 10 December**, the anniversary of the Universal Declaration of Human Rights (Paris, 1948).",
+          "src": "https://www.un.org/en/observances/human-rights-day"
+        },
+        {
+          "text": "**Parakram Diwas: 23 January**, Netaji Subhas Chandra Bose's birth anniversary (declared Jan 2021).",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1690089"
+        },
+        {
+          "text": "**GST Day: 1 July**, the date GST began in 2017 (first marked on 1 Jul 2018).",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1537239"
+        },
+        {
+          "text": "**National Consumer Day: 24 December**, the day the Consumer Protection Act, 1986 was enacted.",
+          "src": "https://www.newsonair.gov.in/national-consumer-day-2024"
+        },
+        {
+          "text": "**International Day of Banks: 4 December** (UNGA, 2019). **National Milk Day: 26 Nov** (Verghese Kurien). **Kisan Diwas: 23 Dec**.",
+          "src": "https://indonesia.un.org/en/254192-international-day-banks-4-december"
+        }
+      ],
+      "mcqs": [
+        "ca-people-awards-054",
+        "ca-people-awards-055",
+        "ca-people-awards-049",
+        "static-gk-028"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 14,
+      "theme": "Space missions and ISRO",
+      "facts": [
+        {
+          "text": "**ISRO** was formed on **15 Aug 1969**; **Dr Vikram Sarabhai** is the founding father of India's space programme.",
+          "src": "https://www.isro.gov.in/ISRO_EN/FAQ_AboutISRO.html"
+        },
+        {
+          "text": "**Aditya-L1**: launched 2 Sep 2023 (PSLV-C57); placed in a **halo orbit around Sun-Earth L1**, about 1.5 million km away, on 6 Jan 2024.",
+          "src": "https://www.isro.gov.in/ISRO_EN/halo-orbit-insertion-adtya-l1.html"
+        },
+        {
+          "text": "**Venus Orbiter Mission** (Shukrayaan) is on track for launch on **29 Mar 2028** (as of Aug 2026).",
+          "src": "https://www.theweek.in/theweek/specials/2026/08/28/isros-upcoming-venus-mars-missions-explained.amp.html"
+        },
+        {
+          "text": "**NISAR**: joint **NASA-ISRO** radar satellite, launched on **GSLV-F16** on **30 Jul 2025**.",
+          "src": "https://www.newsonair.gov.in/india-us-maiden-space-collaboration-nisar-placed-in-precise-orbit/"
+        },
+        {
+          "text": "**Vikram-I** (**Skyroot Aerospace**): first private orbital launch from India, 18 Jul 2026.",
+          "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944&reg=48&lang=2"
+        },
+        {
+          "text": "**Gaganyaan**: uncrewed **G1** (with robot Vyommitra) due **Q1 2027**; first crewed flight **H1 in 2028**.",
+          "src": "https://www.greaterkashmir.com/national/gaganyaan-human-space-mission-scheduled-for-2028-first-uncrewed-flight-in-q1-2027-12946384"
+        },
+        {
+          "text": "**EOS-05** (GSLV-F17, 4 Sep 2026): India's first imaging satellite for **geosynchronous orbit**. **NVS-03** (Oct 2026) restored **NavIC**.",
+          "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944&reg=48&lang=2"
+        }
+      ],
+      "mcqs": [
+        "ca-sports-sci-defence-039",
+        "ca-sports-sci-defence-040",
+        "ca-sports-sci-defence-043",
+        "ca-sports-sci-defence-041",
+        "ca-sports-sci-defence-042"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 15,
+      "theme": "Sportspersons, titles and records",
+      "facts": [
+        {
+          "text": "**Men's T20 World Cup 2026**: India beat **New Zealand** by 96 runs (Ahmedabad, 8 Mar); India's **3rd** title; Player of the Tournament **Sanju Samson**.",
+          "src": "https://www.bcci.tv/news/article/sumptuous-india-script-history-with-third-icc-men-s-t20-world-cup-title-win"
+        },
+        {
+          "text": "**World Chess Championship 2026**: **Javokhir Sindarov** (Uzbekistan) beat **D Gukesh 7.5-5.5** (10 Dec 2026).",
+          "src": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21"
+        },
+        {
+          "text": "**FIDE World Rapid 2026** (Istanbul): **Pranav V**, first Indian to win the open title since **Viswanathan Anand** (2017).",
+          "src": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+        },
+        {
+          "text": "**Badminton**: **Lakshya Sen** became the first Indian to win the **Kumamoto Masters** (15 Nov 2026).",
+          "src": "https://www.morungexpress.com/lakshya-becomes-first-indian-shuttler-to-win-kumamoto-masters-title"
+        },
+        {
+          "text": "**Asian Games 2026** (Aichi-Nagoya): India **4th with 85 medals** (21 gold); golds in cricket, **hockey** (men beat Malaysia 5-1) and kabaddi.",
+          "src": "https://ddnews.gov.in/en/asian-games-2026-india-signs-off-with-85-medals-after-gold-rush-in-cricket-hockey-and-kabaddi/"
+        },
+        {
+          "text": "**Tennis**: **Carlos Alcaraz** beat Novak Djokovic in the **Australian Open 2026** final, the youngest man to complete a career Grand Slam.",
+          "src": "https://aljazeera.com/sports/2026/2/1/alcaraz-beats-djokovic-to-win-australian-open-completes-career-slam"
+        },
+        {
+          "text": "**1983 World Cup final** (Lord's, 25 Jun 1983): India under **Kapil Dev** beat **West Indies** by **43 runs**, defending 183.",
+          "src": "https://www.icc-cricket.com/tournaments/cricketworldcup/news/on-this-day-india-win-the-1983-world-cup"
+        }
+      ],
+      "mcqs": [
+        "ca-sports-sci-defence-001",
+        "ca-sports-sci-defence-019",
+        "ca-sports-sci-defence-022",
+        "ca-sports-sci-defence-020",
+        "ca-sports-sci-defence-024"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 16,
+      "theme": "e-Rupee (CBDC)",
+      "facts": [
+        {
+          "text": "**e₹ pilots**: wholesale (**e₹-W**) from **1 Nov 2022**, retail (**e₹-R**) from **1 Dec 2022**.",
+          "src": "https://rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=54616"
+        },
+        {
+          "text": "e₹ pays **no interest** on wallet balances, because it is meant to work like cash.",
+          "src": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=169"
+        },
+        {
+          "text": "**No minimum balance** is needed to open or keep an e₹ wallet.",
+          "src": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=169"
+        },
+        {
+          "text": "e₹ is a digital form of the ₹ banknote: **legal tender** and a **liability of RBI**.",
+          "src": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=169"
+        },
+        {
+          "text": "**19 banks** offer retail e₹ wallets; the wholesale pilot has **16 participants** (RBI FAQ, as of Oct 2026).",
+          "src": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=169"
+        },
+        {
+          "text": "Retail e₹ in circulation: **₹771.66 crore** on 31 Mar 2026, down about **24%** in a year.",
+          "src": "https://www.business-standard.com/finance/news/rbi-cross-border-cbdc-pilots-digital-currency-2026-27-126052900721_1.html"
+        }
+      ],
+      "mcqs": [
+        "payments-045",
+        "payments-046"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 17,
+      "theme": "RBI portals, frameworks and campaigns",
+      "facts": [
+        {
+          "text": "**PRAVAAH** (28 May 2024): RBI's single online portal to apply for **licences and regulatory approvals**.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=57990"
+        },
+        {
+          "text": "**UDGAM** (17 Aug 2023): portal to **search unclaimed deposits** across banks, built by RBI, ReBIT, IFTAS and banks.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=56216"
+        },
+        {
+          "text": "**Antardrishti** (5 Jun 2023): RBI's **financial inclusion dashboard**, launched by Governor **Shaktikanta Das** for internal monitoring.",
+          "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=55796"
+        },
+        {
+          "text": "**FREE-AI** report (13 Aug 2025): **7 Sutras, 6 pillars, 26 recommendations** on responsible AI in finance.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=61018"
+        },
+        {
+          "text": "**MuleHunter.AI**: built by the **Reserve Bank Innovation Hub** (Bengaluru) to flag **mule accounts**; live in **31 banks**.",
+          "src": "https://www.business-standard.com/amp/finance/news/rbi-s-ai-tool-to-detect-mule-accounts-deployed-in-31-banks-says-report-126122800932_1.html"
+        },
+        {
+          "text": "**Mission SAKSHAM** (Sahkari Bank Kshamta Nirman, 28 Apr 2026): RBI training drive for **urban co-operative banks**, about **1.40 lakh** participants.",
+          "src": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62639"
+        },
+        {
+          "text": "**Daava Soochak** (Sep 2024): **DICGC**'s online tool for depositors to **track deposit insurance claims** by mobile number.",
+          "src": "https://www.deccanchronicle.com/nation/dicgc-launches-online-tool-to-track-deposit-claims-1822149"
+        }
+      ],
+      "mcqs": [
+        "rbi-basics-042",
+        "rbi-basics-043",
+        "rbi-basics-044",
+        "rbi-basics-037",
+        "rbi-basics-041"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 18,
+      "theme": "NPS, APY and PFRDA",
+      "facts": [
+        {
+          "text": "**PFRDA**: interim body 10 Oct 2003, statutory under the **PFRDA Act 2013**; Chairperson **Sivasubramanian Ramann** (since 20 Jun 2025).",
+          "src": "https://www.pfrda.org.in/web/pfrda/about-us/history"
+        },
+        {
+          "text": "**Atal Pension Yojana** (9 May 2015): entry age **18-40**; pension **₹1,000-5,000 a month** from 60; not for income-tax payers.",
+          "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251"
+        },
+        {
+          "text": "**NPS exit (Dec 2025)**: non-government subscribers may take **80%** as lump sum (at least 20% annuity); all of it if corpus is up to **₹8 lakh**.",
+          "src": "https://www.business-standard.com/finance/personal-finance/pfrda-allows-financial-assistance-against-nps-corpus-under-exit-rule-tweaks-125121601190_1.html"
+        },
+        {
+          "text": "**Partial withdrawal** before 60 (Dec 2025 rules): up to **4 times**, **4 years apart** (was 3 times); NPS entry and exit age raised to **85**.",
+          "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206763&reg=3&lang=1"
+        },
+        {
+          "text": "**Central Recordkeeping Agencies** keep NPS records and issue **PRAN**: **Protean eGov** (CRA001), **KFin Technologies** (CRA002), **CAMS** (CRA003).",
+          "src": "https://pfrda.org.in/web/pfrda/intermediaries/central-record-keeping-agency"
+        },
+        {
+          "text": "**Custodian** of NPS assets (safekeeping, settlement): **Deutsche Bank AG**.",
+          "src": "https://pfrda.org.in/web/pfrda/intermediaries/custodian"
+        },
+        {
+          "text": "**NPS Vatsalya** (18 Sep 2024): NPS for **minors**, opened by parents; minimum **₹250 a year**.",
+          "src": "https://npstrust.org.in/sites/default/files/inline-files/FAQs_NPS_Vatsalya_updated_16_06_2026.pdf"
+        }
+      ],
+      "mcqs": [
+        "markets-regulators-004",
+        "markets-regulators-047",
+        "markets-regulators-050",
+        "markets-regulators-046"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 19,
+      "theme": "Tax rules and thresholds",
+      "facts": [
+        {
+          "text": "**Income-tax Act, 2025** replaced the 1961 Act from **1 Apr 2026**: **536 sections** and one **'tax year'** in place of previous year/assessment year.",
+          "src": "https://www.incometaxindia.gov.in/documents/d/guest/english-salient-features-of-new-income-tax-act-pdf"
+        },
+        {
+          "text": "Old **Section 80C** is now **Section 123**: cap still **₹1.5 lakh** (life insurance premium, PF, PPF and other Schedule XV items); **old regime only**.",
+          "src": "https://www.business-standard.com/content/specials/section-80c-is-now-section-123-what-taxpayers-should-know-before-investing-126121400947_1.html"
+        },
+        {
+          "text": "**New regime** (FY 2026-27, slabs unchanged): income up to **₹12 lakh** tax-free after rebate; **₹12.75 lakh** for salaried (₹75,000 standard deduction).",
+          "src": "https://www.businesstoday.in/personal-finance/tax/story/tax-slabs-fy-2026-27-what-budget-2026-changed-for-individual-taxpayers-and-which-regime-works-best-514044-2026-02-01"
+        },
+        {
+          "text": "New form numbers from **1 Apr 2026**: **Form 16 is now Form 130**; **Form 26AS is now Form 168**.",
+          "src": "https://www.businesstoday.in/personal-finance/news/story/form-16-to-form-130-new-income-tax-act-brings-in-new-forms-from-april-1-522253-2026-03-25"
+        },
+        {
+          "text": "**GST 2.0** (22 Sep 2025): slabs **5% and 18%** plus a special **40%**; the 12% and 28% slabs were removed.",
+          "src": "https://www.business-standard.com/economy/news/gst-council-adopts-two-rate-structure-with-exemptions-125090301624_1.html"
+        },
+        {
+          "text": "**e-way bill** is needed when a consignment's value is **more than ₹50,000**.",
+          "src": "https://gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/51_GST_Flyer_Chapter18.pdf"
+        },
+        {
+          "text": "**e-invoicing** is mandatory for businesses with aggregate turnover **above ₹5 crore**, from **1 Aug 2023**.",
+          "src": "https://gstcouncil.gov.in/node/4365"
+        }
+      ],
+      "mcqs": [
+        "budget-schemes-013",
+        "budget-schemes-014",
+        "economy-data-036",
+        "economy-data-037",
+        "economy-data-038"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 20,
+      "theme": "Insurance sector",
+      "facts": [
+        {
+          "text": "**IRDAI** (IRDA Act 1999), HQ **Hyderabad**; Chairperson **Ajay Seth**.",
+          "src": "https://business-standard.com/about/what-is-irdai"
+        },
+        {
+          "text": "**D-SIIs** (IRDAI list of 2 Apr 2026, unchanged): **LIC**, **New India Assurance** and **GIC Re**, chosen for size, market importance and interconnectedness.",
+          "src": "https://taxguru.in/corporate-law/irdai-releases-fy-2025-26-list-domestic-systemically-important-insurers-d-slls.html"
+        },
+        {
+          "text": "**FDI in insurers raised from 74% to 100%** by the **Sabka Bima Sabki Raksha** Act, in force **5 Feb 2026**.",
+          "src": "https://www.skadden.com/insights/publications/2026/02/indias-landmark-insurance-sector-reforms"
+        },
+        {
+          "text": "**LIC** foreign investment capped at **20%**; an insurer with foreign money needs at least one of Chairperson, MD or CEO to be a resident Indian.",
+          "src": "https://www.deccanherald.com/business/centre-notifies-100-fdi-in-insurance-companies-3988594"
+        },
+        {
+          "text": "**New India Assurance** CMD: **Lavanya R. Mundayur** (appointed 2026; earlier CMD of Agriculture Insurance Company).",
+          "src": "https://financialservices.gov.in/taxonomy/term/24"
+        },
+        {
+          "text": "**Insurance Information Bureau of India**: set up by IRDAI in **October 2009** as the insurance sector's central data repository, giving IRDAI data and analysis for policy.",
+          "src": "https://eparlib.nic.in/bitstream/123456789/584323/1/88555.pdf"
+        },
+        {
+          "text": "Under **GST 2.0**, individual **life and health insurance** premiums are **GST-exempt**.",
+          "src": "https://www.business-standard.com/economy/news/gst-council-adopts-two-rate-structure-with-exemptions-125090301624_1.html"
+        }
+      ],
+      "mcqs": [
+        "markets-regulators-042",
+        "markets-regulators-044",
+        "markets-regulators-045",
+        "markets-regulators-002",
+        "banking-news-015"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 21,
+      "theme": "MSME and micro-credit schemes",
+      "facts": [
+        {
+          "text": "**PM MUDRA Yojana** (8 Apr 2015): **Shishu** up to ₹50,000, **Kishor** to ₹5 lakh, **Tarun** to ₹10 lakh, **Tarun Plus ₹10-20 lakh**.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2249915"
+        },
+        {
+          "text": "**CGFMU** (guarantees MUDRA loans) extended to **31 Mar 2031** (Cabinet, 11 Nov 2026); annual fee cut from 1% to **0.75%**.",
+          "src": "https://ddnews.gov.in/en/cabinet-extends-credit-guarantee-fund-for-micro-units-until-2031-approves-rs-5000-crore-corpus/"
+        },
+        {
+          "text": "**PM SVANidhi** (street vendors): lending till **31 Mar 2030**, outlay **₹7,332 crore**; loans **₹15,000 / ₹25,000 / ₹50,000**.",
+          "src": "https://www.tribuneindia.com/news/business/cabinet-approves-restructuring-extension-of-pm-svanidhi-scheme-till-2030"
+        },
+        {
+          "text": "**CGTMSE** guarantee ceiling for micro and small enterprises raised from ₹5 crore to **₹10 crore**.",
+          "src": "https://ddnews.gov.in/en/government-expands-financial-support-measures-for-msmes-to-boost-credit-access/"
+        },
+        {
+          "text": "**ECLGS** (May 2020, COVID relief, run by **NCGTC**): guarantee limit raised from ₹4.5 lakh crore to **₹5 lakh crore**.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1882754"
+        },
+        {
+          "text": "**Stand-Up India** (loans ₹10 lakh-1 crore for SC/ST and women) extended to **31 Mar 2031**.",
+          "src": "https://www.pmindia.gov.in/en/newsupdates/cabinet-approves-continuation-of-stand-up-india-scheme/"
+        },
+        {
+          "text": "**MUDRA** is a subsidiary of **SIDBI** (HQ **Lucknow**), the apex MSME bank.",
+          "src": "https://www.sidbi.in/about.php"
+        }
+      ],
+      "mcqs": [
+        "budget-schemes-026",
+        "budget-schemes-029",
+        "budget-schemes-028",
+        "budget-schemes-023",
+        "banking-news-026"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 22,
+      "theme": "Debt and money-market instruments",
+      "facts": [
+        {
+          "text": "**Call money** = overnight; **notice money** = up to **14 days**; **term money** = over 14 days to **1 year**.",
+          "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0"
+        },
+        {
+          "text": "**T-bills**: **91, 182 and 364 days**, issued at a discount; **Cash Management Bills**: **less than 91 days**.",
+          "src": "https://rbi.org.in/scripts/FS_FAQs.aspx?Id=79"
+        },
+        {
+          "text": "**Commercial Paper** and **Certificates of Deposit**: minimum **₹5 lakh**, maturity **7 days to 1 year**; CP needs at least an **A3** rating.",
+          "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12592"
+        },
+        {
+          "text": "**Borrowing limits** (30 Nov 2026 Directions): payments banks and RRBs **100% of capital funds** (fortnightly average), **125%** on any day; co-op banks **2% of aggregate deposits** (previous year-end).",
+          "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0"
+        },
+        {
+          "text": "**FAR** (Fully Accessible Route, no investment limit for non-residents): all new **15-year, 30-year and 40-year** G-secs are eligible from **5 Jun 2026** (new 30-year issues had been excluded since Jul 2024).",
+          "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13464&Mode=0"
+        },
+        {
+          "text": "**WMA limit** for the Centre, Oct 2026 to Mar 2027: **₹50,000 crore**; WMA at the **repo rate**, overdraft at **repo + 2%**.",
+          "src": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63670"
+        },
+        {
+          "text": "**RBI Retail Direct** (launched by PM Modi, **12 Nov 2021**): individuals open a free **Retail Direct Gilt account** with RBI to buy G-secs.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=52548"
+        }
+      ],
+      "mcqs": [
+        "markets-regulators-017",
+        "markets-regulators-020",
+        "markets-regulators-019",
+        "markets-regulators-026",
+        "markets-regulators-018"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 23,
+      "theme": "Awards and honours",
+      "facts": [
+        {
+          "text": "**Nobel 2026**: Economics **Robert E. Hall and Michael Woodford**; Peace **Navi Pillay**; Literature **Anne Carson**.",
+          "src": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/notices/2026/they-are-awarded-the-prize-in-economic-sciences-2026/"
+        },
+        {
+          "text": "Nobel's will set five prizes (physics, chemistry, medicine, literature, peace); there is **no Mathematics** prize. **Sveriges Riksbank** set up the Economics prize in **1968**, first given 1969.",
+          "src": "https://www.nobelprize.org/prizes/economic-sciences/"
+        },
+        {
+          "text": "**Bharat Ratna 2024** went to five: **Karpoori Thakur, L.K. Advani, Charan Singh, P.V. Narasimha Rao, M.S. Swaminathan**.",
+          "src": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2016698"
+        },
+        {
+          "text": "**Padma Awards 2026**: **131** in all, **5 Padma Vibhushan**, 13 Padma Bhushan, 113 Padma Shri.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2218547"
+        },
+        {
+          "text": "**72nd National Film Awards** (22 Sep 2026): **Dadasaheb Phalke Award (2024)** to **Anant Nag**; Best Film **'Article 370'**.",
+          "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2313647"
+        },
+        {
+          "text": "**Booker 2026**: **M. John Harrison**, 'The End of Everything' (oldest winner). **International Booker 2026**: 'Taiwan Travelogue' (first from Mandarin).",
+          "src": "https://newsonair.gov.in/british-author-m-john-harrison-wins-booker-prize-2026-for-the-end-of-everything/"
+        },
+        {
+          "text": "**60th Jnanpith** (for 2025): Tamil poet **Vairamuthu**.",
+          "src": "https://www.tribuneindia.com/news/india/tamil-poet-vairamuthu-wins-60th-jnanpith-award/"
+        }
+      ],
+      "mcqs": [
+        "ca-people-awards-028",
+        "ca-people-awards-027",
+        "ca-people-awards-036",
+        "ca-people-awards-038",
+        "ca-people-awards-034"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 24,
+      "theme": "Books and authors",
+      "facts": [
+        {
+          "text": "**'Advantage India: Reshaping the Future for an Equitable World Order'** by **Anil K. Antony**, released by Vice-President C.P. Radhakrishnan (Oct 2026).",
+          "src": "https://newsonair.gov.in/vp-radhakrishnan-releases-book-advantage-india-reshaping-the-future-for-an-equitable-world/"
+        },
+        {
+          "text": "**'Shattered Lands: Five Partitions and the Making of Modern Asia'** by **Sam Dalrymple**; won the **Kamaladevi Chattopadhyay NIF Book Prize 2026**.",
+          "src": "https://www.outlookindia.com/books/kamaladevi-chattopadhyay-nif-book-prize-2026-awarded-to-sam-dalrymple-for-shattered-lands"
+        },
+        {
+          "text": "**'The End of Everything'** by **M. John Harrison** won the **Booker Prize 2026**; at 81 he is the oldest winner.",
+          "src": "https://newsonair.gov.in/british-author-m-john-harrison-wins-booker-prize-2026-for-the-end-of-everything/"
+        },
+        {
+          "text": "**'Taiwan Travelogue'** by **Yang Shuang-zi** (translated by Lin King) won the **International Booker 2026**.",
+          "src": "https://thebookerprizes.com/media-centre/press-releases/taiwan-travelogue-by-yang-shuang-zi-translated-by-lin-king-wins-the"
+        },
+        {
+          "text": "**'Angel Down'** by **Daniel Kraus** won the **Pulitzer Prize for Fiction 2026**.",
+          "src": "https://www.pulitzer.org/news/2026-pulitzer-prize-announcement"
+        },
+        {
+          "text": "**Sahitya Akademi 2025**: English, **Navtej Sarna** ('Crimson Spring'); Hindi, **Mamta Kalia** ('Jeete Jee Allahabad').",
+          "src": "https://www.newsonair.gov.in/sahitya-akademi-announces-winners-of-sahitya-akademi-awards-2025-in-24-indian-languages"
+        }
+      ],
+      "mcqs": [
+        "ca-people-awards-047",
+        "ca-people-awards-048",
+        "ca-people-awards-031",
+        "ca-people-awards-032",
+        "ca-people-awards-033"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 25,
+      "theme": "Minimum net owned fund / net worth thresholds",
+      "facts": [
+        {
+          "text": "**NBFC-ICC** minimum NOF: **₹5 crore** by 31 Mar 2025, **₹10 crore** by **31 Mar 2027**.",
+          "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12179"
+        },
+        {
+          "text": "**NBFC-MFI**: **₹7 crore** by 31 Mar 2025 (North East ₹5 crore), **₹10 crore** by 31 Mar 2027. **HFCs**: **₹20 crore**. P2P and Account Aggregators: **₹2 crore**.",
+          "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12179&Mode=0"
+        },
+        {
+          "text": "**Deposit-taking HFCs**: public deposits capped at **1.5 times NOF** (was 3 times), tenure **12 to 60 months**, from **1 Jan 2025**.",
+          "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12719&Mode=0"
+        },
+        {
+          "text": "**Nidhi company** (2022 rules): minimum **NOF ₹20 lakh**, share capital **₹10 lakh**, at least **200 members**.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1818298"
+        },
+        {
+          "text": "**Payment aggregator** (non-bank): net worth **₹15 crore** at application, **₹25 crore** by the end of the 3rd year.",
+          "src": "https://rbi.org.in/ScriptS/BS_ViewMasDirections.aspx?id=12896"
+        },
+        {
+          "text": "**Fintech SRO (SRO-FT)**: Section 8 company, net worth **₹2 crore** within a year of recognition; no entity may hold **10%** or more.",
+          "src": "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1263"
+        },
+        {
+          "text": "**ARC** minimum NOF **₹300 crore** (from 31 Mar 2026); **₹1,000 crore** to act as an IBC resolution applicant.",
+          "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12930"
+        }
+      ],
+      "mcqs": [
+        "payments-033",
+        "banking-regulation-049",
+        "banking-regulation-050",
+        "banking-regulation-012",
+        "rbi-in-news-009"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 26,
+      "theme": "Policy rates and the LAF corridor",
+      "facts": [
+        {
+          "text": "**From 4 Dec 2026**: repo **6.00%**, SDF **5.75%**, MSF and Bank Rate **6.25%** (as of Dec 2026).",
+          "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+        },
+        {
+          "text": "**64th MPC** (2-4 Dec 2026): repo up **50 bps**, vote **5-1** (Nagesh Kumar wanted 25 bps); stance **calibrated tightening**. Next MPC: **3-5 Feb 2027**.",
+          "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+        },
+        {
+          "text": "**2026 cycle**: held at 5.25% Feb to Aug, **+25 bps** in Oct, **+50 bps** in Dec: net **+75 bps** in 2026.",
+          "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742"
+        },
+        {
+          "text": "**SDF** (Apr 2022) is an **overnight**, collateral-free deposit facility; it replaced the fixed-rate reverse repo as the **floor** of the corridor.",
+          "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53539"
+        },
+        {
+          "text": "**LAF corridor** is **50 bps** wide: SDF floor, **MSF** (2011) ceiling, repo in the middle.",
+          "src": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61317"
+        },
+        {
+          "text": "The **'Policy Rate'** in the RBI Act is the **LAF repo rate**; **CRR (3%)** and **SLR (18%)** are reserve ratios, not policy rates.",
+          "src": "https://www.indiacode.nic.in/bitstream/123456789/2398/1/english1934.pdf"
+        },
+        {
+          "text": "Operating target: the overnight **WACR** (call rate); main liquidity tool: the **7-day VRR/VRRR** auction (framework of 30 Sep 2025).",
+          "src": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61317"
+        }
+      ],
+      "mcqs": [
+        "monetary-policy-001",
+        "monetary-policy-002",
+        "monetary-policy-003",
+        "monetary-policy-020",
+        "monetary-policy-033"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 27,
+      "theme": "Financial literacy: NCFE and campaigns",
+      "facts": [
+        {
+          "text": "**NCFE** (National Centre for Financial Education): a **Section 8 (not-for-profit) company** promoted by **RBI, SEBI, IRDAI and PFRDA**.",
+          "src": "https://ncfe.org.in/about-ncfe/"
+        },
+        {
+          "text": "NCFE began in **2013 under NISM** and became a Section 8 company in **2018**; office at NISM Bhavan, **Vashi, Navi Mumbai**.",
+          "src": "https://ncfe.org.in/about-ncfe/"
+        },
+        {
+          "text": "**NSFE 2020-25** (National Strategy for Financial Education), prepared by NCFE with the four regulators, uses a **'5 C' approach**: Content, Capacity, Community, Communication, Collaboration.",
+          "src": "https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1156"
+        },
+        {
+          "text": "**FEPA** (Financial Education Programme for Adults, Sep 2019): for **farmers, SHGs, women's groups, ASHA and Anganwadi workers**.",
+          "src": "https://ncfe.org.in"
+        },
+        {
+          "text": "Other NCFE programmes: **NFLAT** (test for school students), **Money Smart School Programme**, **Money Smart Teachers Programme** (classes 6-10).",
+          "src": "https://ncfe.org.in"
+        },
+        {
+          "text": "**RBI Financial Literacy Week**: held every year since **2016**; 2026 edition (9-13 Feb) theme **'KYC: Your First Step to Safe Banking'**.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62189"
+        },
+        {
+          "text": "RBI's financial-education booklets use the characters **'Raju'** (savings and banking) and **'Money Kumar'** (RBI's role and functions).",
+          "src": "https://rbi.org.in/financialeducation/fame.aspx"
+        }
+      ],
+      "mcqs": [],
+      "newMcqs": [
+        {
+          "id": "pat-27-a",
+          "q": "Consider the following about the National Centre for Financial Education (NCFE):\nI. It is a Section 8 (not-for-profit) company.\nII. It is promoted by RBI, SEBI, IRDAI and PFRDA.\nIII. It was set up under the NABARD Act, 1981.\nWhich of the above is/are correct?",
+          "options": [
+            "I and II only",
+            "I only",
+            "II and III only",
+            "I, II and III",
+            "II only"
+          ],
+          "answer": 0,
+          "explain": "NCFE is a Section 8 not-for-profit company promoted by the four financial regulators RBI, SEBI, IRDAI and PFRDA. It has nothing to do with the NABARD Act; it began in 2013 under NISM.",
+          "src": "https://ncfe.org.in/about-ncfe/",
+          "level": "core"
+        },
+        {
+          "id": "pat-27-b",
+          "q": "The National Strategy for Financial Education (NSFE) 2020-25 follows a '5 C' approach. Which of the following is NOT one of the 5 Cs?",
+          "options": [
+            "Credit",
+            "Content",
+            "Capacity",
+            "Community",
+            "Collaboration"
+          ],
+          "answer": 0,
+          "explain": "The 5 Cs are Content, Capacity, Community, Communication and Collaboration. Credit is not one of them.",
+          "src": "https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1156",
+          "level": "core"
+        },
+        {
+          "id": "pat-27-c",
+          "q": "NCFE's Financial Education Programme for Adults (FEPA), launched in September 2019, is mainly aimed at:",
+          "options": [
+            "Farmers, SHG members, women's groups and ASHA/Anganwadi workers",
+            "School students of classes 6 to 10",
+            "College students and young graduates",
+            "Bank employees preparing for certification",
+            "MSME owners seeking export credit"
+          ],
+          "answer": 0,
+          "explain": "FEPA targets adults such as farmers, self-help groups, women's groups and ASHA and Anganwadi workers. School students take NFLAT, and teachers of classes 6-10 have the Money Smart Teachers Programme.",
+          "src": "https://ncfe.org.in",
+          "level": "core"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "theme": "UPI features and limits",
+      "facts": [
+        {
+          "text": "**UPI Lite**: **₹1,000 per transaction**, **₹5,000** total balance. Other small offline payments: ₹500 per transaction, ₹2,000 total.",
+          "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0"
+        },
+        {
+          "text": "**UPI 123PAY** (feature phones, 8 Mar 2022): **₹10,000** per transaction; modes: IVR, missed call, app-based, proximity sound.",
+          "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2302664&reg=48&lang=2"
+        },
+        {
+          "text": "**UPI-ATM** (interoperable cardless cash withdrawal): up to **₹10,000 per transaction**, within the UPI daily limit.",
+          "src": "https://www.npci.org.in/what-we-do/nfs/product-overview/interoperable-cardless-cash-withdrawal"
+        },
+        {
+          "text": "**UPI Tap & Pay on NFC PoS machines** (GFF, Sep 2026): **no PIN up to ₹5,000**.",
+          "src": "https://www.businesstoday.in/technology/news/story/upi-gets-easier-npci-introduces-nfc-based-tap-pay-and-ai-powered-myupi-554950-2026-09-11"
+        },
+        {
+          "text": "**P2P** limit **₹1 lakh** per transaction; **tax payments ₹5 lakh**; insurance and capital markets ₹5 lakh (₹10 lakh a day).",
+          "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2302664&reg=48&lang=2"
+        },
+        {
+          "text": "**UPI is live in 11 countries** (as of Aug 2026): **Bhutan** first (Jul 2021); **Maldives** joined **30 Jul 2026** via **Favara**.",
+          "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2302664&reg=48&lang=2"
+        },
+        {
+          "text": "**UPI Circle** full delegation: **₹5,000 per transaction**, **₹15,000 a month**, up to 5 secondary users.",
+          "src": "https://businesstoday.in/personal-finance/news/story/upi-circle-launched-for-designated-secondary-users-know-features-monthly-cap-guidelines-for-usage-rbi-shaktikanta-das-443493-2024-08-29"
+        }
+      ],
+      "mcqs": [
+        "payments-012",
+        "payments-011",
+        "payments-020",
+        "payments-023",
+        "payments-013"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 29,
+      "theme": "Who operates which payment system",
+      "facts": [
+        {
+          "text": "RBI itself owns and operates **RTGS** (minimum **₹2 lakh**) and **NEFT**; PSLCs are traded on RBI's **e-Kuber** portal.",
+          "src": "https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=60"
+        },
+        {
+          "text": "**NPCI** (Dec 2008, promoted by RBI and IBA) runs **IMPS, UPI, NACH, AePS, RuPay, NFS, NETC FASTag**; BBPS through its subsidiary **NBBL**.",
+          "src": "https://npci.org.in/who-we-are/risk-management/pfmi-disclosure-report-march-2024"
+        },
+        {
+          "text": "**NACH** is NPCI's web-based system for **bulk push and pull** (bulk credit and debit) transactions.",
+          "src": "https://www.npci.org.in/who-we-are/about-us"
+        },
+        {
+          "text": "**BBPS** (Oct 2017) is run by NPCI's subsidiary **NBBL** and is now branded **Bharat Connect**.",
+          "src": "https://www.npci.org.in/who-we-are/milestone"
+        },
+        {
+          "text": "**Cheque clearing (CTS)** is run by **NPCI**; continuous clearing (same-day) since **4 Oct 2025**.",
+          "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12891"
+        },
+        {
+          "text": "**NDS-OM** (anonymous G-sec trading, **Aug 2005**) is operated by **CCIL** on behalf of RBI; CCIL also runs TREPS.",
+          "src": "https://rbi.org.in/scripts/FS_FAQs.aspx?Id=79"
+        },
+        {
+          "text": "**ULI** (Unified Lending Interface) was conceptualised by RBI and developed by **RBIH**, the Reserve Bank Innovation Hub.",
+          "src": "https://rbihub.in/wp-content/uploads/2024/12/RBIH-Newsletter_Issue-23.pdf"
+        }
+      ],
+      "mcqs": [
+        "markets-regulators-024",
+        "payments-007",
+        "banking-regulation-036",
+        "payments-009"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 30,
+      "theme": "SHG-bank linkage and rural livelihoods",
+      "facts": [
+        {
+          "text": "**NABARD** started the **SHG-Bank Linkage Programme** in **1992-93**, as a pilot linking about **500 SHGs** to banks.",
+          "src": "https://www.nabard.org/content.aspx?id=477"
+        },
+        {
+          "text": "**DAY-NRLM** is run by the **Ministry of Rural Development**; a women SHG has **10 to 20** members (minimum **5** in special SHGs).",
+          "src": "https://www.rbi.org.in/scripts/BS_ViewMasterCirculars.aspx?Id=12806&Mode=0"
+        },
+        {
+          "text": "Loans to SHGs up to **₹20 lakh** need **no collateral**; up to ₹10 lakh, no margin either (limit raised from ₹10 lakh in Aug 2021).",
+          "src": "https://www.rbi.org.in/scripts/BS_ViewMasterCirculars.aspx?Id=12806&Mode=0"
+        },
+        {
+          "text": "Interest subvention (FY 2025-26): rural women SHGs get loans up to **₹3 lakh** at **7%** a year.",
+          "src": "https://www.rbi.org.in/scripts/BS_ViewMasterCirculars.aspx?Id=12806&Mode=0"
+        },
+        {
+          "text": "**Lakhpati Didi**: SHG woman whose household earns at least **₹1 lakh** a year; over **3.7 crore** achieved, target **6 crore by Mar 2029**.",
+          "src": "https://www.businesstoday.in/india/story/india-targets-6-crore-lakhpati-didis-by-march-2029-over-3-7-crore-already-achieved-milestone-fm-sitharaman-575749-2026-12-26"
+        },
+        {
+          "text": "Lakhpati Didi runs under DAY-NRLM (**Ministry of Rural Development**), which had mobilised **10.08 crore** women into **92.30 lakh** SHGs (Aug 2026).",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2297764"
+        },
+        {
+          "text": "**CGFMU** (via NCGTC) also guarantees SHG loans; extended to **31 Mar 2031**, fee cut from 1% to **0.75%** (Nov 2026).",
+          "src": "https://ddnews.gov.in/en/cabinet-extends-credit-guarantee-fund-for-micro-units-until-2031-approves-rs-5000-crore-corpus/"
+        }
+      ],
+      "mcqs": [
+        "budget-schemes-038",
+        "budget-schemes-028"
+      ],
+      "newMcqs": [
+        {
+          "id": "pat-30-a",
+          "q": "The Self-Help Group - Bank Linkage Programme (SHG-BLP) was started as a pilot in 1992-93 by:",
+          "options": [
+            "SIDBI",
+            "National Housing Bank",
+            "NABARD",
+            "Ministry of Rural Development",
+            "MUDRA"
+          ],
+          "answer": 2,
+          "explain": "NABARD launched SHG-BLP in 1992-93 as a pilot to link about 500 SHGs of the poor with banks. It is now the world's largest microfinance programme of its kind.",
+          "src": "https://www.rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=7348",
+          "level": "core"
+        },
+        {
+          "id": "pat-30-b",
+          "q": "Under DAY-NRLM, loans to women Self-Help Groups can be given without any collateral up to:",
+          "options": [
+            "₹5 lakh",
+            "₹10 lakh",
+            "₹25 lakh",
+            "₹20 lakh",
+            "₹50 lakh"
+          ],
+          "answer": 3,
+          "explain": "RBI's DAY-NRLM master circular allows collateral-free SHG loans up to ₹20 lakh (raised from ₹10 lakh in Aug 2021); up to ₹10 lakh, no margin is taken either.",
+          "src": "https://www.rbi.org.in/scripts/BS_ViewMasterCirculars.aspx?Id=12806&Mode=0",
+          "level": "core"
+        },
+        {
+          "id": "pat-30-c",
+          "q": "As per DAY-NRLM norms, a women Self-Help Group normally has:",
+          "options": [
+            "10 to 20 members",
+            "5 to 10 members",
+            "20 to 30 members",
+            "15 to 25 members",
+            "2 to 10 members"
+          ],
+          "answer": 0,
+          "explain": "A women SHG has 10 to 20 members. Special SHGs in difficult areas, of persons with disabilities or in remote tribal areas may have as few as 5.",
+          "src": "https://www.rbi.org.in/scripts/BS_ViewMasterCirculars.aspx?Id=12806&Mode=0",
+          "level": "core"
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "theme": "Brand and company rankings",
+      "facts": [
+        {
+          "text": "**Brand Finance India 100, 2026** (14 Jul 2026): **Tata Group** is India's most valuable brand (**USD 33.6 bn**), 18th year at the top.",
+          "src": "https://brandfinance.com/press-releases/tata-group-accelerates-into-the-future-as-indias-most-valuable-brand-for-18th-year"
+        },
+        {
+          "text": "Brand Finance 2026 top 5: **Tata Group, Infosys, LIC Group, HDFC Group, Reliance Group**; SBI Group is 6th.",
+          "src": "https://brandfinance.com/press-releases/tata-group-accelerates-into-the-future-as-indias-most-valuable-brand-for-18th-year"
+        },
+        {
+          "text": "Brand Finance 2026: **Adani Group** entered the top 10 for the first time (8th); strongest brand **Taj Hotels**.",
+          "src": "https://brandfinance.com/press-releases/tata-group-accelerates-into-the-future-as-indias-most-valuable-brand-for-18th-year"
+        },
+        {
+          "text": "**Kantar BrandZ India 2026** (Nov 2026): **Airtel** is No. 1 (**USD 43.2 bn**), its first time at the top.",
+          "src": "https://www.kantar.com/inspiration/brands/most-valuable-indian-brands-2026"
+        },
+        {
+          "text": "Kantar BrandZ 2026 top 5: **Airtel, HDFC Bank, TCS, SBI, ICICI Bank**.",
+          "src": "https://www.kantar.com/en/campaigns/brandz/india"
+        }
+      ],
+      "mcqs": [],
+      "newMcqs": [
+        {
+          "id": "pat-31-a",
+          "q": "According to Brand Finance India 100, 2026, India's most valuable brand is:",
+          "options": [
+            "Infosys",
+            "Tata Group",
+            "Reliance Group",
+            "HDFC Group",
+            "LIC Group"
+          ],
+          "answer": 1,
+          "explain": "Tata Group (USD 33.6 bn) topped for the 18th year, followed by Infosys and LIC Group.",
+          "src": "https://brandfinance.com/press-releases/tata-group-accelerates-into-the-future-as-indias-most-valuable-brand-for-18th-year",
+          "level": "core"
+        },
+        {
+          "id": "pat-31-b",
+          "q": "Which brand topped the Kantar BrandZ Most Valuable Indian Brands 2026 ranking?",
+          "options": [
+            "HDFC Bank",
+            "Tata Consultancy Services",
+            "State Bank of India",
+            "Airtel",
+            "Infosys"
+          ],
+          "answer": 3,
+          "explain": "Airtel (USD 43.2 bn) was No. 1 for the first time, ahead of HDFC Bank, TCS, SBI and ICICI Bank.",
+          "src": "https://www.kantar.com/en/campaigns/brandz/india",
+          "level": "core"
+        },
+        {
+          "id": "pat-31-c",
+          "q": "Which of the following is NOT among the top 5 brands in Brand Finance India 100, 2026?",
+          "options": [
+            "Infosys",
+            "LIC Group",
+            "HDFC Group",
+            "Reliance Group",
+            "SBI Group"
+          ],
+          "answer": 4,
+          "explain": "The top 5 are Tata Group, Infosys, LIC Group, HDFC Group and Reliance Group. SBI Group is 6th.",
+          "src": "https://brandfinance.com/press-releases/tata-group-accelerates-into-the-future-as-indias-most-valuable-brand-for-18th-year",
+          "level": "core"
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "theme": "Domestic indices and rankings",
+      "facts": [
+        {
+          "text": "**SDG India Index 2023-24** (latest, NITI): **Kerala and Uttarakhand** top (79); India **71**; Bihar last.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2032857"
+        },
+        {
+          "text": "**NITI Fiscal Health Index 2026**: **Odisha** 1st, **Punjab** last among major states.",
+          "src": "https://niti.gov.in/sites/default/files/2026-03/Fiscal-Health-Index-2026.pdf"
+        },
+        {
+          "text": "**LEADS 2025** (7th edition, DPIIT, May 2026): Exemplars **Tamil Nadu** (coastal), **Uttar Pradesh** (landlocked), **Delhi** (UTs); **Mizoram** leads the North-East.",
+          "src": "https://www.dtnext.in/news/tamilnadu/tamil-nadu-emerges-as-indias-top-coastal-state-in-centres-leads-2025-logistics-rankings"
+        },
+        {
+          "text": "**Swachh Vayu Survekshan 2026** (5th, MoEFCC under NCAP, 7 Sep 2026): **Lucknow**, **Rourkela** and **Kalinganagar** topped the three population categories.",
+          "src": "https://www.businesstoday.in/india/story/swachh-vayu-sarvekshan-2026-lucknow-beats-indore-by-a-single-point-to-top-indias-2026-clean-air-survey-554298-2026-09-09"
+        },
+        {
+          "text": "**State Food Safety Index** (6th, 2023-24, FSSAI): **Kerala** 1st, then Tamil Nadu and Jammu & Kashmir.",
+          "src": "https://www.fssai.gov.in/upload/uploadfiles/files/Write%20up%20on%20SFSI%20Report%202023-24.pdf"
+        },
+        {
+          "text": "**NIRF 2025** (4 Sep 2025): **IIT Madras** topped the Overall category; IIM Ahmedabad led Management, AIIMS Delhi Medical.",
+          "src": "https://www.newsonair.gov.in/union-education-minister-dharmendra-pradhan-releases-nirf-india-rankings-2025"
+        },
+        {
+          "text": "**India Innovation Index 2021** (3rd edition, NITI, Jul 2022): **Karnataka** top major state; **Manipur** NE/hill states; **Chandigarh** UTs.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1843317"
+        }
+      ],
+      "mcqs": [
+        "reports-indices-025",
+        "reports-indices-021",
+        "reports-indices-024"
+      ],
+      "newMcqs": [
+        {
+          "id": "pat-32-a",
+          "q": "Which city topped the largest-city category (population above 10 lakh) in Swachh Vayu Survekshan 2026?",
+          "options": [
+            "Indore",
+            "Lucknow",
+            "Agra",
+            "Surat",
+            "Jabalpur"
+          ],
+          "answer": 1,
+          "explain": "Lucknow was 1st in Category 1 of the 5th Swachh Vayu Survekshan (MoEFCC, 7 Sep 2026); Rourkela and Kalinganagar topped the other two categories.",
+          "src": "https://www.businesstoday.in/india/story/swachh-vayu-sarvekshan-2026-lucknow-beats-indore-by-a-single-point-to-top-indias-2026-clean-air-survey-554298-2026-09-09",
+          "level": "core"
+        },
+        {
+          "id": "pat-32-b",
+          "q": "In the LEADS 2025 report, which state was the only 'Exemplar' among landlocked states?",
+          "options": [
+            "Uttar Pradesh",
+            "Haryana",
+            "Telangana",
+            "Madhya Pradesh",
+            "Bihar"
+          ],
+          "answer": 0,
+          "explain": "Uttar Pradesh was the sole landlocked Exemplar; Tamil Nadu was the top coastal state and Delhi the top UT.",
+          "src": "https://www.dtnext.in/news/tamilnadu/tamil-nadu-emerges-as-indias-top-coastal-state-in-centres-leads-2025-logistics-rankings",
+          "level": "core"
+        },
+        {
+          "id": "pat-32-c",
+          "q": "Which state ranked first in FSSAI's 6th State Food Safety Index (2023-24)?",
+          "options": [
+            "Tamil Nadu",
+            "Gujarat",
+            "Jammu & Kashmir",
+            "Kerala",
+            "Goa"
+          ],
+          "answer": 3,
+          "explain": "Kerala was 1st, followed by Tamil Nadu and Jammu & Kashmir; Gujarat got a special mention.",
+          "src": "https://www.fssai.gov.in/upload/uploadfiles/files/Write%20up%20on%20SFSI%20Report%202023-24.pdf",
+          "level": "core"
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "theme": "Gold-linked schemes and gold loans",
+      "facts": [
+        {
+          "text": "**SGBs** are issued by **RBI on behalf of the Government**; interest **2.5%** a year; tenor **8 years**; early exit after the **5th year** on interest dates.",
+          "src": "https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=64030"
+        },
+        {
+          "text": "SGB redemption price: simple average of **IBJA** closing price of **999** purity gold for the previous **3 business days**.",
+          "src": "https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=64030"
+        },
+        {
+          "text": "**No new SGB tranche** since **SGB 2023-24 Series IV (Feb 2024)**.",
+          "src": "https://www.business-standard.com/markets/capital-market-news/sovereign-gold-bond-scheme-2023-24-series-iv-open-for-subscription-from-12th-16th-february-fixed-at-rs-6-263-gm-rbi-124021200199_1.html"
+        },
+        {
+          "text": "**Gold Monetisation Scheme**: the **Medium and Long Term Government Deposits** were discontinued from **26 Mar 2025**; banks may still offer **Short Term** deposits.",
+          "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12801&Mode=0"
+        },
+        {
+          "text": "Gold loans for consumption: maximum LTV **85%** up to **₹2.5 lakh**, **80%** for ₹2.5-5 lakh, **75%** above ₹5 lakh (RBI Directions, 2025; compliance by 1 Apr 2026).",
+          "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12859"
+        }
+      ],
+      "mcqs": [
+        "markets-regulators-027",
+        "markets-regulators-028"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 34,
+      "theme": "Small savings schemes",
+      "facts": [
+        {
+          "text": "Small savings rates **Oct-Dec 2026**: **SSY and SCSS 8.2%** (highest), NSC **7.7%**, KVP 7.5%, MIS 7.4%, PPF **7.1%**.",
+          "src": "https://www.angelone.in/news/personal-finance/finance-minister-announces-small-savings-interest-rates-for-october-december-2026-quarter"
+        },
+        {
+          "text": "Rates are reset every quarter; Jan-Mar 2027 rates were not announced as of 29 Dec 2026 (due by 31 Dec).",
+          "src": "https://www.angelone.in/news/personal-finance/finance-minister-announces-small-savings-interest-rates-for-october-december-2026-quarter"
+        },
+        {
+          "text": "**PPF**: minimum **₹500**, maximum **₹1.5 lakh** a year; matures **15 years** after the year of opening; extendable in 5-year blocks.",
+          "src": "https://sbi.co.in/web/faq-s/faq-public-provident-fund"
+        },
+        {
+          "text": "**Sukanya Samriddhi**: girl under **10** at opening; ₹250 to ₹1.5 lakh a year; deposits for **15 years**, matures **21 years** from opening.",
+          "src": "https://indianbank.bank.in/departments/government-deposit-schemes/"
+        },
+        {
+          "text": "**NSC**: minimum **₹1,000**, **no maximum**; term **5 years**.",
+          "src": "https://indianbank.bank.in/departments/government-deposit-schemes/"
+        },
+        {
+          "text": "**SCSS**: for those **60+** (55-60 for some retirees); maximum deposit **₹30 lakh**.",
+          "src": "https://indianbank.bank.in/departments/government-deposit-schemes/"
+        }
+      ],
+      "mcqs": [
+        "markets-regulators-048",
+        "markets-regulators-049"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 35,
+      "theme": "Financial inclusion: FI-Index, PMJDY, BSBDA, lead bank",
+      "facts": [
+        {
+          "text": "**FI-Index** for March 2026 is **70.0** (67.0 in 2025); scale 0 to 100, no base year.",
+          "src": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63164"
+        },
+        {
+          "text": "FI-Index weights: Access **35%**, **Usage 45%** (highest), Quality **20%**.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=52068"
+        },
+        {
+          "text": "The **Quality** dimension covers **financial literacy, consumer protection**, and inequalities and deficiencies in services.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=52068"
+        },
+        {
+          "text": "**PMJDY** (28 Aug 2014): **59.09 crore** accounts (Aug 2026); RuPay card with accident cover **₹2 lakh**; overdraft **₹10,000**.",
+          "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9716_20260827_14055201.pdf"
+        },
+        {
+          "text": "**BSBDA**: no minimum balance; at least **4 free withdrawals** a month (digital payments not counted); free ATM card; only **one BSBDA** per person across banks.",
+          "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13173"
+        },
+        {
+          "text": "**Lead Bank Scheme**: SLBC is convened quarterly by the convenor bank (members include RBI and NABARD); the **District Collector** chairs the DCC, convened by the **LDM**.",
+          "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13521&Mode=0"
+        }
+      ],
+      "mcqs": [
+        "reports-indices-016",
+        "reports-indices-015",
+        "reports-indices-017",
+        "budget-schemes-024"
+      ],
+      "newMcqs": [
+        {
+          "id": "pat-35-a",
+          "q": "Under RBI rules, a Basic Savings Bank Deposit Account (BSBDA) holder must get at least how many free withdrawals a month (including ATM withdrawals)?",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "Five",
+            "Unlimited"
+          ],
+          "answer": 2,
+          "explain": "At least four free withdrawals a month are allowed; digital payments such as UPI, NEFT and IMPS do not count towards this. No minimum balance is required.",
+          "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13173",
+          "level": "core"
+        },
+        {
+          "id": "pat-35-b",
+          "q": "Under the Lead Bank Scheme, the District Consultative Committee (DCC) is chaired by the:",
+          "options": [
+            "Lead District Manager",
+            "District Collector / District Magistrate",
+            "RBI Regional Director",
+            "NABARD District Development Manager",
+            "Chairman of the Lead Bank"
+          ],
+          "answer": 1,
+          "explain": "The District Collector or DM chairs the DCC; the Lead District Manager convenes it quarterly and chairs the Block Level Bankers' Committee.",
+          "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13521&Mode=0",
+          "level": "core"
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "theme": "UNESCO sites, GI tags and culture",
+      "facts": [
+        {
+          "text": "India has **45** World Heritage Sites (37 cultural, 7 natural, 1 mixed); latest **Sarnath** (25 Jul 2026, 48th session, Busan).",
+          "src": "https://whc.unesco.org/en/statesparties/IN"
+        },
+        {
+          "text": "Recent sites: **Maratha Military Landscapes** (2025, 12 forts), **Moidams** of the Ahom dynasty, Assam (2024); only mixed site **Khangchendzonga NP** (Sikkim).",
+          "src": "https://whc.unesco.org/en/statesparties/IN"
+        },
+        {
+          "text": "India has **17** Intangible Cultural Heritage elements; **Henna** added on **3 Dec 2026**; Deepavali was the 16th.",
+          "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345493"
+        },
+        {
+          "text": "GI tags: **GI of Goods Act, 1999**; **GI Registry in Chennai**; first GI was **Darjeeling Tea**; a GI is valid for **10 years**, renewable.",
+          "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202684942501.pdf"
+        },
+        {
+          "text": "India has **over 800** GI products; **Uttar Pradesh** has the most (**81**, Dec 2025), then Tamil Nadu (76) and Maharashtra (55).",
+          "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202684942501.pdf"
+        },
+        {
+          "text": "**Lucknow** was named a UNESCO **Creative City of Gastronomy** (Oct 2025), India's second after Hyderabad.",
+          "src": "https://india.un.org/en/304416-unesco-enshrines-lucknow-world%E2%80%99s-culinary-map"
+        }
+      ],
+      "mcqs": [
+        "static-gk-015",
+        "static-gk-016",
+        "static-gk-021",
+        "static-gk-017",
+        "static-gk-018"
+      ],
+      "newMcqs": [
+        {
+          "id": "pat-36-a",
+          "q": "The Geographical Indications Registry of India, which has all-India jurisdiction, is located in:",
+          "options": [
+            "Mumbai",
+            "New Delhi",
+            "Kolkata",
+            "Chennai",
+            "Ahmedabad"
+          ],
+          "answer": 3,
+          "explain": "The GI Registry is in Chennai. It works under the GI of Goods (Registration and Protection) Act, 1999, and a GI is valid for 10 years, renewable.",
+          "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202684942501.pdf",
+          "level": "core"
+        },
+        {
+          "id": "pat-36-b",
+          "q": "As of December 2025, which state had the most GI-tagged products?",
+          "options": [
+            "Uttar Pradesh",
+            "Tamil Nadu",
+            "Maharashtra",
+            "Karnataka",
+            "Kerala"
+          ],
+          "answer": 0,
+          "explain": "Uttar Pradesh had 81 GI products, ahead of Tamil Nadu (76) and Maharashtra (55).",
+          "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202684942501.pdf",
+          "level": "core"
+        },
+        {
+          "id": "pat-36-c",
+          "q": "Which was the first product in India to get a Geographical Indication (GI) tag?",
+          "options": [
+            "Basmati Rice",
+            "Mysore Silk",
+            "Darjeeling Tea",
+            "Pochampalli Ikat",
+            "Kashmir Pashmina"
+          ],
+          "answer": 2,
+          "explain": "Darjeeling Tea (West Bengal) was India's first GI-tagged product. GIs are registered at the GI Registry, Chennai, and are valid for 10 years, renewable.",
+          "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202684942501.pdf",
+          "level": "core"
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "theme": "Defence exercises",
+      "facts": [
+        {
+          "text": "Partner nations: **Harimau Shakti** Malaysia, **Mitra Shakti** Sri Lanka, **Surya Kiran** Nepal, **KAZIND** Kazakhstan.",
+          "src": "https://www.tribuneindia.com/news/india/india-nepal-joint-military-exercise-begins-in-rupandehi/"
+        },
+        {
+          "text": "**Yudh Abhyas** (India-USA, 22nd edition, Sep 2026) was held at **Auli**, Uttarakhand, and Mahajan Field Firing Range, Rajasthan.",
+          "src": "https://newsonair.gov.in/india-us-joint-military-exercise-yudh-abhyas-begins-at-auli-in-uttarakhand-mahajan-field-firing-range-in-rajasthan/"
+        },
+        {
+          "text": "**Tarang Shakti 2026** (2nd edition of IAF's multinational air exercise) was held at **Jodhpur**, 26 Sep to 12 Oct 2026.",
+          "src": "https://newsonair.gov.in/tarang-shakti-2026-multinational-air-exercise-to-begin-on-26th-september-in-jodhpur/"
+        },
+        {
+          "text": "India hosted the first **BIMSTEC Maritime Security Exercise** (30 Oct to 3 Nov 2026) in the **Andaman and Nicobar Islands**.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2330850"
+        }
+      ],
+      "mcqs": [
+        "ca-sports-sci-defence-037",
+        "ca-sports-sci-defence-035",
+        "ca-sports-sci-defence-036"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 38,
+      "theme": "Cyclones and weather systems",
+      "facts": [
+        {
+          "text": "**2026 cyclones**: **Arnab** (Bangladesh) and **Murasu** (India) hit Andhra Pradesh; **Akvan** (Iran) crossed near **Gopalpur, Odisha**; **Kaani** (Maldives) formed in December.",
+          "src": "https://en.wikipedia.org/wiki/2026_North_Indian_Ocean_cyclone_season"
+        },
+        {
+          "text": "Names come from a list of **169** (13 each from **13** countries) adopted by the **WMO/ESCAP Panel on Tropical Cyclones** in **April 2020**, used in order.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1619051"
+        },
+        {
+          "text": "As of Dec 2026, the next names after Kaani are **Ngamann** (Myanmar), then **Sail** (Oman) and Sahab (Pakistan).",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1619051"
+        },
+        {
+          "text": "2025 cyclones: **Shakhti** (Sri Lanka), **Montha** (Thailand; Andhra Pradesh landfall, 28 Oct), **Senyar** (UAE), **Ditwah** (Yemen; crossed Sri Lanka).",
+          "src": "https://en.wikipedia.org/wiki/2025_North_Indian_Ocean_cyclone_season"
+        },
+        {
+          "text": "**El Nino** (warm central and eastern equatorial Pacific) usually weakens the Indian monsoon; **La Nina** (cool) usually strengthens it.",
+          "src": "https://mausam.imd.gov.in/imd_latest/FAQ_ENSO_IOD.pdf"
+        },
+        {
+          "text": "**Positive IOD** (western Indian Ocean warmer than eastern) favours above-normal monsoon rain; a **negative IOD** may reduce it.",
+          "src": "https://mausam.imd.gov.in/imd_latest/FAQ_ENSO_IOD.pdf"
+        }
+      ],
+      "mcqs": [],
+      "newMcqs": [
+        {
+          "id": "pat-38-a",
+          "q": "Cyclone Akvan, which crossed the Odisha coast near Gopalpur in November 2026, was named by:",
+          "options": [
+            "Bangladesh",
+            "Maldives",
+            "Iran",
+            "Oman",
+            "Qatar"
+          ],
+          "answer": 2,
+          "explain": "Akvan is Iran's name in the 2020 list. Arnab is from Bangladesh, Murasu from India and Kaani from the Maldives.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1619051",
+          "level": "core"
+        },
+        {
+          "id": "pat-38-b",
+          "q": "Cyclone Kaani (December 2026) used the Maldives' name. Which name is next on the North Indian Ocean list?",
+          "options": [
+            "Sail",
+            "Ngamann",
+            "Gigum",
+            "Upakul",
+            "Biparjoy"
+          ],
+          "answer": 1,
+          "explain": "Names are used in country order: after Kaani (Maldives) comes Ngamann (Myanmar), then Sail (Oman).",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1619051",
+          "level": "core"
+        },
+        {
+          "id": "pat-38-c",
+          "q": "A positive Indian Ocean Dipole (IOD), which generally favours a good Indian monsoon, means:",
+          "options": [
+            "The eastern equatorial Indian Ocean is warmer than the western part",
+            "The central and eastern equatorial Pacific is warmer than normal",
+            "The western equatorial Indian Ocean is warmer than the eastern part",
+            "The Arabian Sea is cooler than the Bay of Bengal",
+            "The eastern Pacific is cooler than normal"
+          ],
+          "answer": 2,
+          "explain": "In a positive IOD the western equatorial Indian Ocean is warmer and the east (near Indonesia) cooler, which aids monsoon rain. Warm central/eastern Pacific is El Nino.",
+          "src": "https://mausam.imd.gov.in/imd_latest/FAQ_ENSO_IOD.pdf",
+          "level": "core"
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "theme": "Trade agreements and trade policy",
+      "facts": [
+        {
+          "text": "**India-EU FTA** signed in **Brussels** on **16 Dec 2026** (talks concluded 27 Jan 2026); not yet in force, awaits European Parliament consent.",
+          "src": "https://newsonair.gov.in/india-and-european-union-sign-landmark-free-trade-agreement-in-brussels-in-presence-of-pm-modi-european-commission-president-and-european-council-president/"
+        },
+        {
+          "text": "In force: **EFTA TEPA** 1 Oct 2025, **Oman CEPA** 1 Jun 2026, **UK CETA** 15 Jul 2026, **New Zealand FTA** 20 Oct 2026.",
+          "src": "https://www.tribuneindia.com/news/business/india-unlocked-global-trade-doors-with-mega-pacts-in-2026"
+        },
+        {
+          "text": "**India-US interim trade agreement**: joint statement on 14 Dec 2026 (US time), not yet signed; headline US tariff **17%**.",
+          "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350526"
+        },
+        {
+          "text": "**India-Canada CEPA** talks concluded **12 Dec 2026** in **Ottawa**; target **CAD 70 bn** trade by 2030; signing planned in 2027.",
+          "src": "https://international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx"
+        },
+        {
+          "text": "**Foreign Trade Policy 2023** (31 Mar 2023) is open-ended; aims at **USD 2 trillion** exports by 2030.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1912572"
+        },
+        {
+          "text": "FTP 2023 has **4 pillars**: Incentive to Remission, Export promotion through collaboration, Ease of doing business, and Emerging areas.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1912572"
+        },
+        {
+          "text": "FTP 2023 added **Faridabad, Mirzapur, Moradabad and Varanasi** as Towns of Export Excellence (on top of 39).",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1912572"
+        }
+      ],
+      "mcqs": [
+        "intl-orgs-001",
+        "intl-orgs-012",
+        "intl-orgs-011",
+        "intl-orgs-014",
+        "intl-orgs-005"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 40,
+      "theme": "Headquarters, capitals and currencies",
+      "facts": [
+        {
+          "text": "HQs: **SIDBI Lucknow**, **NHB New Delhi**, **NaBFID Mumbai**, **IRDAI Hyderabad**, NABARD Mumbai.",
+          "src": "https://www.sidbi.in/about.php"
+        },
+        {
+          "text": "The **Geological Survey of India** (set up **1851**) has its central HQ in **Kolkata**.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1803142"
+        },
+        {
+          "text": "International HQs: **BIS Basel**, WTO and WHO Geneva, ADB Manila, AIIB Beijing, NDB Shanghai.",
+          "src": "https://www.bis.org/about/index.htm"
+        },
+        {
+          "text": "**South Africa** has three capitals: **Pretoria** (administrative), **Cape Town** (legislative), **Bloemfontein** (judicial); currency **rand**.",
+          "src": "https://dirco.gov.za/uk/south-africa-at-a-glance/"
+        },
+        {
+          "text": "Currencies: Bhutan **Ngultrum**, Bangladesh taka, Myanmar kyat, Maldives rufiyaa, Kazakhstan tenge.",
+          "src": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml"
+        },
+        {
+          "text": "**Bulgaria** joined the euro on **1 Jan 2026**, replacing the **lev** (21st euro area member).",
+          "src": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html"
+        }
+      ],
+      "mcqs": [
+        "markets-regulators-009",
+        "static-gk-012",
+        "static-gk-043",
+        "markets-regulators-002",
+        "static-gk-044"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 41,
+      "theme": "Urban co-operative banks",
+      "facts": [
+        {
+          "text": "UCB tiers by deposits: Tier 1 up to **₹100 crore**, Tier 2 ₹100-1,000 crore, Tier 3 ₹1,000-10,000 crore, Tier 4 above **₹10,000 crore**.",
+          "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13030"
+        },
+        {
+          "text": "Minimum CRAR: **9%** for Tier 1 UCBs, **12%** for Tiers 2 to 4 (glide path ended 31 Mar 2026).",
+          "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13030"
+        },
+        {
+          "text": "Individual housing loan cap per unit: Tier 1 **₹60 lakh**, Tier 2 **₹1.40 crore**, Tier 3 **₹2 crore**, Tier 4 **₹3 crore**.",
+          "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13028&Mode=0"
+        },
+        {
+          "text": "UCB exposure limits: **15%** of Tier 1 capital for a single borrower, **25%** for a group.",
+          "src": "https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13024"
+        },
+        {
+          "text": "UCB priority sector target: **60%** of ANBC (micro enterprises 7.5%, weaker sections 12%).",
+          "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0"
+        },
+        {
+          "text": "Final **UCB Licensing Guidelines** (30 Nov 2026) end a freeze since **2004**: net worth **₹300 crore**, deposits **₹10,000 crore**, CRAR **12%**, 10+ years.",
+          "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13772&Mode=0"
+        },
+        {
+          "text": "**Mission SAKSHAM** (Sahkari Bank Kshamta Nirman): RBI's UCB training drive, launched **28 Apr 2026**, to train about **1.40 lakh** people.",
+          "src": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62639"
+        }
+      ],
+      "mcqs": [
+        "banking-regulation-009",
+        "rbi-in-news-009",
+        "rbi-in-news-010",
+        "rbi-in-news-008"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 42,
+      "theme": "All-India Financial Institutions",
+      "facts": [
+        {
+          "text": "RBI regulates five **AIFIs**: **EXIM Bank, NABARD, SIDBI, NHB and NaBFID** (AIFI Directions, 28 Nov 2025).",
+          "src": "https://www.rbi.org.in/ScriptS/BS_ViewMasDirections.aspx?id=12984"
+        },
+        {
+          "text": "**DICGC** and **ECGC** are not on RBI's AIFI list; DICGC is RBI's deposit-insurance subsidiary.",
+          "src": "https://www.rbi.org.in/ScriptS/BS_ViewMasDirections.aspx?id=12984"
+        },
+        {
+          "text": "**NABARD**: set up **12 Jul 1982** on the **CRAFICARD** committee's advice (chair B. Sivaraman); HQ Mumbai; refinances and supervises RRBs and co-op banks.",
+          "src": "https://financialservices.gov.in/nabard"
+        },
+        {
+          "text": "**SIDBI** (2 Apr 1990, **Lucknow**) is the apex MSME bank; **MUDRA** is its subsidiary.",
+          "src": "https://www.sidbi.in/about.php"
+        },
+        {
+          "text": "**NHB** (9 Jul 1988, New Delhi): regulation of housing finance companies moved to **RBI** on **9 Aug 2019**.",
+          "src": "https://www.nhb.org.in/about-us/"
+        },
+        {
+          "text": "**NaBFID** is the DFI for infrastructure, in business from **29 Dec 2022**, HQ Mumbai.",
+          "src": "https://nabfid.org/uploads/files/FinalAnnualReportFY2025-26.pdf"
+        },
+        {
+          "text": "**IIFCL** (5 Jan 2006) is a wholly owned Government company, registered with RBI as an **NBFC-ND-IFC** since Sep 2013, not an AIFI.",
+          "src": "https://financialservices.gov.in/iifcl"
+        }
+      ],
+      "mcqs": [
+        "markets-regulators-018",
+        "markets-regulators-008",
+        "markets-regulators-011",
+        "markets-regulators-010",
+        "markets-regulators-009"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 43,
+      "theme": "RBI as an institution",
+      "facts": [
+        {
+          "text": "**Capital ₹5 crore** (Section 4, RBI Act), fully owned by the **Government of India** since nationalisation in **1949**.",
+          "src": "https://www.indiacode.nic.in/bitstream/123456789/2398/1/english1934.pdf"
+        },
+        {
+          "text": "Set up **1 April 1935** under the **RBI Act, 1934**; Central Office first in **Kolkata**, in **Mumbai from 1937**.",
+          "src": "https://rbi.org.in/Scripts/AboutUsDisplay.aspx"
+        },
+        {
+          "text": "Accounting year moved from July-June to **April-March**; **2020-21 was a 9-month transition year** (Jul 2020 to Mar 2021).",
+          "src": "https://www.business-standard.com/amp/article/economy-policy/rbi-to-sync-its-accounting-year-with-govt-s-fiscal-year-from-2020-21-120021501346_1.html"
+        },
+        {
+          "text": "Central Board meets **at least 6 times a year**; the **Board for Financial Supervision (BFS)** was set up in **Nov 1994**.",
+          "src": "https://rbi.org.in/Scripts/AboutUsDisplay.aspx"
+        },
+        {
+          "text": "Publications: **Annual Report** yearly (late May); **Trend and Progress** yearly, statutory under **Sec 36(2) BR Act**; **FSR** half-yearly (June, December); **MPR** half-yearly (April, October).",
+          "src": "https://www.rbi.org.in/Scripts/FSReports.aspx"
+        },
+        {
+          "text": "**Department of Regulation** is under DG **S C Murmu**; Poonam Gupta has monetary policy, Swaminathan J supervision, Rohit Jain foreign exchange (May 2026 allocation).",
+          "src": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62682"
+        },
+        {
+          "text": "Five wholly owned subsidiaries: **DICGC, BRBNMPL, ReBIT, IFTAS, RBIH**; stakes in NABARD and NHB were sold in 2019.",
+          "src": "https://rbi.org.in/Scripts/AboutUsDisplay.aspx"
+        }
+      ],
+      "mcqs": [
+        "rbi-basics-005",
+        "rbi-basics-003",
+        "reports-indices-014",
+        "reports-indices-002",
+        "rbi-basics-038"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 44,
+      "theme": "Farmer schemes: PM-KISAN, PM-KUSUM, PMFBY",
+      "facts": [
+        {
+          "text": "**PM-KISAN** (24 Feb 2019): **₹6,000 a year in 3 instalments**; 24th instalment **30 Oct 2026** from **Banaskantha, Gujarat**; continued to **2030-31** (₹3,15,614 crore).",
+          "src": "https://ddnews.gov.in/en/pm-kisan-over-%e2%82%b918690-crore-transferred-to-more-than-9-34-crore-farmers-under-24th-instalment-cumulative-disbursement-crosses-%e2%82%b94-64-lakh-crore/"
+        },
+        {
+          "text": "**Not eligible for PM-KISAN**: institutional landholders; present or former constitutional post holders, ministers, MPs, MLAs, mayors, district panchayat chairpersons.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1575610"
+        },
+        {
+          "text": "Also excluded: serving or retired government employees, pensioners getting **₹10,000 or more a month**, last year's **income-tax payers**, practising doctors, engineers, lawyers, CAs, architects (MTS/Group D staff are not excluded).",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1575610"
+        },
+        {
+          "text": "**PM-KUSUM** (MNRE, March 2019): **A** 10,000 MW of farm solar plants up to **2 MW**; **B** **14 lakh standalone solar pumps**; **C** solarising **35 lakh grid-connected pumps** and feeders.",
+          "src": "https://eparlib.sansad.in/bitstream/123456789/3010028/1/AU5103_2xN2cy.pdf"
+        },
+        {
+          "text": "PM-KUSUM central aid for pumps: **30%** (**50%** in the North-East, hill States and islands). As of Dec 2026, **Component A and C** projects must finish by **31 Mar 2027**, no further extension.",
+          "src": "https://solarquarter.com/2026/11/28/mnre-extends-pm-kusum-financial-closure-deadline-to-december-31-2026-sets-final-project-completion-date-for-march-2027/"
+        },
+        {
+          "text": "**PMFBY** (Feb 2016): farmer premium **2% Kharif, 1.5% Rabi, 5%** commercial/horticulture; Centre:State **50:50** (**90:10** in NE and Himalayan States).",
+          "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
+        },
+        {
+          "text": "**West Bengal rejoined PMFBY from Kharif 2026**; Bihar returns from Rabi 2026-27.",
+          "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
+        }
+      ],
+      "mcqs": [
+        "budget-schemes-032",
+        "budget-schemes-033",
+        "budget-schemes-034",
+        "budget-schemes-031"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 45,
+      "theme": "Farm output leaders and MSP",
+      "facts": [
+        {
+          "text": "**MSP rule**: at least **1.5 times** the all-India weighted average cost of production (Union Budget **2018-19**).",
+          "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260617"
+        },
+        {
+          "text": "**Kharif 2026-27** (13 May 2026): **common paddy ₹2,441** a quintal (+₹72); highest MSP **sesamum ₹10,346**; biggest rise **sunflower seed (+₹622)**.",
+          "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260617"
+        },
+        {
+          "text": "**Rabi 2027-28** (30 Sep 2026): **wheat ₹2,610** (+₹25); biggest rise **safflower (+₹675)**; highest rabi MSP **masur (lentil) ₹7,390**; wheat has the highest margin over cost (**106%**).",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329868"
+        },
+        {
+          "text": "**Rice**: top state **Uttar Pradesh**, then **Telangana** and **West Bengal** (2025-26 third advance estimates; UP also top in 2024-25).",
+          "src": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/58T_HSI30112026A1BED76B617744BD8C5DE9F87CE98624.PDF"
+        },
+        {
+          "text": "**Wheat**: top state **Uttar Pradesh**, then **Madhya Pradesh** and **Punjab** (2025-26 third advance estimates).",
+          "src": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/59T_HSI301120265AE9D03CD18948C2B2E3FFEB3D0C62A9.PDF"
+        },
+        {
+          "text": "**Final estimates 2025-26** (26 Nov 2026): record foodgrains **3,785.38 lakh tonnes**; rice a record **1,551.54 lakh tonnes**; wheat **1,220.64 lakh tonnes**.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342093"
+        }
+      ],
+      "mcqs": [],
+      "newMcqs": [
+        {
+          "id": "pat-45-a",
+          "q": "Which crop has the highest Minimum Support Price among Kharif crops for marketing season 2026-27?",
+          "options": [
+            "Nigerseed",
+            "Sesamum",
+            "Cotton (long staple)",
+            "Moong",
+            "Tur (Arhar)"
+          ],
+          "answer": 1,
+          "explain": "Sesamum has the highest MSP at ₹10,346 a quintal, ahead of nigerseed (₹10,052). Sunflower seed got the biggest rise (₹622).",
+          "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260617",
+          "level": "core"
+        },
+        {
+          "id": "pat-45-b",
+          "q": "Consider the following about the Rabi MSPs for marketing season 2027-28:\nI. Wheat MSP is ₹2,610 a quintal.\nII. Safflower got the highest absolute increase.\nIII. Wheat has the highest MSP among rabi crops.\nWhich of the above is/are correct?",
+          "options": [
+            "I only",
+            "I and II only",
+            "II and III only",
+            "I and III only",
+            "I, II and III"
+          ],
+          "answer": 1,
+          "explain": "Wheat is ₹2,610 (+₹25) and safflower got the biggest rise (+₹675). III is wrong: masur (lentil) has the highest rabi MSP at ₹7,390.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329868",
+          "level": "core"
+        },
+        {
+          "id": "pat-45-c",
+          "q": "As per state-wise data from the Ministry of Agriculture (2025-26 third advance estimates), which state is India's largest producer of rice?",
+          "options": [
+            "West Bengal",
+            "Punjab",
+            "Telangana",
+            "Uttar Pradesh",
+            "Andhra Pradesh"
+          ],
+          "answer": 3,
+          "explain": "Uttar Pradesh leads with about 198 lakh tonnes, ahead of Telangana and West Bengal. UP also led in 2024-25.",
+          "src": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/58T_HSI30112026A1BED76B617744BD8C5DE9F87CE98624.PDF",
+          "level": "core"
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "theme": "Basel III and systemic importance",
+      "facts": [
+        {
+          "text": "India's Basel III minimums: **CET1 5.5%**, Tier 1 **7%**, **CRAR 9%** + **CCB 2.5%** = **11.5%** (Basel global: 10.5%).",
+          "src": "https://rbi.org.in/scriptS/BS_ViewMasDirections.aspx?id=13159"
+        },
+        {
+          "text": "**Leverage ratio**: **4% for D-SIBs, 3.5% for other banks** (since Oct 2019); revised exposure rules from **1 Apr 2027**.",
+          "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13743"
+        },
+        {
+          "text": "**LCR** and **NSFR**: **100%** each; LCR covers **30 days** of stressed outflows, NSFR a **one-year** horizon.",
+          "src": "https://www.rbi.org.in/ScriptS/BS_ViewMasDirections.aspx?id=13147"
+        },
+        {
+          "text": "**Basel III norms do not apply to RRBs**; ECL and PCA frameworks also exclude SFBs, Payments Banks, LABs and RRBs.",
+          "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13637"
+        },
+        {
+          "text": "**D-SIB list (23 Nov 2026)**: **SBI bucket 4** (+0.80% CET1), **HDFC Bank bucket 2** (+0.40%), **ICICI Bank bucket 1** (+0.20%).",
+          "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64025"
+        },
+        {
+          "text": "**CCyB** (0 to 2.5%) has **never been activated**; RBI said on 18 May 2026 it was not necessary.",
+          "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62756"
+        },
+        {
+          "text": "**D-SII insurers** (IRDAI list of **2 Apr 2026**, for **2025-26**): **LIC, GIC Re, New India Assurance**, unchanged from the previous year.",
+          "src": "https://teamleaseregtech.com/updates/article/54414/irdai-domestic-systemically-important-insurers-d-siis-fy-2025-26/"
+        }
+      ],
+      "mcqs": [
+        "banking-regulation-018",
+        "rbi-in-news-017",
+        "banking-regulation-021",
+        "rbi-in-news-018",
+        "banking-regulation-019"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 47,
+      "theme": "Hosts of upcoming sports events",
+      "facts": [
+        {
+          "text": "**CWG 2030: Ahmedabad**, awarded at Glasgow on **26 Nov 2025**; India's 2nd CWG after Delhi 2010.",
+          "src": "https://www.newsonair.gov.in/ahmedabad-to-host-2030-commonwealth-games"
+        },
+        {
+          "text": "**Asian Games**: **Doha 2030**, **Riyadh 2034** (both awarded by the OCA on 16 Dec 2020). 2026 edition was **Aichi-Nagoya**.",
+          "src": "https://www.aljazeera.com/news/2020/12/16/doha-to-host-2030-asian-games-riyadh-2034-edition"
+        },
+        {
+          "text": "**Winter Olympics and Paralympics**: **French Alps 2030**, **Salt Lake City-Utah 2034** (IOC Session, Paris, 24 Jul 2024).",
+          "src": "https://olympics.com/ioc/becoming-an-olympic-games-host/2030-2034-host-election"
+        },
+        {
+          "text": "**FIFA Women's World Cup 2027: Brazil**, 32 teams, 8 host cities; opener and final at the **Maracanã**, Rio.",
+          "src": "https://inside.fifa.com/en/news/womens-world-cup-2027-brazil-maracana-match-schedule-unveiled"
+        },
+        {
+          "text": "**ICC Men's ODI World Cup 2027**: **South Africa, Zimbabwe, Namibia**, 14 teams, **2 Oct to 21 Nov 2027**; final in **Johannesburg**.",
+          "src": "https://www.icc-cricket.com/media-releases/fixture-schedule-announced-for-icc-men-s-cricket-world-cup-2027"
+        },
+        {
+          "text": "**2036 Olympics**: India's **Ahmedabad** bid is in the IOC's **Continuous Dialogue** phase (as of Dec 2026).",
+          "src": "https://www.aljazeera.com/sports/2026/11/27/india-upbeat-about-first-olympics-after-very-good-2036-presentation"
+        }
+      ],
+      "mcqs": [
+        "ca-sports-sci-defence-014",
+        "ca-sports-sci-defence-007",
+        "ca-sports-sci-defence-015"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 48,
+      "theme": "RTGS and NEFT rules",
+      "facts": [
+        {
+          "text": "**RTGS**: minimum **₹2 lakh**, **no upper limit**; gross settlement in real time; **24x7 since 14 Dec 2020**.",
+          "src": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=65"
+        },
+        {
+          "text": "**NEFT**: **no minimum or maximum** set by RBI; net settlement in **half-hourly batches**; **24x7 since 16 Dec 2019**.",
+          "src": "https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=60"
+        },
+        {
+          "text": "Both **RTGS and NEFT are run by RBI**; NEFT allows walk-in **cash remittance up to ₹50,000** per transaction.",
+          "src": "https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=60"
+        },
+        {
+          "text": "An RTGS transaction is identified by a **22-character UTR** (Unique Transaction Reference).",
+          "src": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=65"
+        },
+        {
+          "text": "RTGS: beneficiary bank must credit within **30 minutes**; RBI waived its own charges from **1 Jul 2019**; inward transfers are free.",
+          "src": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=65"
+        },
+        {
+          "text": "By value, **RTGS** had the largest share (**68.3%**) of payments in H1 2026; UPI led by volume (86.7%).",
+          "src": "https://newsonair.gov.in/upi-continues-to-dominate-indias-digital-payment-ecosystem-rbi/"
+        }
+      ],
+      "mcqs": [
+        "payments-001",
+        "payments-003",
+        "payments-002",
+        "reports-indices-020"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 49,
+      "theme": "Deposit insurance (DICGC)",
+      "facts": [
+        {
+          "text": "Cover: **₹5 lakh per depositor per bank** (principal plus interest), since **4 Feb 2020**; DICGC Act **1961**, wholly owned by RBI.",
+          "src": "https://dicgc.org.in/FAQs"
+        },
+        {
+          "text": "**Section 18A**: depositors of a bank under restrictions are paid within **90 days**.",
+          "src": "https://dicgc.org.in/FAQs"
+        },
+        {
+          "text": "**Not insured**: deposits of Central/State Governments, foreign governments, **inter-bank** deposits, deposits received **outside India**; **PACS** are not covered.",
+          "src": "https://dicgc.org.in/FAQs"
+        },
+        {
+          "text": "Premium is paid by the **bank**, not the depositor; **risk-based premium** from **1 Apr 2026** replaced the flat **12 paise per ₹100**.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62183"
+        },
+        {
+          "text": "**LABs, Payments Banks** and UCBs under SAF/PCA still pay the flat card rate; RRBs are insured.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62183"
+        },
+        {
+          "text": "**Daava Soochak** (DICGC, **28 Aug 2024**): online **claim status tracker**; depositors enter the mobile number registered with their bank.",
+          "src": "https://dicgc.org.in/sites/default/files/2024-09/PR_DaavaSoochak.pdf"
+        }
+      ],
+      "mcqs": [
+        "rbi-basics-034",
+        "banking-regulation-040",
+        "banking-regulation-038",
+        "rbi-basics-035",
+        "banking-regulation-039"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 50,
+      "theme": "CRR and SLR",
+      "facts": [
+        {
+          "text": "**CRR 3% of NDTL**, under **Section 42 of the RBI Act**; reached 3% from the fortnight of **29 Nov 2025** (from 4% in four steps); unchanged in 2026.",
+          "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160"
+        },
+        {
+          "text": "RBI pays **no interest** on CRR balances.",
+          "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160"
+        },
+        {
+          "text": "**SLR 18% of NDTL**, under **Section 24 of the BR Act**; RBI can raise it up to **40%**.",
+          "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160"
+        },
+        {
+          "text": "SLR is kept **daily**: SLR assets must not be below 18% **at the close of business on any day**.",
+          "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160"
+        },
+        {
+          "text": "**Daily CRR minimum**: raised to **99%** of the requirement from **16 Oct 2026**, back to **90%** from **1 Dec 2026**.",
+          "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13759"
+        },
+        {
+          "text": "Penal interest on a CRR shortfall: **Bank Rate + 3 = 9.25%** (Bank Rate 6.25% since Dec 2026).",
+          "src": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13777"
+        }
+      ],
+      "mcqs": [
+        "monetary-policy-034",
+        "monetary-policy-036",
+        "monetary-policy-037",
+        "monetary-policy-035",
+        "monetary-policy-038"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 51,
+      "theme": "Small finance banks",
+      "facts": [
+        {
+          "text": "New **SFB licence** (2025 on-tap guidelines): net worth **₹300 crore** (UCBs converting: **₹150 crore**, rising to ₹300 crore in 5 years).",
+          "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13135"
+        },
+        {
+          "text": "SFB rules: **50% of loans up to ₹25 lakh**; promoters **40% for 5 years**; **list within 8 years**; 25% of outlets in unbanked rural centres.",
+          "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13135"
+        },
+        {
+          "text": "**PSL target for SFBs: 60% of ANBC**, cut from 75% in June 2025.",
+          "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0"
+        },
+        {
+          "text": "**SFB to universal bank** (amended **3 Dec 2026**): **5 years** record, net worth **₹1,000 crore**, average assets **₹50,000 crore**, GNPA up to 3%, NNPA up to 1%, listed shares.",
+          "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13774&Mode=0"
+        },
+        {
+          "text": "**AU Small Finance Bank** was the first SFB to get in-principle approval to become a universal bank (**7 Aug 2025**).",
+          "src": "https://www.business-standard.com/industry/banking/rbi-removes-nofhc-requirement-for-au-sfb-s-transition-to-universal-bank-126030700839_1.html"
+        },
+        {
+          "text": "India had **11 SFBs** at end-March 2026; **Fino** was the first Payments Bank cleared to become an SFB (5 Dec 2025).",
+          "src": "https://dicgc.org.in/sites/default/files/2026-05/safety-net-dicgc-newsletter-issue-5.pdf"
+        }
+      ],
+      "mcqs": [
+        "banking-regulation-012",
+        "banking-regulation-013",
+        "rbi-in-news-015",
+        "rbi-in-news-016",
+        "banking-regulation-015"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 52,
+      "theme": "Payments banks and Local Area Banks",
+      "facts": [
+        {
+          "text": "**Payments Bank** balance cap: **₹2 lakh per customer** (raised from ₹1 lakh in April 2021).",
+          "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12074&Mode=0"
+        },
+        {
+          "text": "Payments Banks **cannot lend** and **cannot issue credit cards**; they may issue **debit/ATM cards**.",
+          "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=32615"
+        },
+        {
+          "text": "**Paytm Payments Bank**: licence cancelled **24 Apr 2026** under **Sec 22(4), BR Act**; Delhi HC winding-up orders in July 2026. **5** Payments Banks remain.",
+          "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63249"
+        },
+        {
+          "text": "**Local Area Banks** (1996 guidelines): minimum capital **₹5 crore**, area of operation **three contiguous districts**. India has **2 LABs** (Mar 2026).",
+          "src": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=2856"
+        },
+        {
+          "text": "For LABs, a **bulk deposit** is a single rupee term deposit of **₹1 crore and above** (LAB interest-rate Directions, 2025).",
+          "src": "https://www.rbi.org.in/SCRIPTs/BS_ViewMasDirections.aspx?id=13079"
+        },
+        {
+          "text": "LABs and Payments Banks pay DICGC's **flat card-rate premium**, not the risk-based premium.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62183"
+        }
+      ],
+      "mcqs": [
+        "banking-regulation-016",
+        "banking-news-028",
+        "rbi-basics-026",
+        "banking-news-027",
+        "banking-regulation-039"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 53,
+      "theme": "Priority sector lending",
+      "facts": [
+        {
+          "text": "**Total PSL target**: domestic SCBs **40% of ANBC**; **RRBs 75%**; **SFBs 60%**; **UCBs 60%**.",
+          "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0"
+        },
+        {
+          "text": "Sub-targets for SCBs: **agriculture 18%** (small and marginal farmers **10%**, non-corporate farmers 14%), **micro enterprises 7.5%**, **weaker sections 12%**.",
+          "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0"
+        },
+        {
+          "text": "Weaker-sections target is **15%** for RRBs and 12% for others.",
+          "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0"
+        },
+        {
+          "text": "**Education loans** up to **₹25 lakh** qualify; collateral-free MSE loan limit raised to **₹20 lakh** from 1 Apr 2026.",
+          "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0"
+        },
+        {
+          "text": "**PSLCs**: four kinds (Agriculture, SF/MF, Micro Enterprises, General); traded on **e-Kuber**; expire **31 March**; **no transfer of credit risk**.",
+          "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0"
+        }
+      ],
+      "mcqs": [
+        "banking-regulation-034",
+        "banking-regulation-032",
+        "banking-regulation-033",
+        "banking-regulation-036",
+        "banking-regulation-035"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 54,
+      "theme": "Customer grievance: RBI Ombudsman",
+      "facts": [
+        {
+          "text": "**RB-IOS 2026**, issued **16 Jan 2026**, effective **1 Jul 2026**; replaced the **RB-IOS 2021**.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62052"
+        },
+        {
+          "text": "**RB-IOS 2021** (launched by PM Modi, **12 Nov 2021**): **One Nation One Ombudsman**; merged the Banking Ombudsman Scheme **2006**, NBFC Ombudsman Scheme **2018** and Digital Transactions Ombudsman Scheme **2019**.",
+          "src": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=52549"
+        },
+        {
+          "text": "No limit on the disputed amount; compensation up to **₹30 lakh** consequential loss (was ₹20 lakh) and **₹3 lakh** for harassment and expenses.",
+          "src": "https://www.canarabank.bank.in/documents/d/guest/salient-features-of-the-scheme-2026"
+        },
+        {
+          "text": "**NBFCs covered**: deposit-taking ones, or those with customer interface and assets of **₹100 crore and above**; non-scheduled UCBs with deposits of **₹50 crore** and above.",
+          "src": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=153"
+        },
+        {
+          "text": "Complain to the entity first; go to the Ombudsman if no reply in **30 days** or unhappy, within **90 days**; filing is **free**.",
+          "src": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=153"
+        },
+        {
+          "text": "Physical complaints go to the **CRPC, RBI Chandigarh**; appeals against an award within **30 days**.",
+          "src": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=153"
+        }
+      ],
+      "mcqs": [
+        "banking-regulation-041"
+      ],
+      "newMcqs": [
+        {
+          "id": "pat-54-a",
+          "q": "The Reserve Bank - Integrated Ombudsman Scheme, 2021, which RB-IOS 2026 replaced, merged three earlier schemes. Which of the following was NOT one of them?",
+          "options": [
+            "Banking Ombudsman Scheme, 2006",
+            "Ombudsman Scheme for Non-Banking Financial Companies, 2018",
+            "Ombudsman Scheme for Digital Transactions, 2019",
+            "Insurance Ombudsman Rules, 2017",
+            "None of the above; all three were merged"
+          ],
+          "answer": 3,
+          "explain": "RB-IOS 2021 (12 Nov 2021) merged the Banking Ombudsman Scheme 2006, the NBFC Ombudsman Scheme 2018 and the Digital Transactions Ombudsman Scheme 2019. Insurance ombudsmen come under the Government's rules, not RBI.",
+          "src": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=52549",
+          "level": "core"
+        },
+        {
+          "id": "pat-54-b",
+          "q": "Under the Reserve Bank - Integrated Ombudsman Scheme, 2026, a non-deposit-taking NBFC with customer interface is covered if its asset size is at least:",
+          "options": [
+            "₹50 crore",
+            "₹100 crore",
+            "₹500 crore",
+            "₹1,000 crore",
+            "Any size; all NBFCs are covered"
+          ],
+          "answer": 1,
+          "explain": "NBFCs that accept deposits, or have customer interface with assets of ₹100 crore and above, are covered. ₹50 crore is the deposit threshold for non-scheduled UCBs.",
+          "src": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=153",
+          "level": "core"
+        }
+      ]
+    },
+    {
+      "rank": 55,
+      "theme": "Currency management",
+      "facts": [
+        {
+          "text": "Note presses: **Nashik, Dewas** (Government, via **SPMCIL**); **Mysuru, Salboni** (RBI, via its subsidiary **BRBNMPL**).",
+          "src": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=136"
+        },
+        {
+          "text": "Mints (SPMCIL): **Mumbai, Hyderabad, Kolkata, Noida**.",
+          "src": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=136"
+        },
+        {
+          "text": "**Coins** and the **Re 1 note** are issued by the **Government** (Coinage Act, **2011**); RBI only distributes coins.",
+          "src": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=136"
+        },
+        {
+          "text": "RBI's sole right to issue banknotes: **Section 22, RBI Act**.",
+          "src": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=136"
+        },
+        {
+          "text": "Legal tender: coins of **₹1 and above up to ₹1,000** per transaction; **50 paise up to ₹10**.",
+          "src": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=136"
+        },
+        {
+          "text": "Highest note ever: **₹10,000** (first printed 1938, demonetised 1946 and 1978).",
+          "src": "https://rbi.org.in/Scripts/AboutUsDisplay.aspx"
+        }
+      ],
+      "mcqs": [
+        "rbi-basics-029",
+        "rbi-basics-031",
+        "rbi-basics-030",
+        "static-gk-042",
+        "rbi-basics-019"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 56,
+      "theme": "Recovery laws: SARFAESI, DRT, IBC",
+      "facts": [
+        {
+          "text": "**SARFAESI Act, 2002**: secured lenders enforce security **without going to court**; not for loans of **₹1 lakh or less**.",
+          "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12930"
+        },
+        {
+          "text": "**NBFCs** with assets of **₹100 crore+** may use SARFAESI for secured loans of **₹20 lakh and above** (cut from ₹50 lakh in Feb 2021).",
+          "src": "https://www.taxscan.in/govt-notifies-reduction-in-loan-limit-for-debt-recovery-for-nbfcs-from-rs-50-lakhs-to-20-lakhs-read-notification/100992"
+        },
+        {
+          "text": "**CERSAI** runs the Central Registry under the SARFAESI Act; ARCs need **Net Owned Fund ₹300 crore**.",
+          "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=6356&Mode=0"
+        },
+        {
+          "text": "**39 DRTs** and **5 DRATs** work under the **RDB Act, 1993**; minimum claim in a DRT **₹20 lakh** (from ₹10 lakh, Sep 2018).",
+          "src": "https://financialservices.gov.in/drt-drat"
+        },
+        {
+          "text": "**IBC, 2016**: minimum default **₹1 crore** (since 24 Mar 2020); resolution **180 + 90 days**, outer limit **330 days**; NCLT for companies; regulator **IBBI**.",
+          "src": "https://ibclaw.in/president-assents-to-insolvency-and-bankruptcy-code-amendment-act-2026/"
+        },
+        {
+          "text": "**IBC (Amendment) Act, 2026** adds a **Creditor-Initiated Insolvency Resolution Process (CIIRP)**; not yet in force as of Dec 2026.",
+          "src": "https://ibclaw.in/president-assents-to-insolvency-and-bankruptcy-code-amendment-act-2026/"
+        }
+      ],
+      "mcqs": [
+        "banking-regulation-051",
+        "banking-regulation-052",
+        "markets-regulators-014",
+        "banking-regulation-050"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 57,
+      "theme": "Housing schemes (PMAY)",
+      "facts": [
+        {
+          "text": "**PMAY-Gramin** (FY 2024-25 to 2028-29): **2 crore** more rural houses; outlay **₹3,06,137 crore**.",
+          "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2043921"
+        },
+        {
+          "text": "PMAY-G unit assistance: **₹1.20 lakh** a house in plains, **₹1.30 lakh** in NE and hill States (also J&K, Ladakh).",
+          "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2043921"
+        },
+        {
+          "text": "**PMAY-Urban 2.0** (approved Aug 2024): **1 crore** urban houses; Government assistance **₹2.30 lakh crore**.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2043924"
+        },
+        {
+          "text": "PMAY-U 2.0 has four verticals: **BLC**, **AHP**, **ARH** (rental) and **ISS** (Interest Subsidy Scheme).",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2043924"
+        },
+        {
+          "text": "**ISS**: **4%** interest subsidy on the first **₹8 lakh** of a loan up to ₹25 lakh (house up to ₹35 lakh); maximum **₹1.80 lakh**.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2043924"
+        },
+        {
+          "text": "ISS income limits: **EWS** up to ₹3 lakh, **LIG** ₹3 to 6 lakh, **MIG** ₹6 to 9 lakh a year.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2043924"
+        },
+        {
+          "text": "**CLSS** (Credit Linked Subsidy Scheme) of the first PMAY-U gave EWS/LIG a **6.5%** subsidy, up to **₹2.67 lakh** a house; it ran till **31 Mar 2022**.",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1907659"
+        }
+      ],
+      "mcqs": [
+        "budget-schemes-047",
+        "budget-schemes-048"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 58,
+      "theme": "CPSE status: Maharatna / Navratna",
+      "facts": [
+        {
+          "text": "**IRFC** became India's **15th Maharatna** on **10 Dec 2026**, the first under the Ministry of Railways (as of Dec 2026).",
+          "src": "https://www.angelone.in/news/stocks/indian-railway-finance-corporation-irfc-granted-maharatna-status-by-government-of-india"
+        },
+        {
+          "text": "IRFC had been a **Navratna** since **Mar 2025**; its rise from Miniratna to Maharatna in about **21 months** is the fastest since the category began in 2010.",
+          "src": "https://psuwatch.com/newsupdates/irfc-becomes-1st-railways-psu-to-get-maharatna-status-achieves-fastest-upgrade-in-21-months"
+        },
+        {
+          "text": "The other 14 Maharatnas: BHEL, BPCL, Coal India, GAIL, **HAL**, HPCL, IOCL, NTPC, ONGC, Oil India, PFC, Power Grid, REC, SAIL.",
+          "src": "https://www.dpe.gov.in/static/uploads/2026/01/18044d9046b7843a4e5c8007d64c07ac.pdf"
+        },
+        {
+          "text": "**BEL** (Bharat Electronics) is a **Navratna**, not a Maharatna.",
+          "src": "https://www.dpe.gov.in/static/uploads/2026/01/18044d9046b7843a4e5c8007d64c07ac.pdf"
+        },
+        {
+          "text": "**GRSE** (Garden Reach Shipbuilders & Engineers, a warship builder) became the **29th Navratna** CPSE on **19 Jun 2026**.",
+          "src": "https://psuwatch.com/defencewatch/grse-attains-navratna-status-cmd-calls-it-a-defining-moment-for-shipyard"
+        }
+      ],
+      "mcqs": [
+        "static-gk-024",
+        "static-gk-026",
+        "static-gk-025"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 59,
+      "theme": "Digital Payments Index and Payments Vision",
+      "facts": [
+        {
+          "text": "**RBI Digital Payments Index (RBI-DPI)**: base **March 2018 = 100**; it stood at **536.85** for March 2026 (as of Dec 2026).",
+          "src": "https://www.business-standard.com/finance/news/rbi-digital-payments-index-rises-to-536-85-up-over-8-in-march-2026-126120101052_1.html"
+        },
+        {
+          "text": "RBI-DPI has **five parameters**: Payment Enablers **25%**, Payment Infrastructure demand-side **10%**, supply-side **15%**, **Payment Performance 45%**, Consumer Centricity **5%**.",
+          "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=50901"
+        },
+        {
+          "text": "**Payment Performance (45%)** is the heaviest DPI parameter; **Consumer Centricity (5%)** the lightest.",
+          "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=50901"
+        },
+        {
+          "text": "RBI-DPI is published **twice a year** (March and September readings); RBI announced it on **1 Jan 2021**.",
+          "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=50901"
+        },
+        {
+          "text": "**Payments Vision 2028** (27 Mar 2026): theme **'Shaping India's Payment Frontier'**; **15 initiatives** up to Dec 2028.",
+          "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62455"
+        },
+        {
+          "text": "PV2028 items include **TReDS interoperability**, an on/off switch for all digital modes, **shared fraud liability** between issuing and beneficiary banks, and **e-cheques**.",
+          "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62455"
+        },
+        {
+          "text": "Earlier themes: Payments Vision 2025 **'E-Payments for Everyone, Everywhere, Everytime'**; Vision 2019-21 **'Empowering Exceptional (E)-payment Experience'**.",
+          "src": "https://www.newsonair.gov.in/rbi-announces-its-payments-vision-2028-outlining-roadmap-to-strengthen-expand-indias-rapidly-growing-digital-payments-ecosystem"
+        }
+      ],
+      "mcqs": [
+        "reports-indices-017",
+        "reports-indices-018",
+        "payments-031",
+        "payments-032"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 60,
+      "theme": "LRS, FEMA and cross-border remittances",
+      "facts": [
+        {
+          "text": "**LRS**: a resident individual, **minors included**, may remit up to **USD 2,50,000 per financial year**; PAN is mandatory.",
+          "src": "https://rbi.org.in/Scripts/FAQView.aspx?Id=115"
+        },
+        {
+          "text": "LRS is **not** open to companies, HUFs or trusts; it began in **2004** at USD 25,000.",
+          "src": "https://rbi.org.in/Scripts/FAQView.aspx?Id=115"
+        },
+        {
+          "text": "**FEMA, 1999** replaced **FERA, 1973**; FEMA came into force on **1 Jun 2000**.",
+          "src": "https://www.enforcementdirectorate.gov.in/about-us/history-of-ed/"
+        },
+        {
+          "text": "**Indo-Nepal Remittance Facility** (via NEFT): an account holder can send up to **₹2 lakh per transaction**, with no cap on the number (since 1 Oct 2021).",
+          "src": "https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=350"
+        },
+        {
+          "text": "INRF walk-in (cash) remitters: up to **₹50,000 per transaction** and at most **12 remittances a year**.",
+          "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12155&Mode=0"
+        },
+        {
+          "text": "Under INRF the beneficiary need **not** hold a bank account in Nepal and receives money in **Nepalese rupees**.",
+          "src": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQNEFT20112026.pdf"
+        }
+      ],
+      "mcqs": [
+        "monetary-policy-054"
+      ],
+      "newMcqs": [
+        {
+          "id": "pat-60-a",
+          "q": "Under RBI's Indo-Nepal Remittance Facility, what is the maximum amount a remitter who holds a bank account can send to Nepal per transaction?",
+          "options": [
+            "₹50,000",
+            "₹1 lakh",
+            "₹2 lakh",
+            "₹5 lakh",
+            "USD 2,50,000"
+          ],
+          "answer": 2,
+          "explain": "Since 1 Oct 2021 the cap is ₹2 lakh per transaction with no limit on the number. Walk-in cash remitters stay at ₹50,000 per transaction and 12 a year.",
+          "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12155&Mode=0",
+          "level": "core"
+        },
+        {
+          "id": "pat-60-b",
+          "q": "Consider the following about the Indo-Nepal Remittance Facility:\nI. Funds are sent from NEFT-enabled bank branches in India.\nII. The beneficiary must hold a bank account in Nepal.\nIII. A walk-in customer paying cash can send up to ₹50,000 per transaction, at most 12 times a year.\nWhich is/are correct?",
+          "options": [
+            "Only I",
+            "Only I and II",
+            "Only I and III",
+            "Only II and III",
+            "I, II and III"
+          ],
+          "answer": 2,
+          "explain": "The facility runs on NEFT and pays in Nepalese rupees whether or not the beneficiary has a bank account in Nepal, so II is wrong. The ₹50,000 and 12-a-year limits apply to cash remittances.",
+          "src": "https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=350",
+          "level": "core"
+        }
+      ]
+    },
+    {
+      "rank": 61,
+      "theme": "Dams and rivers",
+      "facts": [
+        {
+          "text": "**Tehri** (India's highest dam): **Bhagirathi**; **Hirakud** (longest): **Mahanadi**.",
+          "src": "https://www.tribuneindia.com/news/exam-mentor/diving-into-dams-a-guide-to-indias-most-important-water-structures"
+        },
+        {
+          "text": "**Bhakra Nangal**: Sutlej; **Pong**: Beas; **Sardar Sarovar**: Narmada; **Nagarjuna Sagar**: **Krishna** (not Godavari).",
+          "src": "https://www.tribuneindia.com/news/exam-mentor/diving-into-dams-a-guide-to-indias-most-important-water-structures"
+        },
+        {
+          "text": "**Mettur** and **KRS**: Kaveri; **Ukai**: Tapi; **Idukki**: Periyar; **Gandhi Sagar**: Chambal; **Farakka Barrage**: Ganga.",
+          "src": "https://www.tribuneindia.com/news/exam-mentor/diving-into-dams-a-guide-to-indias-most-important-water-structures"
+        },
+        {
+          "text": "**Indus Waters Treaty (1960)**, brokered by the **World Bank**: India got the eastern rivers (**Ravi, Beas, Sutlej**), Pakistan the western (Indus, Jhelum, Chenab).",
+          "src": "https://www.businesstoday.in/india/story/indus-waters-treaty-india-informs-pakistan-of-abeyance-with-immediate-effect-over-cross-border-terror-473531-2025-04-24"
+        },
+        {
+          "text": "India has held the Indus Waters Treaty **in abeyance since 23 Apr 2025**.",
+          "src": "https://www.businesstoday.in/india/story/indus-waters-treaty-india-informs-pakistan-of-abeyance-with-immediate-effect-over-cross-border-terror-473531-2025-04-24"
+        },
+        {
+          "text": "Origins: **Godavari** at **Trimbakeshwar** (Nashik), Krishna near Mahabaleshwar, Narmada at Amarkantak, Kaveri at Talakaveri; the **Tungabhadra** joins the Krishna.",
+          "src": "https://www.geeksforgeeks.org/ncert-notes-class-9-geography-chapter-3-drainage/"
+        }
+      ],
+      "mcqs": [
+        "static-gk-032",
+        "static-gk-030",
+        "static-gk-031",
+        "static-gk-033",
+        "static-gk-035"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 62,
+      "theme": "Crop seasons and agricultural revolutions",
+      "facts": [
+        {
+          "text": "**Kharif** crops are sown with the **monsoon** and harvested in **September-October**: paddy, maize, jowar, bajra, tur, moong, urad, cotton, jute, groundnut, soybean.",
+          "src": "https://sathee.iitk.ac.in/ncert-books/class-10/social-science/contemporary-india-2/chapter-04-agriculture"
+        },
+        {
+          "text": "**Rabi** crops are sown **October to December** and harvested **April to June**: wheat, barley, peas, gram, mustard.",
+          "src": "https://sathee.iitk.ac.in/ncert-books/class-10/social-science/contemporary-india-2/chapter-04-agriculture"
+        },
+        {
+          "text": "**Zaid** is the short summer season between rabi and kharif: watermelon, muskmelon, cucumber, vegetables and **fodder crops**.",
+          "src": "https://sathee.iitk.ac.in/ncert-books/class-10/social-science/contemporary-india-2/chapter-04-agriculture"
+        },
+        {
+          "text": "MSP is announced for **22** crops, including **6 rabi** (wheat, barley, gram, masur, rapeseed-mustard, safflower) and **14 kharif** crops (incl. ragi, sesamum, nigerseed, sunflower).",
+          "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329868"
+        },
+        {
+          "text": "**Green Revolution**: food grains (**M.S. Swaminathan**); **White** (Operation Flood): milk (**Verghese Kurien**, National Milk Day 26 Nov).",
+          "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/nov/doc20241125451901.pdf"
+        },
+        {
+          "text": "**Yellow**: oilseeds (Sam Pitroda); **Blue**: fish; **Pink**: onion, prawns; **Golden**: horticulture, honey; **Golden Fibre**: jute.",
+          "src": "https://www.adda247.com/upsc-exam/list-of-all-agricultural-revolutions-in-india"
+        },
+        {
+          "text": "**Silver**: eggs, poultry; **Silver Fibre**: cotton; **Grey**: fertilisers; **Round**: potato.",
+          "src": "https://www.adda247.com/upsc-exam/list-of-all-agricultural-revolutions-in-india"
+        }
+      ],
+      "mcqs": [
+        "static-gk-027",
+        "static-gk-028",
+        "static-gk-029"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 63,
+      "theme": "Unclaimed deposits and DEA Fund",
+      "facts": [
+        {
+          "text": "Deposits not operated for **10 years** or more go to the **Depositor Education and Awareness (DEA) Fund**, under **Section 26A** of the BR Act.",
+          "src": "https://www.indiacode.nic.in/bitstream/123456789/1885/1/A1949-10.pdf"
+        },
+        {
+          "text": "The DEA Fund Scheme took effect on **24 May 2014**; amounts move with accrued interest on the last working day of the month after 10 years.",
+          "src": "https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=3578"
+        },
+        {
+          "text": "Covered: **savings, current, fixed, recurring** deposits, drafts, pay orders, banker's cheques, margin money, undrawn **prepaid card** balances and rupee proceeds of foreign currency deposits.",
+          "src": "https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=3578"
+        },
+        {
+          "text": "The depositor or legal heirs can **still claim** from the bank at any time; the bank pays and then claims a refund from the Fund.",
+          "src": "https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=3578"
+        },
+        {
+          "text": "**UDGAM** (Unclaimed Deposits, Gateway to Access inforMation), launched **17 Aug 2023**, lets people **search unclaimed deposits** across banks; built by RBI, ReBIT, IFTAS and banks.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=56216"
+        }
+      ],
+      "mcqs": [
+        "rbi-basics-043",
+        "rbi-basics-027"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 64,
+      "theme": "Regional Rural Banks",
+      "facts": [
+        {
+          "text": "RRBs are set up under the **RRB Act, 1976**; ownership **Centre 50% : sponsor bank 35% : State 15%**.",
+          "src": "https://ddnews.gov.in/en/one-state-one-rrb-govt-notifies-amalgamation-of-26-regional-rural-banks/"
+        },
+        {
+          "text": "**One State, One RRB** (from **1 May 2025**): **26 RRBs merged into 11**, so RRBs fell from **43 to 28**.",
+          "src": "https://ddnews.gov.in/en/one-state-one-rrb-govt-notifies-amalgamation-of-26-regional-rural-banks/"
+        },
+        {
+          "text": "RRB priority sector lending target: **75%** of ANBC (SFBs 60%, other SCBs 40%).",
+          "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0"
+        },
+        {
+          "text": "**Basel III norms do not apply to RRBs**: they follow their own capital Directions (25 Mar 2025) with a minimum **CRAR of 9%**.",
+          "src": "https://www.rbi.org.in/Scripts/BS_ViewMasterCirculars.aspx?id=12652"
+        },
+        {
+          "text": "Jan 2026 renames: **Sarva Haryana Gramin Bank** became **Haryana Gramin Bank**; Assam Gramin Vikas Bank became **Assam Gramin Bank**.",
+          "src": "https://thekanal.in/en-IN/details/rbi-notifies-name-change-of-six-rrbs-updates-second-schedule-31484"
+        }
+      ],
+      "mcqs": [
+        "banking-regulation-004",
+        "banking-regulation-003",
+        "banking-regulation-005"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 65,
+      "theme": "Forex reserves",
+      "facts": [
+        {
+          "text": "Forex reserves have **four components**: **Foreign Currency Assets** (largest), **gold**, **SDRs** and the **Reserve Tranche Position** in the IMF.",
+          "src": "https://www.businessworld.in/article/india-s-forex-reserves-fall-1-17-billion-to-700-87-billion-640042"
+        },
+        {
+          "text": "**Not** components: fiscal deficit, FDI stock, banks' SLR holdings.",
+          "src": "https://www.businessworld.in/article/india-s-forex-reserves-fall-1-17-billion-to-700-87-billion-640042"
+        },
+        {
+          "text": "Reserves were **USD 700.87 bn** in the week ended **18 Dec 2026** (updated every Friday; check before the exam).",
+          "src": "https://www.businessworld.in/article/india-s-forex-reserves-fall-1-17-billion-to-700-87-billion-640042"
+        },
+        {
+          "text": "Breakdown (18 Dec 2026): FCA **USD 584.63 bn**, gold **USD 93.29 bn** (about **13%**), SDRs USD 18.22 bn, Reserve Tranche USD 4.73 bn.",
+          "src": "https://www.businessworld.in/article/india-s-forex-reserves-fall-1-17-billion-to-700-87-billion-640042"
+        },
+        {
+          "text": "All-time high: **USD 785.71 bn** (week ended **4 Sep 2026**) after a record USD 44.9 bn weekly jump from swap-window inflows.",
+          "src": "https://theprint.in/economy/record-weekly-jump-of-usd-44-9-bn-takes-forex-reserves-to-new-lifetime-high-of-usd-785-71-bn/3040382/"
+        },
+        {
+          "text": "Governor's statement (4 Dec 2026): reserves give **import cover of around 10 months** and cover **89.9%** of external debt.",
+          "src": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117"
+        }
+      ],
+      "mcqs": [
+        "monetary-policy-051",
+        "monetary-policy-052"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 66,
+      "theme": "KYC and CKYC",
+      "facts": [
+        {
+          "text": "KYC rests on the **PMLA, 2002**; periodic KYC updation: **high risk every 2 years, medium 8, low 10**.",
+          "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13141"
+        },
+        {
+          "text": "**C-KYC** = Central KYC: the **Central KYC Records Registry (CKYCR)** is run by **CERSAI**.",
+          "src": "https://idfcfirst.bank.in/CentralKYCRecordsRegistry"
+        },
+        {
+          "text": "CKYCR gives each customer a **14-digit KYC Identifier Number (KIN)**.",
+          "src": "https://idfcfirst.bank.in/CentralKYCRecordsRegistry"
+        },
+        {
+          "text": "**CERSAI** also keeps the Central Registry of security interests under the **SARFAESI Act, 2002** (operational **31 Mar 2011**).",
+          "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=6356&Mode=0"
+        }
+      ],
+      "mcqs": [
+        "banking-regulation-044",
+        "banking-regulation-043",
+        "markets-regulators-014"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 67,
+      "theme": "ATM rules",
+      "facts": [
+        {
+          "text": "RBI's free-transaction and charge rules for ATMs now sit in the **Cash Withdrawal Transactions through ATMs and PoS Terminals Directions, 2026** (**27 Nov 2026**).",
+          "src": "https://rbi.org.in/scriptS/BS_ViewMasDirections.aspx?id=13761"
+        },
+        {
+          "text": "Savings account free transactions a month: **5 at own-bank ATMs**; at other banks' ATMs **3 in the six metros**, **5 elsewhere** (as of Dec 2026).",
+          "src": "https://rbi.org.in/scriptS/BS_ViewMasDirections.aspx?id=13761"
+        },
+        {
+          "text": "The six metros: **Mumbai, New Delhi, Chennai, Kolkata, Bengaluru, Hyderabad**.",
+          "src": "https://rbi.org.in/scriptS/BS_ViewMasDirections.aspx?id=13761"
+        },
+        {
+          "text": "Beyond the free limit a bank may charge at most **₹23 per transaction** plus taxes; banks must alert customers on free transactions used.",
+          "src": "https://rbi.org.in/scriptS/BS_ViewMasDirections.aspx?id=13761"
+        },
+        {
+          "text": "Failed transactions (technical fault, no cash, invalid PIN) do **not** count as free transactions and carry no charge.",
+          "src": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQATM04072025.pdf"
+        },
+        {
+          "text": "**White Label ATMs** are set up, owned and run by **non-banks** authorised by RBI under the **Payment and Settlement Systems Act, 2007**.",
+          "src": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQATM04072025.pdf"
+        },
+        {
+          "text": "ATM debit without cash: reversal by **T+5**, then **₹100 a day** compensation for delay.",
+          "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13807&Mode=0"
+        }
+      ],
+      "mcqs": [],
+      "newMcqs": [
+        {
+          "id": "pat-67-a",
+          "q": "A savings account holder uses another bank's ATM in Kolkata. How many free transactions a month must the account bank allow at other banks' ATMs in such a metro centre?",
+          "options": [
+            "Two",
+            "Three",
+            "Five",
+            "Six",
+            "Unlimited"
+          ],
+          "answer": 1,
+          "explain": "In the six metro centres (Mumbai, New Delhi, Chennai, Kolkata, Bengaluru, Hyderabad) the minimum is three free transactions at other banks' ATMs; elsewhere it is five.",
+          "src": "https://rbi.org.in/scriptS/BS_ViewMasDirections.aspx?id=13761",
+          "level": "core"
+        },
+        {
+          "id": "pat-67-b",
+          "q": "Under RBI rules, what is the maximum a bank may charge a customer per ATM transaction after the free monthly transactions are used?",
+          "options": [
+            "₹20 plus taxes",
+            "₹21 plus taxes",
+            "₹23 plus taxes",
+            "₹25 plus taxes",
+            "₹30 plus taxes"
+          ],
+          "answer": 2,
+          "explain": "The customer charge beyond the free limit is capped at ₹23 per transaction plus applicable taxes; the Nov 2026 ATM Directions keep this cap.",
+          "src": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQATM04072025.pdf",
+          "level": "core"
+        },
+        {
+          "id": "pat-67-c",
+          "q": "White Label ATMs in India are:",
+          "options": [
+            "ATMs run by RRBs in rural areas",
+            "ATMs set up, owned and operated by non-bank entities authorised by RBI",
+            "ATMs owned by NPCI",
+            "ATMs of foreign banks",
+            "ATMs that dispense only ₹500 notes"
+          ],
+          "answer": 1,
+          "explain": "A White Label ATM is set up, owned and operated by a non-bank, which needs RBI authorisation under the Payment and Settlement Systems Act, 2007.",
+          "src": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQATM04072025.pdf",
+          "level": "core"
+        }
+      ]
+    },
+    {
+      "rank": 68,
+      "theme": "TReDS",
+      "facts": [
+        {
+          "text": "**TReDS** (Trade Receivables Discounting System): an online platform where **MSMEs** get their invoices on large buyers financed by many financiers through bidding.",
+          "src": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=132"
+        },
+        {
+          "text": "Only **MSMEs** can be **sellers**; buyers are corporates, Government departments, PSUs and others; financiers are banks, NBFC-Factors and other permitted institutions.",
+          "src": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=132"
+        },
+        {
+          "text": "**RXIL** (Receivables Exchange of India), a JV of **SIDBI and NSE**, was **India's first TReDS** platform.",
+          "src": "https://www.sidbi.in/en/treds"
+        },
+        {
+          "text": "Other RBI-authorised TReDS platforms: **Invoicemart**, **M1xchange**, **C2treds** and **DTX**.",
+          "src": "https://www.sidbi.in/en/treds"
+        },
+        {
+          "text": "Companies with turnover above **₹250 crore** and all **CPSEs** must onboard TReDS (MSME Ministry notification of **7 Nov 2024**).",
+          "src": "https://www.sidbi.in/en/treds"
+        },
+        {
+          "text": "Budget 2026-27 made TReDS **mandatory for CPSE purchases** from MSMEs; TReDS receivables to be treated as asset-backed securities.",
+          "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202621776101.pdf"
+        },
+        {
+          "text": "TReDS Directions, 2026 (**23 Jun 2026**): discounting is **without recourse** to the MSME seller; platform net worth **₹25 crore**.",
+          "src": "https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13526"
+        }
+      ],
+      "mcqs": [
+        "budget-schemes-023"
+      ],
+      "newMcqs": [
+        {
+          "id": "pat-68-a",
+          "q": "Receivables Exchange of India Ltd (RXIL), India's first TReDS platform, is a joint venture of:",
+          "options": [
+            "SBI and BSE",
+            "SIDBI and NSE",
+            "NABARD and NSE",
+            "NPCI and SIDBI",
+            "Axis Bank and mjunction"
+          ],
+          "answer": 1,
+          "explain": "RXIL is a joint venture of SIDBI and NSE and was India's first TReDS platform. Invoicemart, M1xchange, C2treds and DTX are other platforms.",
+          "src": "https://www.sidbi.in/en/treds",
+          "level": "core"
+        },
+        {
+          "id": "pat-68-b",
+          "q": "Under the Ministry of MSME notification of 7 November 2024, companies above what annual turnover must onboard a TReDS platform?",
+          "options": [
+            "₹100 crore",
+            "₹250 crore",
+            "₹500 crore",
+            "₹1,000 crore",
+            "₹50 crore"
+          ],
+          "answer": 1,
+          "explain": "Companies with turnover above ₹250 crore, and all CPSEs, must register on TReDS under notification S.O. 4845(E).",
+          "src": "https://www.sidbi.in/en/treds",
+          "level": "core"
+        },
+        {
+          "id": "pat-68-c",
+          "q": "Consider the following about TReDS under RBI's Directions of June 2026:\nI. Only MSMEs can be sellers on the platform.\nII. Invoices discounted on TReDS are with recourse to the MSME seller.\nIII. A TReDS operator must have a net worth of at least ₹25 crore.\nWhich is/are correct?",
+          "options": [
+            "Only I",
+            "Only I and II",
+            "Only I and III",
+            "Only II and III",
+            "I, II and III"
+          ],
+          "answer": 2,
+          "explain": "Discounting on TReDS is without recourse to the seller, so II is wrong. Only MSMEs can sell, and operators need ₹25 crore net worth (existing ones by 31 Mar 2028).",
+          "src": "https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13526",
+          "level": "core"
+        }
+      ]
+    },
+    {
+      "rank": 69,
+      "theme": "RBI publications and their data",
+      "facts": [
+        {
+          "text": "**Financial Stability Report**: **half-yearly** (June, December); view of the FSDC Sub-Committee, with bank **stress tests**.",
+          "src": "https://www.rbi.org.in/Scripts/FSReports.aspx"
+        },
+        {
+          "text": "**FSR June 2026**: SCB GNPA **1.8%** (Mar 2026); baseline **1.9%** by Mar 2028, **4.1%** in the worst stress case. Dec 2026 FSR not out by 29 Dec.",
+          "src": "https://www.business-standard.com/amp/finance/news/bank-npas-fall-further-in-march-may-rise-under-baseline-scenario-rbi-126063001072_1.html"
+        },
+        {
+          "text": "**Trend and Progress 2025-26** (28 Dec 2026; statutory, **Sec 36(2) BR Act**): GNPA **1.7%** end-Mar 2026, **1.5%** end-Sep 2026; CRAR **17.7%**.",
+          "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263"
+        },
+        {
+          "text": "**Monetary Policy Report**: every **six months** (April, October), under **s.45ZM** of the RBI Act.",
+          "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344"
+        },
+        {
+          "text": "**Annual Report 2025-26** (29 May 2026): RBI balance sheet **₹91.97 lakh crore** (+20.6%); gold **880.52 tonnes**.",
+          "src": "https://psuwatch.com/newsupdates/rbis-balance-sheet-size-grows-206-to-rs-9197-lakh-crore-in-fy26"
+        },
+        {
+          "text": "**MPC, Dec 2026** projections for FY27: real GDP **7.5%**, CPI **5.3%** (Q3 6.3%, Q4 6.1%).",
+          "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+        },
+        {
+          "text": "Bank credit growth hit **20.3%** (fortnight to 30 Nov 2026), first 20%+ in over two years; **19.5%** by 15 Dec (as of Dec 2026).",
+          "src": "https://www.airnews.in/articles/5151f302fa-rbi-reports-india-s-bank-credit-jumps-20-3-to-234-lakh-crore-in-november"
+        }
+      ],
+      "mcqs": [
+        "reports-indices-014",
+        "reports-indices-012",
+        "reports-indices-013",
+        "monetary-policy-029",
+        "banking-news-032"
+      ],
+      "newMcqs": []
+    },
+    {
+      "rank": 70,
+      "theme": "MPC and inflation targeting",
+      "facts": [
+        {
+          "text": "**MPC**: **six members**: Governor (chair), DG in charge of monetary policy, one RBI officer nominated by the Central Board, and **three external members** appointed by the Centre.",
+          "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344"
+        },
+        {
+          "text": "External members serve **4 years** and **cannot be reappointed**.",
+          "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344"
+        },
+        {
+          "text": "**Quorum: 4**; decisions by majority; in a tie the **Governor has a casting vote**; minutes come on the **14th day**.",
+          "src": "https://rbi.org.in/scripts/PublicationsView.aspx?id=20344"
+        },
+        {
+          "text": "Target: **CPI 4%** with a band of **2% to 6%**, set by the Centre with RBI every five years (**s.45ZA**); now **1 Apr 2026 to 31 Mar 2031**.",
+          "src": "https://theprint.in/economy/govt-asks-rbi-to-maintain-retail-inflation-at-4-pc-till-mar-2031/2888807"
+        },
+        {
+          "text": "**Failure** = average CPI above 6% or below 2% for **any three consecutive quarters**; RBI then reports to the Government within **one month** (s.45ZN).",
+          "src": "https://www.indiacode.nic.in/bitstream/123456789/2398/1/english1934.pdf"
+        },
+        {
+          "text": "Legal base: **Finance Act, 2016** added Chapter IIIF to the RBI Act; the MPC is constituted under **s.45ZB**.",
+          "src": "https://www.indiacode.nic.in/bitstream/123456789/2398/1/english1934.pdf"
+        },
+        {
+          "text": "Current MPC: **Sanjay Malhotra**, **Poonam Gupta**, **Indranil Bhattacharyya**; external **Nagesh Kumar**, **Saugata Bhattacharya**, **Ram Singh** (as of Dec 2026).",
+          "src": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+        }
+      ],
+      "mcqs": [
+        "monetary-policy-027",
+        "monetary-policy-024",
+        "monetary-policy-023",
+        "monetary-policy-021",
+        "monetary-policy-026"
+      ],
+      "newMcqs": []
+    }
+  ]
+}

@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error plain JS module without types
-import { validateGlossary } from '../../scripts/validate-lib.mjs';
+import { validateGlossary, validatePatternAnswers } from '../../scripts/validate-lib.mjs';
 import { buildMatcher, normaliseGlossary, splitTerms, type Glossary } from '../lib/glossary';
 import { extractHeadings } from '../lib/text';
 
@@ -119,6 +119,24 @@ describe.skipIf(!real)('glossary tools and coverage', () => {
       encoding: 'utf8',
     });
     expect(out).toMatch(/^sdf \(.*\): [1-9]\d* hit/m);
+  });
+});
+
+describe.skipIf(!real)('Most asked answers file', () => {
+  const answers = JSON.parse(readFileSync(join(__dirname, '..', '..', 'content', 'meta', 'pattern-answers.json'), 'utf8'));
+  const pats = JSON.parse(readFileSync(join(__dirname, '..', '..', 'content', 'meta', 'patterns.json'), 'utf8'));
+  it('passes validation and covers every theme', () => {
+    const r = validatePatternAnswers(answers, pats, topics);
+    expect(r.errors).toEqual([]);
+    expect(r.warnings).toEqual([]);
+  });
+  it('rejects a broken entry', () => {
+    const t = answers.themes[0];
+    const bad = { themes: [{ ...t, mcqs: ['no-such-id'], newMcqs: [{ id: 'x', q: 'Q', options: ['a', 'b'], answer: 3, explain: '', src: 'http://x' }] }] };
+    const e = validatePatternAnswers(bad, pats, topics).errors.join(' ');
+    expect(e).toMatch(/does not exist/);
+    expect(e).toMatch(/5 options/);
+    expect(e).toMatch(/bad answer index/);
   });
 });
 
