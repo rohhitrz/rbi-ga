@@ -14,6 +14,48 @@
     "secs": 313
   },
   {
+    "id": "rbi-1",
+    "for": "rbi-basics",
+    "title": "RBI bana kyun?",
+    "sub": "1926 ke jhagde se aaj ke Governor tak",
+    "secs": 235
+  },
+  {
+    "id": "rbi-2",
+    "for": "rbi-basics",
+    "title": "Section number, bina ratte ke",
+    "sub": "Central Board, Section 7, aur do kaanoon",
+    "secs": 285
+  },
+  {
+    "id": "rbi-3",
+    "for": "rbi-basics",
+    "title": "Note kahan chhapta hai?",
+    "sub": "Press, sikke, RBI ki companies aur khazana",
+    "secs": 237
+  },
+  {
+    "id": "br-1",
+    "for": "banking-regulation",
+    "title": "Kitne bank, aur kaunsa kis kaam ka?",
+    "sub": "Bankon ka mohalla: ginti, licence, maalik",
+    "secs": 204
+  },
+  {
+    "id": "br-2",
+    "for": "banking-regulation",
+    "title": "Bank ka hospital",
+    "sub": "Basel, D-SIB, ECL, PCA aur wasooli",
+    "secs": 206
+  },
+  {
+    "id": "br-3",
+    "for": "banking-regulation",
+    "title": "Sunita aur uska bank",
+    "sub": "PSL, beema, shikayat, KYC, nominee, NBFC",
+    "secs": 208
+  },
+  {
     "id": "ma-1",
     "for": "asked",
     "title": "6 sawaal: RBI aur repo",
