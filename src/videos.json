@@ -35,6 +35,34 @@
     "secs": 237
   },
   {
+    "id": "mp-1",
+    "for": "monetary-policy",
+    "title": "RBI paisa kaise ghatata badhata hai?",
+    "sub": "Pehle Key terms 1 dekho, phir yeh",
+    "secs": 266
+  },
+  {
+    "id": "mp-2",
+    "for": "monetary-policy",
+    "title": "2026: chaar baar chup, do baar badhaya",
+    "sub": "MPC ke saal bhar ki kahani",
+    "secs": 233
+  },
+  {
+    "id": "mp-3",
+    "for": "monetary-policy",
+    "title": "Mehngai naapte kaise hain?",
+    "sub": "CPI, WPI, base year, core",
+    "secs": 158
+  },
+  {
+    "id": "mp-4",
+    "for": "monetary-policy",
+    "title": "Desh ki dollar tijori",
+    "sub": "Forex reserves, swap, aur aap kitna bhej sakte ho",
+    "secs": 167
+  },
+  {
     "id": "br-1",
     "for": "banking-regulation",
     "title": "Kitne bank, aur kaunsa kis kaam ka?",
