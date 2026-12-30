@@ -240,7 +240,7 @@
       ],
       "answer": 4,
       "explain": "SBI Chairman C.S. Setty is also the IBA Chairman.",
-      "src": "https://indianmasterminds.com/news/c-s-setty-appointed-as-chairman-of-indian-banks-association-110749/",
+      "src": "https://www.ficci.in/events/8052625832612/speakers",
       "tag": "people",
       "level": "core"
     },
@@ -271,8 +271,8 @@
         "IFSCA"
       ],
       "answer": 0,
-      "explain": "The Government named him to RBI's Central Board (DFS order, Sep 2026).",
-      "src": "https://financialservices.gov.in/sites/default/files/Order-Notices/2026-09/Syed-Akbaruddin.pdf",
+      "explain": "The Government named him to RBI's Central Board for four years from 24 Aug 2026.",
+      "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63438",
       "tag": "people",
       "level": "extra"
     },
@@ -557,6 +557,10 @@
     {
       "title": "FSIB: composition of boards",
       "url": "https://fsib.org.in/composition-of-boards/"
+    },
+    {
+      "title": "FICCI-IBA FIBAC 2026 speakers: C S Setty, IBA Chairman (Aug 2026)",
+      "url": "https://www.ficci.in/events/8052625832612/speakers"
     }
   ]
 }

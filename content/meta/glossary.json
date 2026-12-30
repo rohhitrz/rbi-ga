@@ -186,7 +186,8 @@
       "topic": "rbi-basics",
       "heading": "8-surplus-transfer",
       "match": [
-        "surplus transfer"
+        "surplus transfer",
+        "Surplus to Centre"
       ],
       "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62789"
     },
@@ -202,7 +203,7 @@
       "match": [
         "SPMCIL"
       ],
-      "src": "https://dea.gov.in/coin-currency-division"
+      "src": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=136"
     },
     {
       "id": "brbnmpl",
@@ -379,15 +380,15 @@
       "term": "RB-IOS",
       "full": "Reserve Bank - Integrated Ombudsman Scheme",
       "nameNote": null,
-      "meaning": "RBI's complaint scheme for customers: if a bank, NBFC or other RBI-regulated firm does not fix your complaint, you can go to the RBI Ombudsman, who can order a remedy and compensation.",
+      "meaning": "RBI's complaint scheme for customers of banks, many NBFCs, prepaid wallet issuers and credit information companies. If the firm does not reply in 30 days or you are unhappy with its reply, the RBI Ombudsman can order a remedy and compensation.",
       "example": "The 2026 version came into force on 1 Jul 2026.",
       "topic": "banking-regulation",
       "heading": "7-customer-protection",
       "match": [
         "RB-IOS",
-        "RB-Integrated Ombudsman Scheme"
+        "Reserve Bank - Integrated Ombudsman Scheme"
       ],
-      "src": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=62052"
+      "src": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=153"
     },
     {
       "id": "fi-index",
@@ -445,7 +446,7 @@
       "match": [
         "Retail Direct"
       ],
-      "src": "https://www.rbi.org.in/SCRIPTs/FAQView.aspx?Id=145"
+      "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=57990"
     },
     {
       "id": "section-8-company",
@@ -467,7 +468,7 @@
       "full": null,
       "nameNote": null,
       "meaning": "A licensing window that stays open all the time, so applicants can apply to RBI whenever they are ready instead of waiting for a one-time round.",
-      "example": "Universal banks and SFBs are licensed on tap; in Aug 2026 RBI said UCB licensing on tap would resume.",
+      "example": "Universal banks and SFBs are licensed on tap. RBI's final guidelines of 30 Nov 2026 opened on tap licensing for UCBs too.",
       "topic": "rbi-in-news",
       "heading": "2-licensing",
       "match": [
@@ -501,7 +502,7 @@
       "match": [
         "Hilton Young Commission"
       ],
-      "src": "https://rbi.org.in/scripts/brief_hilton.aspx"
+      "src": "https://www.rbi.org.in/commonman/english/history/Scripts/Brief_Chro1926to1935.aspx"
     },
     {
       "id": "monetary-policy",
@@ -759,14 +760,16 @@
       "term": "Call money",
       "full": null,
       "nameNote": null,
-      "meaning": "Overnight lending and borrowing between banks and primary dealers to meet day-to-day cash needs. Loans for 2 to 14 days are called notice money.",
+      "meaning": "Overnight borrowing and lending, without any security, between banks and primary dealers to meet day-to-day cash needs. Loans for 2 to 14 days are called notice money; beyond 14 days and up to 1 year, term money.",
       "example": null,
       "topic": "markets-regulators",
       "heading": "3-money-market-up-to-1-year",
       "match": [
-        "call money"
+        "call money",
+        "notice money",
+        "term money"
       ],
-      "src": "https://www.rbi.org.in/commonman/english/scripts/Notification.aspx?Id=1217"
+      "src": "https://rbi.org.in/ScriptS/BS_ViewMasDirections.aspx?id=13769"
     },
     {
       "id": "bps",
@@ -789,7 +792,7 @@
       "term": "Policy stance",
       "full": null,
       "nameNote": null,
-      "meaning": "The MPC's signal of which way rates are likely to move next. Accommodative: leaning to cut rates to support growth. Neutral: could move either way. Calibrated tightening: no cuts, any hikes gradual.",
+      "meaning": "The MPC's signal of which way rates are likely to move next. Accommodative: leaning to cut rates to support growth. Neutral: could move either way. Calibrated tightening: no cuts in the near term; the MPC may hike or pause, deciding meeting by meeting.",
       "example": null,
       "topic": "monetary-policy",
       "heading": "3-mpc-decisions-in-2026",
@@ -827,7 +830,7 @@
         "tolerance band",
         "tolerance level"
       ],
-      "src": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=20343"
+      "src": "https://www.rbi.org.in/Scripts/FS_Overview.aspx?fn=2752"
     },
     {
       "id": "section-45za",
@@ -870,7 +873,7 @@
         "CPI",
         "Consumer Price Index"
       ],
-      "src": "https://www.rbi.org.in/Scripts/FS_Overview.aspx?fn=2752"
+      "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212787501.pdf"
     },
     {
       "id": "headline-inflation",
@@ -969,7 +972,7 @@
         "sterilise",
         "sterilisation"
       ],
-      "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=9886"
+      "src": "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=342"
     },
     {
       "id": "surplus-liquidity",
@@ -1147,14 +1150,14 @@
         "External Commercial Borrowings",
         "external commercial borrowing"
       ],
-      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11510"
+      "src": "https://rbi.org.in/Scripts/BS_FemaNotifications.aspx?Id=13306"
     },
     {
       "id": "usd-inr-swap",
       "term": "USD-INR swap",
       "full": null,
       "nameNote": null,
-      "meaning": "A deal in which a bank sells dollars to RBI for rupees now and agrees to buy them back on a set later date at agreed terms. RBI uses such swaps to manage rupee liquidity and its dollar holdings.",
+      "meaning": "A deal in which a bank sells dollars to RBI for rupees now and agrees to buy them back on a set later date. This adds rupees to the system. In the opposite type (sell/buy), RBI sells the dollars first, which takes rupees out.",
       "example": "The 2026 swap window took in dollars from fresh FCNR(B) deposits at par.",
       "topic": "monetary-policy",
       "heading": "9-external-sector",
@@ -1171,7 +1174,7 @@
       "full": "Scheduled Commercial Bank",
       "nameNote": null,
       "meaning": "A commercial bank included in the Second Schedule of the RBI Act, 1934. Being listed lets it borrow from RBI at the Bank Rate and makes it a member of the clearing house.",
-      "example": "SBI, HDFC Bank and the RRBs are all scheduled commercial banks.",
+      "example": "SBI, HDFC Bank and the RRBs are all scheduled commercial banks, though many RBI and DICGC figures for SCBs leave the RRBs out.",
       "topic": "banking-regulation",
       "heading": "1-structure-of-indian-banking",
       "match": [
@@ -1211,7 +1214,7 @@
         "Small Finance Bank",
         "Small Finance Banks"
       ],
-      "src": "https://financialservices.gov.in/banking"
+      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13135"
     },
     {
       "id": "payments-bank",
@@ -1227,7 +1230,7 @@
         "Payments Banks",
         "PBs"
       ],
-      "src": "https://financialservices.gov.in/banking"
+      "src": "https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=13087"
     },
     {
       "id": "rrb",
@@ -1243,14 +1246,14 @@
         "Regional Rural Bank",
         "Regional Rural Banks"
       ],
-      "src": "https://financialservices.gov.in/banking"
+      "src": "https://www.nabard.org/auth/writereaddata/File/regional-rural-bank-1.pdf"
     },
     {
       "id": "ucb",
       "term": "UCB",
       "full": "Urban Co-operative Bank",
       "nameNote": null,
-      "meaning": "A co-operative bank, owned by its members, that serves towns and cities. It is registered under a State or multi-state co-operative law; RBI regulates its banking, and governments regulate management matters.",
+      "meaning": "A co-operative bank, owned by its members, that serves towns and cities. It is registered under a State or multi-state co-operative law. RBI regulates its banking and, since a 2020 law change, also has powers over its management, capital and audit.",
       "example": "UCBs are grouped into four tiers by deposits, from Tier 1 (up to ₹100 crore) to Tier 4.",
       "topic": "banking-regulation",
       "heading": "urban-co-operative-banks-ucbs",
@@ -1260,7 +1263,7 @@
         "urban co-operative bank",
         "Urban co-operative banks"
       ],
-      "src": "https://www.rbi.org.in/Scripts/FS_Overview.aspx?fn=2755"
+      "src": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13203"
     },
     {
       "id": "lab",
@@ -1356,7 +1359,7 @@
         "Middle Layer",
         "Top Layer"
       ],
-      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12179"
+      "src": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12965"
     },
     {
       "id": "nbfc-upper-layer",
@@ -1378,7 +1381,7 @@
       "term": "HFC",
       "full": "Housing Finance Company",
       "nameNote": null,
-      "meaning": "An NBFC whose main business is home loans. RBI has regulated HFCs since 9 Aug 2019 (before that, the National Housing Bank did). Under SBR they sit in the Middle Layer or above.",
+      "meaning": "An NBFC whose main business is home loans. RBI has regulated HFCs since 9 Aug 2019; before that the National Housing Bank (NHB) did. NHB still supervises them and handles complaints. Under SBR they sit in the Middle Layer or above.",
       "example": null,
       "topic": "banking-regulation",
       "heading": "9-nbfcs-scale-based-regulation-sbr",
@@ -1387,7 +1390,7 @@
         "Housing Finance Company",
         "Housing Finance Companies"
       ],
-      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12179"
+      "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=47871"
     },
     {
       "id": "cic",
@@ -1403,7 +1406,7 @@
         "Core Investment Company",
         "Core Investment Companies"
       ],
-      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12179"
+      "src": "https://www.rbi.org.in/SCRIPTs/FAQView.aspx?Id=92"
     },
     {
       "id": "nofhc",
@@ -1418,7 +1421,7 @@
         "NOFHC",
         "Non-Operative Financial Holding Company"
       ],
-      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12179"
+      "src": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12965"
     },
     {
       "id": "d-sib",
@@ -1470,7 +1473,7 @@
       "full": "Additional Tier 1 bonds",
       "nameNote": null,
       "meaning": "Bonds with no maturity date that count as a bank's Tier 1 capital. They pay higher interest because they can be written down (wiped out) or turned into shares if the bank gets into trouble.",
-      "example": "Yes Bank wrote down ₹8,415 crore of AT-1 bonds in 2020; in Oct 2026 the Supreme Court upheld the order setting that aside.",
+      "example": "Yes Bank wrote down ₹8,415 crore of AT-1 bonds in 2020; in Oct 2026 the Supreme Court upheld the order setting that aside (review petitions pending).",
       "topic": "banking-news",
       "heading": "1-big-deals-foreign-capital-in-indian-finance",
       "match": [
@@ -1485,7 +1488,7 @@
       "full": "Capital to Risk-Weighted Assets Ratio",
       "nameNote": null,
       "meaning": "A bank's total capital (Tier 1 plus Tier 2) as a percentage of its risk-weighted assets. Also called the capital adequacy ratio; it shows how much loss the bank can absorb.",
-      "example": "Minimum CRAR is 9%; with the 2.5% CCB it is 11.5%.",
+      "example": "The minimum is 9% for commercial banks (11.5% with the 2.5% CCB); small finance banks need 15%.",
       "topic": "banking-regulation",
       "heading": "3-basel-iii-capital-and-liquidity",
       "match": [
@@ -1553,7 +1556,7 @@
         "NSFR",
         "Net Stable Funding Ratio"
       ],
-      "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=11278&Mode=0"
+      "src": "https://rbi.org.in/scripts/PublicationsView.aspx?Id=21578"
     },
     {
       "id": "leverage-ratio",
@@ -1625,7 +1628,7 @@
       "heading": "prompt-corrective-action-pca",
       "match": [
         "NNPA",
-        "Net NPA"
+        "net NPA"
       ],
       "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13146"
     },
@@ -1646,7 +1649,7 @@
         "Special Mention Account",
         "Special Mention Accounts"
       ],
-      "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13146"
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13145&Mode=0"
     },
     {
       "id": "pca",
@@ -1661,7 +1664,7 @@
         "PCA",
         "Prompt Corrective Action"
       ],
-      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12186"
+      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13637"
     },
     {
       "id": "ecl",
@@ -1751,7 +1754,7 @@
         "KYC",
         "Know Your Customer"
       ],
-      "src": "https://www.rbi.org.in/SCRIPTs/BS_ViewMasDirections.aspx?id=13040"
+      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13141"
     },
     {
       "id": "ckycr",
@@ -1766,7 +1769,7 @@
         "CKYCR",
         "Central KYC Records Registry"
       ],
-      "src": "https://www.rbi.org.in/SCRIPTs/BS_ViewMasDirections.aspx?id=13040"
+      "src": "https://idfcfirst.bank.in/CentralKYCRecordsRegistry"
     },
     {
       "id": "aml",
@@ -1781,7 +1784,7 @@
         "AML",
         "Anti-Money Laundering"
       ],
-      "src": "https://www.rbi.org.in/SCRIPTs/BS_ViewMasDirections.aspx?id=13040"
+      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13141"
     },
     {
       "id": "pmla",
@@ -1827,7 +1830,7 @@
         "IBC",
         "Insolvency and Bankruptcy Code"
       ],
-      "src": "https://www.ibbi.gov.in/en"
+      "src": "https://ibbi.gov.in/uploads/whatsnew/e42fddce80e99d28b683a7e21c81110e.pdf"
     },
     {
       "id": "ibbi",
@@ -1842,7 +1845,7 @@
         "IBBI",
         "Insolvency and Bankruptcy Board of India"
       ],
-      "src": "https://www.ibbi.gov.in/en"
+      "src": "https://ibbi.gov.in/uploads/whatsnew/e42fddce80e99d28b683a7e21c81110e.pdf"
     },
     {
       "id": "nclt",
@@ -1865,7 +1868,7 @@
       "full": "Corporate Insolvency Resolution Process",
       "nameNote": null,
       "meaning": "The IBC process for a company in default: once NCLT admits the case, a resolution professional takes charge and creditors vote on a plan to revive the company; if none passes, it is liquidated.",
-      "example": "It must be completed within 330 days, including time lost to litigation.",
+      "example": "Basic limit 180 days, plus up to 90 more; outer limit 330 days including litigation, which courts can relax only in rare cases.",
       "topic": "banking-regulation",
       "heading": "10-recovery-and-insolvency",
       "match": [
@@ -1873,7 +1876,7 @@
         "Corporate Insolvency Resolution Process",
         "insolvency resolution"
       ],
-      "src": "https://ibbi.gov.in/CIRP_and_Fast_Track_Information_Brochure.pdf"
+      "src": "https://ibbi.gov.in/uploads/legalframwork/2022-04-28-181717-r28jw-af0143991dbbd963f47def187e86517f.pdf"
     },
     {
       "id": "ciirp",
@@ -1902,6 +1905,7 @@
       "match": [
         "DRT",
         "Debts Recovery Tribunal",
+        "Debts Recovery Tribunals",
         "Debt Recovery Tribunal",
         "Debt Recovery Tribunals"
       ],
@@ -1928,14 +1932,14 @@
       "term": "SARFAESI Act",
       "full": "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002",
       "nameNote": null,
-      "meaning": "The law that lets secured lenders take over and sell a defaulter's pledged property without going to court. It also gives the legal base for ARCs and the CERSAI registry.",
+      "meaning": "The law that lets secured lenders take over and sell property a defaulter gave as security, such as a mortgaged house, without going to court. It also gives the legal base for ARCs and the CERSAI registry.",
       "example": "It does not apply to loans of ₹1 lakh or less.",
       "topic": "banking-regulation",
       "heading": "10-recovery-and-insolvency",
       "match": [
         "SARFAESI"
       ],
-      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12669"
+      "src": "https://www.taxmann.com/post/blog/enforcement-of-security-interest-by-banks-under-sarfaesi-act"
     },
     {
       "id": "arc",
@@ -1951,7 +1955,7 @@
         "Asset Reconstruction Company",
         "Asset Reconstruction Companies"
       ],
-      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12669"
+      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12930"
     },
     {
       "id": "nof",
@@ -1966,7 +1970,7 @@
         "NOF",
         "Net Owned Fund"
       ],
-      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12669"
+      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12930"
     },
     {
       "id": "cersai",
@@ -2025,14 +2029,14 @@
         "IBA",
         "Indian Banks' Association"
       ],
-      "src": "https://en.wikipedia.org/wiki/Indian_Banks%27_Association"
+      "src": "https://www.ficci.in/events/8052625832612/speakers"
     },
     {
       "id": "saf",
       "term": "SAF",
       "full": "Supervisory Action Framework",
       "nameNote": null,
-      "meaning": "RBI's early-warning framework for urban co-operative banks, working like PCA does for commercial banks. From 1 Apr 2025 RBI replaced it with a PCA framework for UCBs.",
+      "meaning": "RBI's early-warning framework for urban co-operative banks, working like PCA does for commercial banks. From 1 Apr 2025 a PCA framework replaced it for Tier 2, 3 and 4 UCBs; the small Tier 1 UCBs get enhanced monitoring instead.",
       "example": null,
       "topic": "banking-regulation",
       "heading": "6-deposit-insurance-dicgc",
@@ -2082,7 +2086,7 @@
       "match": [
         "Lead Bank Scheme"
       ],
-      "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12808&Mode=0"
+      "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13521&Mode=0"
     },
     {
       "id": "upi",
@@ -2104,14 +2108,14 @@
       "term": "UPI Lite",
       "full": null,
       "nameNote": null,
-      "meaning": "A small wallet inside your UPI app for low-value payments. You load money into it once, then pay small amounts without entering the UPI PIN each time.",
-      "example": "Limits on the site: ₹1,000 per transaction, ₹5,000 total balance.",
+      "meaning": "A small wallet inside your UPI app for low-value payments. You load money into it (and can top it up), then pay small amounts without entering the UPI PIN each time.",
+      "example": "Limits: ₹1,000 per transaction, ₹5,000 total balance.",
       "topic": "payments",
       "heading": "4-upi-limits",
       "match": [
         "UPI Lite"
       ],
-      "src": "https://www.npci.org.in/PDF/npci/upi/circular/2022/UPI-OC-138-Introduction-of-On-Device-wallet-UPI-Lite-for-Small-Value-Transactions.pdf"
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0"
     },
     {
       "id": "upi-123pay",
@@ -2125,7 +2129,7 @@
       "match": [
         "UPI 123PAY"
       ],
-      "src": "https://www.npci.org.in/what-we-do/upi-123pay/product-overview"
+      "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53385"
     },
     {
       "id": "upi-tap-pay",
@@ -2133,13 +2137,13 @@
       "full": null,
       "nameNote": null,
       "meaning": "Paying through UPI by tapping an NFC-enabled phone on a shop's UPI NFC tag or card machine, instead of scanning a QR code with the camera.",
-      "example": "At GFF 2026 NPCI allowed it with no PIN up to ₹5,000.",
+      "example": "First launched at GFF 2023 (tap an NFC tag or QR). GFF 2026 (10 Sep) added NFC card machines (PoS), with no PIN up to ₹5,000.",
       "topic": "payments",
       "heading": "4-upi-limits",
       "match": [
         "UPI Tap & Pay"
       ],
-      "src": "https://npci.org.in/what-we-do/upi-lite/upi-tap-and-pay/product-overview"
+      "src": "https://cxotoday.com/media-coverage/rbi-governor-unveils-new-upi-capabilities-at-gff-2026-ai-powered-customer-support-and-seamless-tap-and-pay-experience/"
     },
     {
       "id": "npci",
@@ -2184,7 +2188,7 @@
         "NBBL",
         "NPCI Bharat BillPay Limited"
       ],
-      "src": "https://www.npci.org.in/PDF/npci/press-releases/2021/NPCI-Press-Release-NPCI-sets-up-its-subsidiary-firm-NPCI-Bharat-BillP....pdf"
+      "src": "https://www.npci.org.in/who-we-are/group-companies/npci-bharat-billpay-ltd/bharat-Connect-overview"
     },
     {
       "id": "nbsl",
@@ -2207,7 +2211,7 @@
       "full": "NPCI Tech Solutions Limited",
       "nameNote": null,
       "meaning": "NPCI's newest subsidiary, its technology arm for work on AI, blockchain and other new tech.",
-      "example": "Set up 4 Nov 2026; MD & CEO Vishal Kanvaty.",
+      "example": "Announced 4 Nov 2026; MD & CEO Vishal Kanvaty.",
       "topic": "payments",
       "heading": "3-npci-and-its-products",
       "match": [
@@ -2281,7 +2285,7 @@
       "term": "CTS",
       "full": "Cheque Truncation System",
       "nameNote": null,
-      "meaning": "The system in which a bank sends a cheque's electronic image for clearing instead of moving the paper cheque, so cheques clear faster.",
+      "meaning": "The system, run by NPCI, in which a bank sends a cheque's electronic image for clearing instead of moving the paper cheque, so cheques clear faster.",
       "example": "Continuous clearing since 4 Oct 2025, so cheques clear the same day.",
       "topic": "payments",
       "heading": "2-rtgs-and-neft-run-by-rbi",
@@ -2289,7 +2293,7 @@
         "CTS",
         "Cheque Truncation System"
       ],
-      "src": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=175"
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12891"
     },
     {
       "id": "positive-pay",
@@ -2297,7 +2301,7 @@
       "full": null,
       "nameNote": null,
       "meaning": "A check against cheque fraud: the person who writes a big cheque first tells the bank its date, payee and amount, and CTS matches these when the cheque is presented.",
-      "example": "Applies to cheques of ₹50,000 and above.",
+      "example": "Banks offer it for cheques of ₹50,000 and above. It is the customer's choice, but banks may make it compulsory from ₹5 lakh.",
       "topic": "payments",
       "heading": "2-rtgs-and-neft-run-by-rbi",
       "match": [
@@ -2319,7 +2323,7 @@
         "Bharat Bill Payment System",
         "Bharat Connect"
       ],
-      "src": "https://npci.org.in/who-we-are/about-us"
+      "src": "https://www.npci.org.in/who-we-are/group-companies/npci-bharat-billpay-ltd/bharat-Connect-overview"
     },
     {
       "id": "netc-fastag",
@@ -2388,7 +2392,7 @@
       "full": null,
       "nameNote": null,
       "meaning": "A firm that lets shops and websites accept payments from customers by cards, UPI and other modes, collects that money and passes it on to the merchant. It needs RBI authorisation if it is not a bank.",
-      "example": "The payment gateway that handles checkout on a shopping website.",
+      "example": "Collects your payment on a shopping site and later pays the seller. A payment gateway, by contrast, only supplies the technology and never holds the money.",
       "topic": "payments",
       "heading": "8-payment-aggregators-ppis-cards-mandates",
       "match": [
@@ -2427,7 +2431,7 @@
         "MDR",
         "Merchant Discount Rate"
       ],
-      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11183"
+      "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310586&reg=48&lang=1"
     },
     {
       "id": "account-aggregator",
@@ -2490,7 +2494,7 @@
         "CPFIR",
         "Central Payments Fraud Information Registry"
       ],
-      "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12431"
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0"
     },
     {
       "id": "daksh",
@@ -2533,7 +2537,7 @@
       "match": [
         "tokenisation"
       ],
-      "src": "https://rbi.org.in/scripts/FAQView.aspx?Id=129"
+      "src": "https://www.rbi.org.in/scripts/BS_ViewMasterDirections.aspx?id=13760"
     },
     {
       "id": "e-mandate",
@@ -2541,7 +2545,7 @@
       "full": null,
       "nameNote": null,
       "meaning": "A one-time digital approval that lets a merchant debit your card, wallet or UPI for repeat payments, such as subscriptions, bills or EMIs, without you approving each one.",
-      "example": "Later debits without extra authentication up to ₹15,000.",
+      "example": "Later debits need no extra authentication up to ₹15,000 (₹1 lakh for insurance, mutual funds and credit card bills).",
       "topic": "payments",
       "heading": "8-payment-aggregators-ppis-cards-mandates",
       "match": [
@@ -2570,7 +2574,7 @@
       "full": null,
       "nameNote": null,
       "meaning": "The RBI board set up under the PSS Act that regulates and supervises payment systems. It is chaired by the RBI Governor.",
-      "example": "In place since 9 May 2025, replacing an earlier board of RBI's Central Board.",
+      "example": "In place since 9 May 2025. It replaced the BPSS, a committee of RBI's Central Board.",
       "topic": "payments",
       "heading": "1-legal-framework",
       "match": [
@@ -2607,7 +2611,7 @@
         "IRDAI",
         "Insurance Regulatory and Development Authority of India"
       ],
-      "src": "https://policyholder.gov.in/web/guest"
+      "src": "https://policyholder.gov.in/web/guest/address-for-communication"
     },
     {
       "id": "pfrda",
@@ -2752,7 +2756,7 @@
       "term": "NFRA",
       "full": "National Financial Reporting Authority",
       "nameNote": null,
-      "meaning": "The regulator of auditors of large companies. It sets high standards for accounting and auditing and oversees the audit work done by auditors.",
+      "meaning": "The regulator of auditors of listed and other large companies. It recommends accounting and auditing standards to the central government, makes sure they are followed and oversees the quality of audit work.",
       "example": null,
       "topic": "markets-regulators",
       "heading": "1-regulators-heads-as-of-29-dec-2026",
@@ -2760,7 +2764,7 @@
         "NFRA",
         "National Financial Reporting Authority"
       ],
-      "src": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/nfra.html"
+      "src": "https://nfra.gov.in/about-department/introduction/"
     },
     {
       "id": "ccil",
@@ -2855,10 +2859,10 @@
     {
       "id": "fedai",
       "term": "FEDAI",
-      "full": "Foreign Exchange Dealers Association of India",
+      "full": "Foreign Exchange Dealers' Association of India",
       "nameNote": null,
       "meaning": "The association of banks authorised to deal in foreign exchange. It sets rules and practices for banks' forex business with customers and each other.",
-      "example": null,
+      "example": "Recognised by RBI as an SRO for Authorised Dealers on 14 Jan 2026.",
       "topic": "markets-regulators",
       "heading": "2-development-finance-institutions-and-market-bodies",
       "match": [
@@ -2866,7 +2870,7 @@
         "Foreign Exchange Dealers' Association of India",
         "Foreign Exchange Dealers Association of India"
       ],
-      "src": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=13221"
+      "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62042"
     },
     {
       "id": "sro",
@@ -2874,7 +2878,7 @@
       "full": "Self-Regulatory Organisation",
       "nameNote": null,
       "meaning": "An industry body that a regulator recognises to set and enforce rules for its own members, working within the regulator's framework.",
-      "example": "FIMMDA is RBI's SRO for financial markets.",
+      "example": "RBI recognised FIMMDA (financial markets, 7 May 2025) and FEDAI (Authorised Dealers in forex, 14 Jan 2026) as SROs.",
       "topic": "markets-regulators",
       "heading": "2-development-finance-institutions-and-market-bodies",
       "match": [
@@ -2923,16 +2927,17 @@
       "term": "SDL",
       "full": "State Development Loan",
       "nameNote": null,
-      "meaning": "A bond issued by a state government to borrow money from the market. It is the state version of a central G-sec.",
+      "meaning": "A bond issued by a state government to borrow money from the market. It is the state version of a central G-sec. RBI now calls these State Government Securities (SGS).",
       "example": null,
       "topic": "markets-regulators",
       "heading": "4-government-securities",
       "match": [
         "SDL",
         "State Development Loan",
-        "State Development Loans"
+        "State Development Loans",
+        "State Government Securities"
       ],
-      "src": "https://rbi.org.in/scripts/FS_FAQs.aspx?Id=79"
+      "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12867&Mode=0"
     },
     {
       "id": "cmb",
@@ -3023,7 +3028,7 @@
         "REIT",
         "Real Estate Investment Trust"
       ],
-      "src": "https://www.sebi.gov.in/sebi_data/faqfiles/sep-2024/1726209828599.pdf"
+      "src": "https://investor.sebi.gov.in/pdf/reference-material/ppt/PPT-10%20Updated%20PPT%20on%20REITs_approved%2030%20Sep%202022.pdf"
     },
     {
       "id": "invit",
@@ -3053,7 +3058,7 @@
         "PMS",
         "Portfolio Management Services"
       ],
-      "src": "https://www.sebi.gov.in/sebi_data/docfiles/20625_t.html"
+      "src": "https://www.corplawupdates.in/updates/sebi-portfolio-managers-regulations-2026-pms-prim"
     },
     {
       "id": "scores",
@@ -3074,7 +3079,7 @@
       "term": "IPO",
       "full": "Initial Public Offering",
       "nameNote": null,
-      "meaning": "When a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "meaning": "When a company's shares are offered to the public for the first time and then listed on a stock exchange. The shares may be new ones (fresh issue, money goes to the company) or existing owners' shares (offer for sale, money goes to them).",
       "example": "Jio Platforms (listed 28 Oct 2026) is India's largest IPO ever.",
       "topic": "markets-regulators",
       "heading": "5-capital-market",
@@ -3105,7 +3110,7 @@
       "term": "NPS",
       "full": "National Pension System",
       "nameNote": null,
-      "meaning": "A pension savings scheme regulated by PFRDA. You and your employer put money in during your working life; it is invested, and you get a lump sum and a pension when you retire.",
+      "meaning": "A pension savings scheme regulated by PFRDA. You put money in during your working life (an employer may add to it); it is invested in the market, and you get a lump sum and a pension when you retire.",
       "example": "NPS Vatsalya (18 Sep 2024) is the NPS for minors.",
       "topic": "markets-regulators",
       "heading": "7-pensions",
@@ -3128,7 +3133,7 @@
         "UPS",
         "Unified Pension Scheme"
       ],
-      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2163608"
+      "src": "https://pfrda.org.in/web/pfrda/schemes/national-pension-system/unified-pension-scheme"
     },
     {
       "id": "apy",
@@ -3143,7 +3148,7 @@
         "APY",
         "Atal Pension Yojana"
       ],
-      "src": "https://www.pfrda.org.in/web/pfrda/about-us/history"
+      "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251"
     },
     {
       "id": "small-savings",
@@ -3165,7 +3170,7 @@
       "term": "PPF",
       "full": "Public Provident Fund",
       "nameNote": null,
-      "meaning": "A 15-year government savings account with tax benefits, open to any individual through a post office or bank.",
+      "meaning": "A 15-year government savings account with tax benefits, open to any resident individual through a post office or bank.",
       "example": null,
       "topic": "markets-regulators",
       "heading": "8-small-savings-rates-oct-dec-2026-unchanged",
@@ -3173,7 +3178,7 @@
         "PPF",
         "Public Provident Fund"
       ],
-      "src": "https://indiapost.gov.in/banking-services/saving"
+      "src": "https://rbi.org.in/ScriptS/PublicationsView.aspx?id=23933"
     },
     {
       "id": "ssy",
@@ -3195,7 +3200,7 @@
       "term": "SCSS",
       "full": "Senior Citizens Savings Scheme",
       "nameNote": null,
-      "meaning": "A government savings scheme for people aged 60 and above that pays interest every quarter.",
+      "meaning": "A 5-year government savings scheme for people aged 60 and above that pays interest every quarter. Those who have retired can join from 55, and retired defence staff from 50.",
       "example": null,
       "topic": "markets-regulators",
       "heading": "8-small-savings-rates-oct-dec-2026-unchanged",
@@ -3203,14 +3208,14 @@
         "SCSS",
         "Senior Citizens Savings Scheme"
       ],
-      "src": "https://indiapost.gov.in/banking-services/saving"
+      "src": "https://sbi.bank.in/web/personal-banking/investments-deposits/govt-schemes/senior-citizens-savings-scheme"
     },
     {
       "id": "nsc",
       "term": "NSC",
       "full": "National Savings Certificate",
       "nameNote": null,
-      "meaning": "A 5-year government savings certificate bought at a post office, with tax benefits; the interest is paid at maturity.",
+      "meaning": "A 5-year government savings certificate bought at a post office or an authorised bank, with tax benefits; the interest is paid at maturity.",
       "example": null,
       "topic": "markets-regulators",
       "heading": "8-small-savings-rates-oct-dec-2026-unchanged",
@@ -3218,14 +3223,14 @@
         "NSC",
         "National Savings Certificate"
       ],
-      "src": "https://indiapost.gov.in/banking-services/saving"
+      "src": "https://rbi.org.in/ScriptS/PublicationsView.aspx?id=23933"
     },
     {
       "id": "kvp",
       "term": "KVP",
       "full": "Kisan Vikas Patra",
       "nameNote": null,
-      "meaning": "A government savings certificate sold at post offices that doubles the money invested over a fixed period.",
+      "meaning": "A government savings certificate sold at post offices and authorised banks that doubles the money invested over a fixed period (115 months at 7.5%).",
       "example": null,
       "topic": "markets-regulators",
       "heading": "8-small-savings-rates-oct-dec-2026-unchanged",
@@ -3233,7 +3238,7 @@
         "KVP",
         "Kisan Vikas Patra"
       ],
-      "src": "https://indiapost.gov.in/banking-services/saving"
+      "src": "https://www.myscheme.gov.in/schemes/kvps"
     },
     {
       "id": "mis",
@@ -3326,7 +3331,7 @@
       "term": "Advance Estimates",
       "full": null,
       "nameNote": null,
-      "meaning": "Early estimates of a year's GDP, made from indicators before the year's full data is in. They are revised later, first as Provisional Estimates and then in further revisions.",
+      "meaning": "Early estimates of a year's GDP, made from indicators before the year's full data is in. The First Advance Estimates come in January and the Second in February. Provisional Estimates follow after the year ends, and are later replaced by revised estimates.",
       "example": "FY27's First Advance Estimates: 7 Jan 2027.",
       "topic": "economy-data",
       "heading": "1-gdp-the-new-series-base-2022-23",
@@ -3334,7 +3339,7 @@
         "Advance Estimates",
         "Provisional Estimates"
       ],
-      "src": "https://mospi.gov.in/sites/default/files/press_release/PR_NAD_07012025_0.pdf"
+      "src": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1779709510470-ADVANCE%20RELEASE%20CALENDAR%202026-27%20Updated%2025.05.2026.pdf"
     },
     {
       "id": "mospi",
@@ -3410,7 +3415,7 @@
         "Core industries",
         "Core Industries"
       ],
-      "src": "https://ies.gov.in/arthapedia/concept/index-eight-core-industries"
+      "src": "https://eaindustry.nic.in/uploaded_files/ici/ICI_Press_Note.pdf"
     },
     {
       "id": "dpiit",
@@ -3462,7 +3467,7 @@
       "term": "LFPR",
       "full": "Labour Force Participation Rate",
       "nameNote": null,
-      "meaning": "The share of people in an age group who are in the labour force, that is, either working or looking for work. Low female LFPR means few women are in the job market.",
+      "meaning": "The share of people in an age group who are in the labour force, that is, working, looking for work or available for work. Low female LFPR means few women are in the job market.",
       "example": null,
       "topic": "economy-data",
       "heading": "5-labour",
@@ -3471,7 +3476,7 @@
         "Labour Force Participation Rate",
         "labour force participation"
       ],
-      "src": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1797330065513_2b33cfec-5b9e-4518-8091-9a50c8b04506_Monthly_Bulletin_Nov_2026.pdf"
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2120359"
     },
     {
       "id": "unemployment-rate",
@@ -3556,7 +3561,7 @@
         "capital expenditure",
         "capex"
       ],
-      "src": "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf"
+      "src": "https://indiabudget.gov.in/doc/Key_to_Budget_Document_2025.pdf"
     },
     {
       "id": "effective-capex",
@@ -3584,7 +3589,9 @@
       "heading": "1-union-budget-2026-27-at-a-glance",
       "match": [
         "Budget Estimates",
-        "Budget Estimate"
+        "Budget Estimate",
+        "BE 2026-27",
+        "BE 2025-26"
       ],
       "src": "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf"
     },
@@ -3599,7 +3606,8 @@
       "heading": "1-union-budget-2026-27-at-a-glance",
       "match": [
         "Revised Estimates",
-        "Revised Estimate"
+        "Revised Estimate",
+        "RE 2025-26"
       ],
       "src": "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf"
     },
@@ -3631,7 +3639,7 @@
         "GST",
         "Goods and Services Tax"
       ],
-      "src": "https://gstcouncil.gov.in/en/gst-council"
+      "src": "https://dor.gov.in/files/inline-documents/GST_FAQ.pdf"
     },
     {
       "id": "gst-council",
@@ -3666,7 +3674,7 @@
       "term": "CAD",
       "full": "Current Account Deficit",
       "nameNote": null,
-      "meaning": "When India pays the world more than it receives for goods, services, income and transfers (like remittances) in a period. It is usually stated as a share of GDP and must be financed by capital inflows.",
+      "meaning": "When India pays the world more than it receives for goods, services, income and transfers (like remittances) in a period. Usually stated as a share of GDP, it is paid for by capital inflows such as FDI, or by using forex reserves.",
       "example": "A large goods trade deficit is partly offset by surpluses in services and remittances.",
       "topic": "economy-data",
       "heading": "7-external-sector",
@@ -3694,7 +3702,7 @@
       "term": "FDI",
       "full": "Foreign Direct Investment",
       "nameNote": null,
-      "meaning": "Investment by a foreign resident in the equity of an unlisted Indian company, or in 10% or more of a listed one. It means a lasting stake in a business, unlike short-term portfolio investment.",
+      "meaning": "Investment by someone resident outside India in the shares of an unlisted Indian company, or in 10% or more of a listed one. It means a lasting stake in a business, unlike short-term portfolio investment.",
       "example": null,
       "topic": "economy-data",
       "heading": "7-external-sector",
@@ -3732,7 +3740,7 @@
         "CEPA",
         "Comprehensive Economic Partnership Agreement"
       ],
-      "src": "https://www.investindia.gov.in/blogs/indias-fta-guide-cepa-tepa-ceta-eu-deals-explained"
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2268595"
     },
     {
       "id": "cecpa",
@@ -3754,7 +3762,7 @@
       "term": "ECTA",
       "full": "Economic Cooperation and Trade Agreement",
       "nameNote": null,
-      "meaning": "The name of India's trade agreement with Australia, an early-harvest deal that cut duties on most goods.",
+      "meaning": "The name of India's trade agreement with Australia. It cut duties on most goods, and the two countries are still negotiating a wider deal called CECA.",
       "example": "In force from 29 Dec 2022.",
       "topic": "economy-data",
       "heading": "7-external-sector",
@@ -3799,7 +3807,7 @@
       "term": "STT",
       "full": "Securities Transaction Tax",
       "nameNote": null,
-      "meaning": "A small tax charged on each purchase or sale of shares, futures and options on Indian stock exchanges, collected at the time of the trade.",
+      "meaning": "A small tax on trades on Indian stock exchanges, collected at the time of the trade. On shares bought for delivery, both buyer and seller pay it; on futures and options, it is charged on the sale.",
       "example": null,
       "topic": "budget-schemes",
       "heading": "3-tax-changes",
@@ -3807,7 +3815,7 @@
         "STT",
         "Securities Transaction Tax"
       ],
-      "src": "https://ies.gov.in/arthapedia/concept/securities-transaction-tax-stt"
+      "src": "https://nsearchives.nseindia.com/content/circulars/FATAX73524.pdf"
     },
     {
       "id": "mat",
@@ -3815,14 +3823,14 @@
       "full": "Minimum Alternate Tax",
       "nameNote": null,
       "meaning": "A minimum tax on companies, worked out on the profit shown in their accounts (book profit). It stops profitable companies from paying little or no tax by using deductions and exemptions.",
-      "example": null,
+      "example": "From 1 Apr 2026 the rate is 14% and it is a final tax: it no longer builds credit to use against later tax.",
       "topic": "budget-schemes",
       "heading": "3-tax-changes",
       "match": [
         "MAT",
         "Minimum Alternate Tax"
       ],
-      "src": "https://www.incometaxindia.gov.in/w/minimum-alternate-tax-mat-"
+      "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202621776101.pdf"
     },
     {
       "id": "tcs",
@@ -3945,7 +3953,7 @@
         "PM SVANidhi",
         "SVANidhi"
       ],
-      "src": "https://myscheme.gov.in/schemes/pm-svanidhi"
+      "src": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-restructuring-extension-of-lending-period-beyond-31-12-2024-of-pm-street-vendors-atmanirbhar-nidhi-pm-svanidhi-scheme/"
     },
     {
       "id": "pm-kisan",
@@ -3984,7 +3992,7 @@
       "full": "Kisan Credit Card",
       "nameNote": null,
       "meaning": "A credit line from banks that gives farmers timely, low-cost loans for crops and allied work like dairy and fisheries. The Government pays part of the interest (interest subvention).",
-      "example": null,
+      "example": "Interest help covers loans up to ₹3 lakh; Budget 2025-26 announced raising this to ₹5 lakh.",
       "topic": "budget-schemes",
       "heading": "5-farmers",
       "match": [
@@ -4006,7 +4014,7 @@
         "MSP",
         "Minimum Support Price"
       ],
-      "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260617"
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2294446"
     },
     {
       "id": "kharif-rabi",
@@ -4028,14 +4036,14 @@
       "full": "Self Help Group",
       "nameNote": null,
       "meaning": "A small group of people, usually rural women, who save together, lend to each other and take bank loans as a group. They are promoted under the rural livelihoods mission (DAY-NRLM).",
-      "example": null,
+      "example": "Usually 10 to 20 women per group.",
       "topic": "budget-schemes",
       "heading": "5-farmers",
       "match": [
         "SHG",
         "Self Help Group"
       ],
-      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2040878"
+      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasterCirculars.aspx?Id=12665"
     },
     {
       "id": "lakhpati-didi",
@@ -4049,7 +4057,7 @@
       "match": [
         "Lakhpati Didi"
       ],
-      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2040878"
+      "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc2024829382701.pdf"
     },
     {
       "id": "mgnrega",
@@ -4064,7 +4072,7 @@
         "MGNREGA",
         "Mahatma Gandhi National Rural Employment Guarantee Act"
       ],
-      "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251222741501.pdf"
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2259703"
     },
     {
       "id": "vb-g-ram-g",
@@ -4079,7 +4087,7 @@
         "VB-G RAM G",
         "Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin)"
       ],
-      "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251222741501.pdf"
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2259703"
     },
     {
       "id": "pm-vbry",
@@ -4118,8 +4126,8 @@
       "id": "pmay",
       "term": "PMAY",
       "full": "Pradhan Mantri Awas Yojana",
-      "nameNote": "The rural part is officially spelt Pradhan Mantri Awaas Yojana - Gramin (PMAY-G); the urban part is PMAY-Urban (PMAY-U).",
-      "meaning": "The government housing scheme. PMAY-Gramin gives grants to poor rural families to build a pucca house; PMAY-Urban helps poorer urban families build, buy or rent a house.",
+      "nameNote": "Spelling differs by ministry: urban is Pradhan Mantri Awas Yojana - Urban (PMAY-U); rural is Pradhan Mantri Awaas Yojana - Gramin (PMAY-G).",
+      "meaning": "The government housing scheme. PMAY-Gramin gives grants to poor rural families to build a pucca house; PMAY-Urban helps urban poor and middle-class families build, buy or rent a house.",
       "example": null,
       "topic": "budget-schemes",
       "heading": "7-health-housing-energy-tribal",
@@ -4128,7 +4136,7 @@
         "Pradhan Mantri Awas Yojana",
         "Pradhan Mantri Awaas Yojana"
       ],
-      "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2043921"
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2043924"
     },
     {
       "id": "pm-e-drive",
@@ -4143,7 +4151,7 @@
         "PM E-DRIVE",
         "PM Electric Drive Revolution in Innovative Vehicle Enhancement"
       ],
-      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2070937"
+      "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154408"
     },
     {
       "id": "pvtg",
@@ -4181,14 +4189,14 @@
       "full": "Prime Minister's Development Initiative for North East Region",
       "nameNote": null,
       "meaning": "A fully Centre-funded scheme of the Ministry of Development of North Eastern Region (DoNER) that funds infrastructure, social development and livelihood projects in the North-East.",
-      "example": null,
+      "example": "From 2026-27 it is merged with NESIDS-Roads and NESIDS-OTRI into PM-DevINE 2.0.",
       "topic": "budget-schemes",
       "heading": "8-cabinet-decisions-dec-2026",
       "match": [
         "PM-DevINE",
         "Prime Minister's Development Initiative for North East Region"
       ],
-      "src": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-new-scheme-prime-ministers-development-initiative-for-north-east-region-pm-devine-for-the-remaining-four-years-of-the-15th-finance-commission-from-2022-23-to-2025/"
+      "src": "https://newsonair.gov.in/cabinet-approves-continuation-of-central-sector-schemes-of-ministry-of-doner-during-16th-finance-commission-cycle/"
     },
     {
       "id": "treds",
@@ -4248,7 +4256,7 @@
         "FSR",
         "Financial Stability Report"
       ],
-      "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63050"
+      "src": "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1312"
     },
     {
       "id": "rbi-dpi",
@@ -4368,14 +4376,14 @@
         "FATF",
         "Financial Action Task Force"
       ],
-      "src": "https://www.fatf-gafi.org/en/the-fatf/fatf-presidency/FATF-Presidency-Giles-Thomson.html"
+      "src": "https://www.fatf-gafi.org/en/countries/black-and-grey-lists.html"
     },
     {
       "id": "adb",
       "term": "ADB",
       "full": "Asian Development Bank",
       "nameNote": null,
-      "meaning": "A development bank that lends to its member countries for projects across Asia and the Pacific, such as roads, power and water. HQ Manila.",
+      "meaning": "A development bank that lends to governments and private companies for projects across Asia and the Pacific, such as roads, power and water. HQ Manila.",
       "example": "Its Asian Development Outlook gives growth forecasts for India.",
       "topic": "intl-orgs",
       "heading": "organisations-hq-members-head-dec-2026-founding-year-in-brackets-where-often-asked",
@@ -4428,14 +4436,14 @@
         "European Central Bank",
         "ECB President"
       ],
-      "src": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central"
+      "src": "https://www.ecb.europa.eu/ecb/orga/escb/html/index.en.html"
     },
     {
       "id": "wto",
       "term": "WTO",
       "full": "World Trade Organization",
       "nameNote": null,
-      "meaning": "The only global body that sets and enforces the rules for trade between countries and settles trade disputes. Set up in 1995; HQ Geneva.",
+      "meaning": "The only international organisation that deals with the rules of trade between nations. Member countries agree the rules; the WTO runs the trade agreements and handles trade disputes. Set up in 1995; HQ Geneva.",
       "example": null,
       "topic": "intl-orgs",
       "heading": "organisations-hq-members-head-dec-2026-founding-year-in-brackets-where-often-asked",
@@ -4471,7 +4479,7 @@
       "match": [
         "OECD"
       ],
-      "src": "https://newsonair.gov.in/oecd-raises-indias-economic-growth-to-7-5-from-7-1-for-current-fy/"
+      "src": "https://www.oecd.org/en/countries/india.html"
     },
     {
       "id": "opec",
@@ -4572,7 +4580,7 @@
         "UNSC",
         "UN Security Council"
       ],
-      "src": "https://www.un.org/sc"
+      "src": "https://research.un.org/en/docs/sc/introduction"
     },
     {
       "id": "g20",
@@ -4587,7 +4595,7 @@
         "G20",
         "Group of Twenty"
       ],
-      "src": "https://www.bundesbank.de/en/tasks/topics/g20-the-group-of-twenty-645740"
+      "src": "https://www.mea.gov.in/Portal/ForeignRelation/G20_2026.pdf"
     },
     {
       "id": "g7",
@@ -4608,7 +4616,7 @@
       "id": "brics",
       "term": "BRICS",
       "full": null,
-      "nameNote": "Not an expansion: the initials of its first five members, Brazil, Russia, India, China and South Africa. More countries have joined since.",
+      "nameNote": "Not an expansion: the initials of Brazil, Russia, India, China and South Africa. It began as BRIC (first summit 2009); members agreed to add South Africa in 2010. More countries have joined since.",
       "meaning": "A forum of major emerging economies that meet yearly to coordinate on economy and politics. It has no founding treaty or permanent office; the chair rotates.",
       "example": "It set up the New Development Bank (NDB).",
       "topic": "intl-orgs",
@@ -4631,7 +4639,7 @@
         "SCO",
         "Shanghai Cooperation Organisation"
       ],
-      "src": "https://eng.sectsco.org/20231127/1168690.html"
+      "src": "https://www.mea.gov.in/Portal/ForeignRelation/India-SCO_Cooperation.pdf"
     },
     {
       "id": "asean",
@@ -4769,7 +4777,7 @@
       "term": "COP",
       "full": "Conference of the Parties",
       "nameNote": null,
-      "meaning": "The yearly UN climate conference, where countries that signed the UN climate treaty review progress and agree on action. The number is the edition.",
+      "meaning": "A meeting of all countries that have joined a treaty. Here it means the yearly UN climate (UNFCCC) conference, where they review progress and agree on action; the number is the edition. Other treaties, such as biodiversity, hold their own COPs.",
       "example": "COP31 was the 31st such meeting.",
       "topic": "intl-orgs",
       "heading": "summits-of-2026",
@@ -4986,14 +4994,14 @@
         "Ramsar sites",
         "Ramsar Convention"
       ],
-      "src": "https://ramsar.org/history-convention"
+      "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10255_20261025_09460901.pdf"
     },
     {
       "id": "wnbr",
       "term": "WNBR",
       "full": "World Network of Biosphere Reserves",
       "nameNote": null,
-      "meaning": "UNESCO's list of biosphere reserves: large protected areas that mix nature with people living and working there. It runs under UNESCO's Man and the Biosphere (MAB) programme.",
+      "meaning": "UNESCO's worldwide network of biosphere reserves: areas that combine protecting nature with sustainable development for the people living there. It runs under UNESCO's Man and the Biosphere (MAB) programme. Not every Indian biosphere reserve is in it.",
       "example": "Cold Desert (Himachal Pradesh) entered WNBR in Sep 2025.",
       "topic": "static-gk",
       "heading": "wetlands-and-wildlife",
@@ -5001,7 +5009,531 @@
         "WNBR",
         "World Network of Biosphere Reserves"
       ],
-      "src": "https://hlpf.un.org/inputs/the-man-and-the-biosphere-mab-programme-of-unesco-and-its-world-network-of-biosphere"
+      "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2331747&reg=48&lang=2"
+    },
+    {
+      "id": "moratorium",
+      "term": "Moratorium",
+      "full": null,
+      "nameNote": null,
+      "meaning": "A temporary freeze the Central Government puts on a troubled bank's payments, at RBI's request, under Section 45 of the Banking Regulation Act. It gives RBI time to plan a rescue or a merger with another bank.",
+      "example": "Yes Bank was put under moratorium on 5 March 2020.",
+      "topic": "rbi-basics",
+      "heading": "5-key-sections",
+      "match": [
+        "Moratorium"
+      ],
+      "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=49476"
+    },
+    {
+      "id": "pso",
+      "term": "PSO",
+      "full": "Payment System Operator",
+      "nameNote": null,
+      "meaning": "A company authorised under the Payment and Settlement Systems Act, 2007 to run a payment system, such as a card network, a wallet issuer or a payment aggregator.",
+      "example": "NPCI and CCIL are non-bank PSOs.",
+      "topic": "rbi-in-news",
+      "heading": "3-directions-issued-sep-dec-2026",
+      "match": [
+        "PSO",
+        "Payment System Operator",
+        "Payment System Operators"
+      ],
+      "src": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13751"
+    },
+    {
+      "id": "single-access-route",
+      "term": "Single Access Route",
+      "full": null,
+      "nameNote": null,
+      "meaning": "The one route, from 4 Dec 2026, for foreign portfolio investors to put fresh money into Indian corporate bonds. It has no investment limit.",
+      "example": "For fresh corporate bond investment it replaced the General Route and the Voluntary Retention Route.",
+      "topic": "rbi-in-news",
+      "heading": "1-policy-day-announcements",
+      "match": [
+        "Single Access Route"
+      ],
+      "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13779&amp=&Mode=0"
+    },
+    {
+      "id": "voluntary-retention-route",
+      "term": "Voluntary Retention Route",
+      "full": null,
+      "nameNote": null,
+      "meaning": "An older route that let foreign portfolio investors buy Indian debt with fewer limits if they promised to keep the money in India for a minimum period, usually three years. Closed to new investment from 4 Dec 2026.",
+      "example": null,
+      "topic": "rbi-in-news",
+      "heading": "1-policy-day-announcements",
+      "match": [
+        "Voluntary Retention Route"
+      ],
+      "src": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13779&amp=&Mode=0"
+    },
+    {
+      "id": "legal-tender",
+      "term": "Legal tender",
+      "full": null,
+      "nameNote": null,
+      "meaning": "Money that the law recognises for paying a debt or bill. Coins are legal tender only up to a limit in one payment.",
+      "example": "Coins of Re 1 and above: up to ₹1,000 per transaction.",
+      "topic": "rbi-basics",
+      "heading": "6-currency-management",
+      "match": [
+        "legal tender"
+      ],
+      "src": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=136"
+    },
+    {
+      "id": "disinvestment",
+      "term": "Disinvestment",
+      "full": null,
+      "nameNote": null,
+      "meaning": "The Government selling part or all of its shares in a company it owns. In a strategic disinvestment, control of the company also passes to the buyer.",
+      "example": null,
+      "topic": "banking-news",
+      "heading": "3-policy-and-governance",
+      "match": [
+        "disinvestment"
+      ],
+      "src": "https://dipam.gov.in/dipam-faq"
+    },
+    {
+      "id": "ofcb",
+      "term": "OFCB",
+      "full": "Overseas Foreign Currency Borrowings",
+      "nameNote": null,
+      "meaning": "Loans that Indian banks themselves raise abroad in foreign currency. Under RBI's 2026 swap facility, banks could swap the dollars from such borrowings with RBI.",
+      "example": "To qualify, the borrowing had to be for at least 3 years.",
+      "topic": "monetary-policy",
+      "heading": "9-external-sector",
+      "match": [
+        "OFCB"
+      ],
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13469"
+    },
+    {
+      "id": "collateral",
+      "term": "Collateral",
+      "full": null,
+      "nameNote": null,
+      "meaning": "Something of value, such as government securities, gold or property, that a borrower pledges against a loan. If the borrower does not repay, the lender can sell it.",
+      "example": "In a repo, banks give RBI government securities as collateral. Under the SDF, RBI gives none.",
+      "topic": "monetary-policy",
+      "heading": "4-policy-rates-and-liquidity-tools-29-dec-2026",
+      "match": [
+        "collateral"
+      ],
+      "src": "https://www.rbi.org.in/Scripts/FS_Overview.aspx?fn=2752"
+    },
+    {
+      "id": "moral-suasion",
+      "term": "Moral suasion",
+      "full": null,
+      "nameNote": null,
+      "meaning": "RBI persuading banks by advice, meetings or appeals, instead of a binding order, to lend more or less to certain areas.",
+      "example": null,
+      "topic": "monetary-policy",
+      "heading": "6-qualitative-tools-and-transmission",
+      "match": [
+        "moral suasion"
+      ],
+      "src": "https://www.gktoday.in/selective-credit-control"
+    },
+    {
+      "id": "margin-requirement",
+      "term": "Margin requirement",
+      "full": null,
+      "nameNote": null,
+      "meaning": "The gap a bank must keep between the value of the security pledged and the loan given. A higher margin means a smaller loan, which discourages borrowing to speculate.",
+      "example": "With a 40% margin, goods worth ₹100 get a loan of at most ₹60.",
+      "topic": "monetary-policy",
+      "heading": "6-qualitative-tools-and-transmission",
+      "match": [
+        "margin requirement",
+        "margin requirements"
+      ],
+      "src": "https://www.gktoday.in/instruments-of-credit-control/"
+    },
+    {
+      "id": "selective-credit-control",
+      "term": "Selective credit control",
+      "full": null,
+      "nameNote": null,
+      "meaning": "RBI rules that steer bank loans towards or away from particular uses or goods, without changing the total amount of money. Used in the past to stop loans for hoarding and speculation.",
+      "example": null,
+      "topic": "monetary-policy",
+      "heading": "6-qualitative-tools-and-transmission",
+      "match": [
+        "selective credit control"
+      ],
+      "src": "https://www.gktoday.in/selective-credit-control"
+    },
+    {
+      "id": "tier-1-capital",
+      "term": "Tier 1 capital",
+      "full": null,
+      "nameNote": null,
+      "meaning": "A bank's going-concern capital, which absorbs losses while the bank is still running. It is CET1 plus Additional Tier 1 (AT1) bonds. Tier 2 capital, mainly long-term debt, absorbs losses only once the bank fails.",
+      "example": "Indian commercial banks need Tier 1 of at least 7% of risk-weighted assets.",
+      "topic": "banking-regulation",
+      "heading": "3-basel-iii-capital-and-liquidity",
+      "match": [
+        "Tier 1 capital"
+      ],
+      "src": "https://rbi.org.in/scriptS/BS_ViewMasDirections.aspx?id=13159"
+    },
+    {
+      "id": "credit-to-gdp-gap",
+      "term": "Credit-to-GDP gap",
+      "full": null,
+      "nameNote": null,
+      "meaning": "How far the country's ratio of loans to GDP is above its long-term trend. A big positive gap warns that lending is growing too fast. RBI uses it as the main guide for the CCyB.",
+      "example": "Under RBI's 2015 rules the buffer can start at a gap of 3 percentage points and is highest at 15.",
+      "topic": "banking-regulation",
+      "heading": "3-basel-iii-capital-and-liquidity",
+      "match": [
+        "credit-to-GDP gap"
+      ],
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Mode=0&Id=9546"
+    },
+    {
+      "id": "credit-information-company",
+      "term": "Credit information company",
+      "full": null,
+      "nameNote": null,
+      "meaning": "A company, often called a credit bureau, that collects people's and firms' loan repayment records from lenders and gives out credit reports and scores. RBI registers it under a 2005 Act.",
+      "example": "India has four: TransUnion CIBIL, Equifax, Experian and CRIF. Each must give you one free full report a year.",
+      "topic": "banking-regulation",
+      "heading": "7-customer-protection",
+      "match": [
+        "credit information company",
+        "credit information companies"
+      ],
+      "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12926"
+    },
+    {
+      "id": "small-and-marginal-farmers",
+      "term": "Small and marginal farmers",
+      "full": null,
+      "nameNote": null,
+      "meaning": "Farmers with little land: a marginal farmer has up to 1 hectare, a small farmer more than 1 and up to 2 hectares. Banks have a separate PSL sub-target for them.",
+      "example": "The sub-target is 10% of ANBC.",
+      "topic": "banking-regulation",
+      "heading": "5-priority-sector-lending-psl",
+      "match": [
+        "small and marginal farmers",
+        "small/marginal farmers",
+        "SF/MF"
+      ],
+      "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0"
+    },
+    {
+      "id": "substandard-asset",
+      "term": "Substandard asset",
+      "full": null,
+      "nameNote": null,
+      "meaning": "A loan that has been an NPA for 12 months or less. After 12 months as substandard it becomes a doubtful asset. A loss asset is one whose loss has been identified but not yet fully written off.",
+      "example": "Provision needed: substandard 15% (25% if unsecured); loss 100%.",
+      "topic": "banking-regulation",
+      "heading": "4-asset-quality-npa-sma-ecl-pca",
+      "match": [
+        "substandard asset",
+        "substandard"
+      ],
+      "src": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13146"
+    },
+    {
+      "id": "weaker-sections",
+      "term": "Weaker sections",
+      "full": null,
+      "nameNote": null,
+      "meaning": "Groups named in RBI's priority sector rules for a separate lending target. They include small and marginal farmers, Scheduled Castes and Tribes, Self Help Groups, persons with disabilities and notified minority communities.",
+      "example": "Domestic SCBs must lend them 12% of ANBC.",
+      "topic": "banking-regulation",
+      "heading": "5-priority-sector-lending-psl",
+      "match": [
+        "weaker sections"
+      ],
+      "src": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12799&fn=2754&Mode=0"
+    },
+    {
+      "id": "resolution-applicant",
+      "term": "Resolution applicant",
+      "full": null,
+      "nameNote": null,
+      "meaning": "A person or company that submits a resolution plan under the IBC to rescue a defaulting company and keep it running, usually by taking it over.",
+      "example": "An ARC needs a Net Owned Fund of ₹1,000 crore to be one.",
+      "topic": "banking-regulation",
+      "heading": "10-recovery-and-insolvency",
+      "match": [
+        "resolution applicant"
+      ],
+      "src": "https://ibbi.gov.in/uploads/legalframwork/2022-04-28-181717-r28jw-af0143991dbbd963f47def187e86517f.pdf"
+    },
+    {
+      "id": "upi-circle",
+      "term": "UPI Circle",
+      "full": null,
+      "nameNote": "A product name, not an abbreviation.",
+      "meaning": "A UPI feature that lets you allow a trusted person, such as a child or an elderly parent, to pay from your bank account. In full delegation they pay on their own within limits; in partial delegation you approve each payment.",
+      "example": "Full delegation: ₹5,000 per transaction, ₹15,000 a month, up to 5 secondary users.",
+      "topic": "payments",
+      "heading": "4-upi-limits",
+      "match": [
+        "UPI Circle"
+      ],
+      "src": "https://businesstoday.in/personal-finance/news/story/upi-circle-launched-for-designated-secondary-users-know-features-monthly-cap-guidelines-for-usage-rbi-shaktikanta-das-443493-2024-08-29"
+    },
+    {
+      "id": "afa",
+      "term": "Additional factor authentication (AFA)",
+      "full": "Additional Factor of Authentication",
+      "nameNote": null,
+      "meaning": "A second proof that it is really you making a payment, on top of the first one. The proof can be something you know (PIN), something you have (phone or card) or something you are (fingerprint).",
+      "example": "An OTP asked for after you enter your card details.",
+      "topic": "payments",
+      "heading": "9-authentication-directions-in-force-1-apr-2026",
+      "match": [
+        "additional factor authentication",
+        "AFA"
+      ],
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12898&Mode=0"
+    },
+    {
+      "id": "nfc",
+      "term": "NFC",
+      "full": "Near Field Communication",
+      "nameNote": null,
+      "meaning": "Short-range wireless technology that lets two devices exchange data when held very close together. It is what makes tap-to-pay with a phone or card work.",
+      "example": "Tapping a phone on a shop's card machine.",
+      "topic": "payments",
+      "heading": "4-upi-limits",
+      "match": [
+        "NFC"
+      ],
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12898&Mode=0"
+    },
+    {
+      "id": "t-plus-1",
+      "term": "T+1",
+      "full": null,
+      "nameNote": "T is the day of the transaction; the number is the days after it.",
+      "meaning": "A way to state a deadline. T is the day the payment or share trade happens, so T+1 means one day later, T+5 five days later and T+0 the same day.",
+      "example": "A failed UPI transfer on 10 January must be reversed by 11 January (T+1).",
+      "topic": "payments",
+      "heading": "10-rbis-consolidated-payment-directions-24-dec-2026",
+      "match": [
+        "T+1",
+        "T+5",
+        "T+0"
+      ],
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13807&Mode=0"
+    },
+    {
+      "id": "business-correspondent",
+      "term": "Business Correspondent (BC)",
+      "full": null,
+      "nameNote": null,
+      "meaning": "A person or company that a bank appoints to offer its services outside a branch, such as cash deposits and withdrawals in a village shop.",
+      "example": "Cash pay-in through a BC: up to ₹5,000 per transaction.",
+      "topic": "payments",
+      "heading": "8-payment-aggregators-ppis-cards-mandates",
+      "match": [
+        "BCs",
+        "Business Correspondent",
+        "Business Correspondents"
+      ],
+      "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0"
+    },
+    {
+      "id": "annuity",
+      "term": "Annuity",
+      "full": null,
+      "nameNote": null,
+      "meaning": "A product you buy with a lump sum that then pays you a regular income, usually for life. In NPS, part of your savings must buy an annuity, and that becomes your pension.",
+      "example": "Non-government NPS subscribers: at least 20% of the corpus (Dec 2025 rule).",
+      "topic": "markets-regulators",
+      "heading": "7-pensions",
+      "match": [
+        "annuity"
+      ],
+      "src": "https://www.business-standard.com/finance/personal-finance/pfrda-allows-financial-assistance-against-nps-corpus-under-exit-rule-tweaks-125121601190_1.html"
+    },
+    {
+      "id": "non-competitive-bidding",
+      "term": "Non-competitive bidding",
+      "full": null,
+      "nameNote": null,
+      "meaning": "A way for small investors to buy government securities in an auction without quoting a price. They get them at the weighted average price set by the big competitive bidders.",
+      "example": "Reserved: 5% in central G-secs, 10% in state loans.",
+      "topic": "markets-regulators",
+      "heading": "4-government-securities",
+      "match": [
+        "non-competitive bids",
+        "non-competitive bidding"
+      ],
+      "src": "https://www.rbi.org.in/scripts/faqview.aspx?id=79"
+    },
+    {
+      "id": "niti-aayog",
+      "term": "NITI Aayog",
+      "full": "National Institution for Transforming India",
+      "nameNote": null,
+      "meaning": "The Union Government's policy think tank, chaired by the Prime Minister. It advises the Centre and States and publishes rankings of States. It replaced the Planning Commission.",
+      "example": "Set up on 1 Jan 2015; publishes the Fiscal Health Index and SDG India Index.",
+      "topic": "reports-indices",
+      "heading": "3-niti-aayog-indices",
+      "match": [
+        "NITI Aayog"
+      ],
+      "src": "https://www.pmindia.gov.in/en/news_updates/government-constitutes-national-institution-for-transforming-india-niti-aayog/"
+    },
+    {
+      "id": "roa-roe",
+      "term": "RoA / RoE",
+      "full": "Return on Assets / Return on Equity",
+      "nameNote": null,
+      "meaning": "Two measures of bank profit. RoA is net profit as a share of the bank's average total assets. RoE is net profit as a share of the owners' money (share capital, reserves and surplus).",
+      "example": "Banks earned RoA of 1.4% and RoE of 13.2% in 2025-26.",
+      "topic": "reports-indices",
+      "heading": "1-rbi-publications",
+      "match": [
+        "RoA",
+        "RoE"
+      ],
+      "src": "https://saiindia.gov.in/uploads/download_audit_report/2017/Glossary_of_Report_No.28_of_2017_-_Performance_audit_Union_Government_Recapitalisation_of_Public_Sector_Banks_Reports_of_Ministry_of_Finance.pdf"
+    },
+    {
+      "id": "divisible-pool",
+      "term": "Divisible pool",
+      "full": null,
+      "nameNote": null,
+      "meaning": "The part of the Centre's tax collections that is shared with the States. Cesses and surcharges are left out, so the Centre keeps those.",
+      "example": "The 16th Finance Commission kept the States' share at 41% of this pool.",
+      "topic": "economy-data",
+      "heading": "6-fiscal-and-gst",
+      "match": [
+        "divisible pool"
+      ],
+      "src": "https://csep.org/blog/the-hidden-cost-of-cesses-and-surcharges-for-indian-states/"
+    },
+    {
+      "id": "blc-ahp-arh-iss",
+      "term": "BLC / AHP / ARH / ISS",
+      "full": "Beneficiary-Led Construction; Affordable Housing in Partnership; Affordable Rental Housing; Interest Subsidy Scheme",
+      "nameNote": null,
+      "meaning": "The four parts (verticals) of PMAY-Urban 2.0: help to build your own house, to buy a flat in a partnership project, to rent a house, and an interest subsidy on a home loan.",
+      "example": null,
+      "topic": "budget-schemes",
+      "heading": "7-health-housing-energy-tribal",
+      "match": [
+        "BLC, AHP, ARH, ISS"
+      ],
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2043924"
+    },
+    {
+      "id": "interest-subvention",
+      "term": "Interest subvention",
+      "full": null,
+      "nameNote": null,
+      "meaning": "Part of a borrower's interest paid by the Government, so the loan costs less.",
+      "example": "Farmers pay 7% on a KCC crop loan, or 4% if they repay on time.",
+      "topic": "budget-schemes",
+      "heading": "5-farmers",
+      "match": [
+        "interest subvention"
+      ],
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2106230"
+    },
+    {
+      "id": "central-sector-scheme",
+      "term": "Central Sector Scheme",
+      "full": null,
+      "nameNote": null,
+      "meaning": "A scheme fully paid for and run by the Central Government. In a Centrally Sponsored Scheme, the Centre and States share the cost and States run it.",
+      "example": "PM-KISAN is a Central Sector Scheme.",
+      "topic": "budget-schemes",
+      "heading": "1-union-budget-2026-27-at-a-glance",
+      "match": [
+        "Central sector schemes",
+        "Central Sector Scheme",
+        "Central Sector Schemes"
+      ],
+      "src": "https://ies.gov.in/arthapedia/concept/central-sector-and-centrally-sponsored-schemes"
+    },
+    {
+      "id": "delimitation",
+      "term": "Delimitation",
+      "full": null,
+      "nameNote": null,
+      "meaning": "Fixing the number of seats in the Lok Sabha and state Assemblies and redrawing constituency boundaries. An independent Delimitation Commission does it.",
+      "example": "The Lok Sabha keeps 543 elected seats until delimitation is done.",
+      "topic": "static-gk",
+      "heading": "polity",
+      "match": [
+        "Delimitation",
+        "delimitation"
+      ],
+      "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350310"
+    },
+    {
+      "id": "sherpa",
+      "term": "Sherpa",
+      "full": null,
+      "nameNote": "Named after the Himalayan people known for guiding climbers.",
+      "meaning": "A leader's official representative who prepares a summit such as BRICS or G20: sets the agenda, negotiates the joint statement and settles differences before the leaders meet.",
+      "example": "India handed the BRICS chair to China at a Sherpa meeting in Jaipur in Dec 2026.",
+      "topic": "intl-orgs",
+      "heading": "big-news-octdec-2026",
+      "match": [
+        "Sherpa"
+      ],
+      "src": "https://www.gktoday.in/role-of-sherpas-in-international-summits/"
+    },
+    {
+      "id": "net-zero",
+      "term": "Net zero",
+      "full": null,
+      "nameNote": null,
+      "meaning": "Cutting greenhouse gas emissions as close to zero as possible, with whatever is left absorbed again, for example by forests and oceans.",
+      "example": "India's target year is 2070.",
+      "topic": "ca-sports-sci-defence",
+      "heading": "7-environment-and-firsts",
+      "match": [
+        "Net zero",
+        "net zero"
+      ],
+      "src": "https://news.un.org/en/story/2021/10/1104022"
+    },
+    {
+      "id": "nato",
+      "term": "NATO",
+      "full": "North Atlantic Treaty Organization",
+      "nameNote": null,
+      "meaning": "A military alliance of 32 countries in Europe and North America. An attack on one member is treated as an attack on all. HQ Brussels.",
+      "example": "India is not a member.",
+      "topic": "intl-orgs",
+      "heading": "organisations-hq-members-head-dec-2026-founding-year-in-brackets-where-often-asked",
+      "match": [
+        "NATO"
+      ],
+      "src": "https://www.nato.int/en/what-is-nato"
+    },
+    {
+      "id": "theatre-command",
+      "term": "Theatre command",
+      "full": null,
+      "nameNote": null,
+      "meaning": "A plan to put Army, Navy and Air Force units for one region under a single commander, instead of separate commands for each service.",
+      "example": "Not yet created in India as of Dec 2026.",
+      "topic": "ca-sports-sci-defence",
+      "heading": "4-defence",
+      "match": [
+        "Theatre command",
+        "Theatre commands",
+        "theatre command"
+      ],
+      "src": "https://www.nextias.com/ca/editorial-analysis/12-12-2026/debate-over-integrated-theatre-commands"
     }
   ]
 }
