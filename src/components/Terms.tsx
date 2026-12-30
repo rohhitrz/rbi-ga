@@ -6,6 +6,7 @@ import {
   useRef,
   useState,
   type KeyboardEvent,
+  isValidElement,
   type MouseEvent,
   type ReactNode,
 } from 'react';
@@ -54,12 +55,31 @@ function isFocusVisible(el: Element): boolean {
   }
 }
 
+/** The text a term shows on the page (e.g. "NBFCs"), for its screen reader label. */
+function textOf(node: ReactNode): string {
+  if (node == null || typeof node === 'boolean') return '';
+  if (typeof node === 'string' || typeof node === 'number') return String(node);
+  if (Array.isArray(node)) return node.map(textOf).join('');
+  if (isValidElement<{ children?: ReactNode }>(node)) return textOf(node.props.children);
+  return '';
+}
+
 /** A term in running text: dotted underline; hover, focus or tap shows its card. */
 export function TermLink({ id, children }: { id: string; children: ReactNode }) {
   const ref = useRef<HTMLSpanElement>(null);
   const isOpen = useIsOpenOn(ref);
+  // A card must not outlive its term: when the term leaves the page (for example "Hide key terms"
+  // re-renders the key points), close the card that is open on it, so a hidden answer never shows.
+  useEffect(() => {
+    const el = ref.current;
+    return () => {
+      const cur = termCard.get();
+      if (el && cur && cur.el === el) termCard.set(null);
+    };
+  }, []);
   const term = TERM_BY_ID.get(id);
   if (!term) return <>{children}</>;
+  const shown = textOf(children).trim() || term.term;
 
   const toggle = (fromKeyboard: boolean) => {
     clearTimers();
@@ -86,7 +106,7 @@ export function TermLink({ id, children }: { id: string; children: ReactNode }) 
       aria-haspopup="dialog"
       aria-expanded={isOpen}
       aria-describedby={isOpen ? CARD_ID : undefined}
-      aria-label={`${typeof children === 'string' ? children : term.term}: show meaning`}
+      aria-label={`${shown}: show meaning`}
       onClick={() => toggle(false)}
       onKeyDown={onKey}
       onPointerEnter={(e) => {

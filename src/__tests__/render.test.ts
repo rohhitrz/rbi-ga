@@ -190,6 +190,13 @@ describe('pages render', () => {
     expect(renderToString(createElement(StrictMode, null, createElement(KeyPointList, { points })))).toContain('class="term"');
   });
 
+  it('a term is read out as shown on the page (NBFCs, not NBFC)', async () => {
+    const { TermLink } = await import('../components/Terms');
+    const id = [...(await import('../data')).TERM_BY_ID.keys()].find((k) => k === 'nbfc') ?? 'repo-rate';
+    const html = renderToString(createElement(TermLink, { id, children: 'NBFCs' }));
+    expect(html).toContain('aria-label="NBFCs: show meaning"');
+  });
+
   it('skip link and a focusable main on every page', () => {
     for (const hash of ['#/', '#/summary', '#/practice', '#/patterns', '#/mistakes', '#/marked', '#/terms', `#/t/${TOPICS[0].id}`]) {
       const html = render(hash);

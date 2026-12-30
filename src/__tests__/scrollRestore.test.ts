@@ -4,9 +4,8 @@ import { initScrollRestore, takeRestore, type ScrollEnv } from '../lib/scrollRes
 type Fn = (e: Event) => void;
 
 /** A fake window: links, contents links (preventDefault), Back, reload. */
-function fakeEnv(hash = '#/summary', nav = 'navigate', saved: string | null = null) {
+function fakeEnv(hash = '#/summary', nav = 'navigate', saved: string | null = null, store = new Map<string, string>()) {
   const on: Record<string, Fn[]> = {};
-  const store = new Map<string, string>();
   if (saved) store.set('rbiga2:scroll', saved);
   const env: ScrollEnv & { scrollY: number } = {
     addEventListener: (t, fn) => void (on[t] ||= []).push(fn),
@@ -84,5 +83,18 @@ describe('scroll restore', () => {
     w.env.scrollY = 1234;
     w.pagehide();
     expect(JSON.parse(w.store.get('rbiga2:scroll')!)).toEqual({ hash: '#/summary', y: 1234 });
+  });
+
+  it('Back still returns to an earlier page after a reload', () => {
+    const w = fakeEnv('#/summary');
+    initScrollRestore(w.env);
+    w.env.scrollY = 7000;
+    w.linkTo('#/terms/sdf');
+    // Reload on the terms page: a fresh start of the module in the same tab.
+    const r = fakeEnv('#/terms/sdf', 'reload', null, w.store);
+    initScrollRestore(r.env);
+    takeRestore();
+    r.back('#/summary');
+    expect(takeRestore()).toBe(7000);
   });
 });

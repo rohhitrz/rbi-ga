@@ -16,6 +16,8 @@ export interface ScrollEnv {
 }
 
 const KEY = 'rbiga2:scroll';
+/** Spots of earlier pages in this tab, so Back still returns to them after a reload. */
+const SPOTS_KEY = 'rbiga2:spots';
 const MAX = 50;
 
 const positions = new Map<string, number>();
@@ -36,6 +38,24 @@ export function initScrollRestore(
   } catch {
     /* not supported */
   }
+
+  // Spots of earlier pages, kept for this tab (survive a reload).
+  try {
+    const raw = env.sessionStorage?.getItem(SPOTS_KEY);
+    const list = raw ? (JSON.parse(raw) as unknown) : null;
+    if (Array.isArray(list))
+      for (const p of list.slice(-MAX))
+        if (Array.isArray(p) && typeof p[0] === 'string' && typeof p[1] === 'number') positions.set(p[0], p[1]);
+  } catch {
+    /* storage blocked or bad data */
+  }
+  const saveSpots = () => {
+    try {
+      env.sessionStorage?.setItem(SPOTS_KEY, JSON.stringify([...positions]));
+    } catch {
+      /* storage blocked */
+    }
+  };
 
   // Reload, or a tab the phone brought back: return to the saved spot of the same page.
   try {
@@ -79,6 +99,7 @@ export function initScrollRestore(
         positions.delete(old);
         positions.set(old, env.scrollY);
         if (positions.size > MAX) positions.delete(positions.keys().next().value as string);
+        saveSpots();
       } catch {
         /* ignore */
       }
