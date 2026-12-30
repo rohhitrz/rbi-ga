@@ -56,6 +56,20 @@
     "secs": 208
   },
   {
+    "id": "pay-1",
+    "for": "payments",
+    "title": "Ek chai aur UPI ka safar",
+    "sub": "₹10 QR se nikalkar dukaandaar tak",
+    "secs": 246
+  },
+  {
+    "id": "pay-2",
+    "for": "payments",
+    "title": "UPI par charge lagega?",
+    "sub": "MDR, 30% cap, thagi, aur naye rule",
+    "secs": 261
+  },
+  {
     "id": "ma-1",
     "for": "asked",
     "title": "6 sawaal: RBI aur repo",
