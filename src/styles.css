@@ -1810,6 +1810,8 @@ main:focus {
   position: relative;
 }
 .topic-picker > summary {
+  width: fit-content;
+  max-width: 100%;
   list-style: none;
   cursor: pointer;
   display: flex;
@@ -2172,6 +2174,7 @@ details.asked > p {
 .practice-links .link-btn {
   display: inline-flex;
   align-items: center;
+  gap: 0.3em;
   min-height: 44px;
   padding: 0 14px;
   border: 1px solid var(--border);
@@ -2187,4 +2190,13 @@ details.asked > p {
 }
 .setup-h {
   margin-top: 8px;
+}
+@media (max-width: 639px) {
+  .tpk-pop {
+    position: fixed;
+    top: calc(var(--topbar-h) + env(safe-area-inset-top) + 4px);
+    left: 8px;
+    right: 8px;
+    width: auto;
+  }
 }

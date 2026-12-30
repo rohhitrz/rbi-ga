@@ -19,26 +19,37 @@ export function scrollToId(id: string, smooth = true) {
   return true;
 }
 
+/** The section being read: the last heading that has reached the upper part of the screen. */
 function useActive(idList: string[]) {
   const [active, setActive] = useState<string | null>(null);
   const key = idList.join('|');
   useEffect(() => {
     const ids = key ? key.split('|') : [];
-    if (!('IntersectionObserver' in window) || ids.length === 0) return;
-    const seen = new Map<string, boolean>();
-    const obs = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => seen.set(e.target.id, e.isIntersecting));
-        const first = ids.find((id) => seen.get(id));
-        if (first) setActive(first);
-      },
-      { rootMargin: '-72px 0px -60% 0px' },
-    );
-    ids.forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) obs.observe(el);
-    });
-    return () => obs.disconnect();
+    if (ids.length === 0 || typeof window === 'undefined') return;
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const line = Math.min(window.innerHeight * 0.35, 260);
+      let cur: string | null = null;
+      for (const id of ids) {
+        const el = document.getElementById(id);
+        if (!el) continue;
+        if (el.getBoundingClientRect().top <= line) cur = id;
+        else break;
+      }
+      setActive(cur);
+    };
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => {
+      if (frame) cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
   }, [key]);
   return active;
 }
