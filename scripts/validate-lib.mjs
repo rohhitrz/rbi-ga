@@ -176,3 +176,83 @@ export function validatePatterns(p, topicIds = []) {
   }
   return { errors, warnings };
 }
+
+/** GitHub-style heading slugs, as src/lib/text.ts makes them (with -1, -2 for repeats). */
+export function headingSlugs(md) {
+  const out = [];
+  const used = new Map();
+  let inFence = false;
+  for (const line of String(md || '').replace(/\r\n/g, '\n').split('\n')) {
+    if (/^\s*(```|~~~)/.test(line)) {
+      inFence = !inFence;
+      continue;
+    }
+    if (inFence) continue;
+    const m = /^(#{1,6})\s+(.+?)\s*#*\s*$/.exec(line);
+    if (!m) continue;
+    const text = m[2]
+      .replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1')
+      .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+      .replace(/[*_`~]/g, '')
+      .trim();
+    const base =
+      text
+        .toLowerCase()
+        .replace(/[*_`~]/g, '')
+        .replace(/[^\p{L}\p{N}\s-]/gu, '')
+        .trim()
+        .replace(/\s+/g, '-')
+        .replace(/-+/g, '-') || 'section';
+    const n = used.get(base) ?? 0;
+    used.set(base, n + 1);
+    out.push(n ? `${base}-${n}` : base);
+  }
+  return out;
+}
+
+/**
+ * Check content/meta/glossary.json. `topics` = parsed topic files (for topic and heading targets).
+ * A broken glossary would hide the Key terms page and every term card without any error.
+ */
+export function validateGlossary(g, topics = []) {
+  const errors = [];
+  const warnings = [];
+  if (!g || typeof g !== 'object' || Array.isArray(g)) {
+    errors.push('top level must be an object { asOf, skip, entries }');
+    return { errors, warnings };
+  }
+  if (!Array.isArray(g.entries) || g.entries.length === 0) errors.push('"entries" must be a non-empty array');
+  if (g.skip !== undefined && !Array.isArray(g.skip)) errors.push('"skip" must be an array');
+  const slugs = new Map(topics.filter((t) => t && t.id).map((t) => [t.id, new Set(headingSlugs(t.notes))]));
+  const ids = new Set();
+  const forms = new Map();
+  for (const [i, e] of (Array.isArray(g.entries) ? g.entries : []).entries()) {
+    const at = `entries[${i}]${e && e.id ? ` (${e.id})` : ''}`;
+    if (!e || typeof e !== 'object') {
+      errors.push(`${at}: not an object`);
+      continue;
+    }
+    for (const k of ['id', 'term', 'meaning', 'topic']) {
+      if (typeof e[k] !== 'string' || !e[k].trim()) errors.push(`${at}: missing "${k}"`);
+    }
+    if (e.id) {
+      if (ids.has(e.id)) errors.push(`${at}: duplicate id`);
+      ids.add(e.id);
+    }
+    if (!Array.isArray(e.match)) errors.push(`${at}: "match" must be an array`);
+    else
+      for (const f of e.match) {
+        if (typeof f !== 'string' || !f.trim()) errors.push(`${at}: empty match form`);
+        else if (forms.has(f)) errors.push(`${at}: match form "${f}" also in ${forms.get(f)}`);
+        else forms.set(f, e.id);
+      }
+    if (e.src != null && !/^https:\/\//.test(e.src)) errors.push(`${at}: "src" must start with https://`);
+    if (slugs.size && e.topic) {
+      const s = slugs.get(e.topic);
+      if (!s) errors.push(`${at}: unknown topic "${e.topic}"`);
+      else if (e.heading && !s.has(e.heading)) errors.push(`${at}: no heading "${e.heading}" in ${e.topic}`);
+    }
+    if (typeof e.meaning === 'string' && e.meaning.split(/\s+/).length > 55) warnings.push(`${at}: meaning over 55 words`);
+  }
+  return { errors, warnings };
+}

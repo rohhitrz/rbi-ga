@@ -1,5 +1,5 @@
 // Smoke test: every route renders to HTML without throwing (server render, no browser needed).
-import { createElement } from 'react';
+import { createElement, StrictMode } from 'react';
 import { renderToString } from 'react-dom/server';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -21,11 +21,16 @@ let App: typeof import('../App').App;
 let TOPICS: typeof import('../data').TOPICS;
 let PATTERNS: typeof import('../data').PATTERNS;
 let REPEATS_BY_TOPIC: typeof import('../data').REPEATS_BY_TOPIC;
+let mainAnswers: typeof import('../lib/store').mainAnswers;
+let clozeStore: typeof import('../lib/store').clozeStore;
+let KeyPointList: typeof import('../components/KeyPoints').KeyPointList;
 
 beforeAll(async () => {
   (globalThis as unknown as { window: unknown }).window = fakeWindow;
   ({ App } = await import('../App'));
   ({ TOPICS, PATTERNS, REPEATS_BY_TOPIC } = await import('../data'));
+  ({ mainAnswers, clozeStore } = await import('../lib/store'));
+  ({ KeyPointList } = await import('../components/KeyPoints'));
 });
 
 function render(hash: string) {
@@ -140,10 +145,49 @@ describe('pages render', () => {
     expect(sum).toMatch(/class="term"[^>]*>SDF</);
     const topic = render('#/t/monetary-policy');
     expect(topic).toMatch(/class="term"[^>]*>(SDF|Standing Deposit Facility)</);
-    // Questions and options: no term cards before (or after) the answer is shown.
-    const qs = topic.split('class="quiz')[1] ?? '';
-    expect(qs.length).toBeGreaterThan(0);
-    expect(qs).not.toContain('class="term"');
+    // Questions and options: no term cards, before or after the answer is shown.
+    const quizPart = (html: string) => html.slice(html.indexOf('class="quiz"'));
+    const before = quizPart(topic);
+    expect(before).toContain('class="options');
+    expect(before).not.toContain('class="term');
+    const first = TOPICS.find((t) => t.id === 'monetary-policy')!.mcqs.find((m) => m.level === 'core')!;
+    mainAnswers.reveal(first.id);
+    try {
+      const after = quizPart(render('#/t/monetary-policy'));
+      expect(after).toContain('Hide answer');
+      expect(after).not.toContain('class="term');
+    } finally {
+      mainAnswers.clear([first.id]);
+    }
+  });
+
+  it('"Hide key terms" self-test shows no term cards (they could give the answer away)', () => {
+    clozeStore.set(true);
+    try {
+      const html = render('#/summary');
+      expect(html).toContain('class="cloze"');
+      expect(html).not.toContain('class="term');
+    } finally {
+      clozeStore.set(false);
+    }
+  });
+
+  it('key point terms are split during the list render (safe when React renders twice)', async () => {
+    // StrictMode renders each component twice. Terms must be found by the list itself, with a fresh
+    // "seen" set per render, not by child components sharing one set (that left no terms in dev).
+    const { inlineNodes } = await import('../components/Inline');
+    const { TermLink } = await import('../components/Terms');
+    const flat = (n: unknown): unknown[] =>
+      Array.isArray(n) ? n.flatMap(flat) : n && typeof n === 'object' && 'props' in (n as object)
+        ? [n, ...flat((n as { props: { children?: unknown } }).props.children)]
+        : [];
+    const text = 'Policy rates: repo **6.00%**, SDF **5.75%**; repo again.';
+    const a = flat(inlineNodes(text, { terms: new Set() })).filter((x) => (x as { type?: unknown }).type === TermLink);
+    const b = flat(inlineNodes(text, { terms: new Set() })).filter((x) => (x as { type?: unknown }).type === TermLink);
+    expect(a.length).toBe(2); // repo (first use only) and SDF
+    expect(b.length).toBe(2);
+    const points = TOPICS.find((t) => t.id === 'monetary-policy')!.keyPoints;
+    expect(renderToString(createElement(StrictMode, null, createElement(KeyPointList, { points })))).toContain('class="term"');
   });
 
   it('skip link and a focusable main on every page', () => {

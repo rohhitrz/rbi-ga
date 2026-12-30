@@ -1,5 +1,5 @@
 import { useEffect, type MouseEvent } from 'react';
-import { TOPIC_BY_ID } from './data';
+import { TERM_BY_ID, TOPIC_BY_ID } from './data';
 import { href, useRoute, type Route } from './lib/router';
 import { TopBar } from './components/TopBar';
 import { Home } from './pages/Home';
@@ -53,7 +53,7 @@ export function App() {
     const deepLink =
       (route.name === 'topic' && (route.section || route.heading)) ||
       (route.name === 'summary' && route.topic) ||
-      (route.name === 'terms' && route.term);
+      (route.name === 'terms' && !!route.term && TERM_BY_ID.has(route.term));
     const back = takeRestore();
     if (back !== null) {
       // Back to a page we left: return to the same spot, after any deep-link scroll has run.

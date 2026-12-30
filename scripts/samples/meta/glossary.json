@@ -1,0 +1,30 @@
+{
+  "asOf": "2026-12-30",
+  "skip": [],
+  "entries": [
+    {
+      "id": "rbi",
+      "term": "RBI",
+      "full": "Reserve Bank of India",
+      "nameNote": null,
+      "meaning": "India's central bank. It issues currency, runs monetary policy and regulates banks.",
+      "example": null,
+      "topic": "sample-a",
+      "heading": "establishment",
+      "match": ["RBI"],
+      "src": "https://www.rbi.org.in/"
+    },
+    {
+      "id": "bis",
+      "term": "BIS",
+      "full": "Bank for International Settlements",
+      "nameNote": null,
+      "meaning": "A bank owned by central banks that helps them work together.",
+      "example": null,
+      "topic": "sample-b",
+      "heading": "headquarters",
+      "match": ["BIS"],
+      "src": "https://www.bis.org/"
+    }
+  ]
+}

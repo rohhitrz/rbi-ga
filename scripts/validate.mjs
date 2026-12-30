@@ -2,7 +2,7 @@
 // Validate every ./content/*.json file. Usage: npm run validate [-- --dir path] [--quiet]
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { validateAll, validatePatterns } from './validate-lib.mjs';
+import { validateAll, validateGlossary, validatePatterns } from './validate-lib.mjs';
 
 const args = process.argv.slice(2);
 const quiet = args.includes('--quiet');
@@ -97,6 +97,28 @@ if (existsSync(patternsFile)) {
   if (!quiet) pr.warnings.slice(0, 25).forEach((w) => console.log(`  ! ${w}`));
 } else {
   console.log('\nmeta/patterns.json: not present (the "Most asked" page is hidden)');
+}
+
+// Key terms data, validated against the topics (topic ids and note headings).
+const glossaryFile = join(dir, 'meta', 'glossary.json');
+if (existsSync(glossaryFile)) {
+  let data;
+  let parseError = '';
+  try {
+    data = JSON.parse(readFileSync(glossaryFile, 'utf8'));
+  } catch (err) {
+    parseError = err instanceof Error ? err.message : String(err);
+  }
+  const topics = results.map((r) => r.data).filter(Boolean);
+  const gr = parseError ? { errors: [`invalid JSON: ${parseError}`], warnings: [] } : validateGlossary(data, topics);
+  metaErrors += gr.errors.length;
+  metaWarnings += gr.warnings.length;
+  const n = data && Array.isArray(data.entries) ? data.entries.length : 0;
+  console.log(`\nmeta/glossary.json: ${n} terms, ${gr.errors.length} error(s), ${gr.warnings.length} warning(s)`);
+  gr.errors.slice(0, 40).forEach((e) => console.log(`  ✗ ${e}`));
+  if (!quiet) gr.warnings.slice(0, 25).forEach((w) => console.log(`  ! ${w}`));
+} else {
+  console.log('\nmeta/glossary.json: not present (Key terms and term cards are hidden)');
 }
 
 const allOk = ok && metaErrors === 0;

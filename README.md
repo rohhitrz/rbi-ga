@@ -22,7 +22,7 @@ A static, offline-friendly study site for the RBI Grade A (General) 2026 Phase I
   notes, grouped by topic and searchable. In the crash course, key points and notes, the first use of a term in each
   section gets a dotted underline; hover, keyboard focus or a tap opens a small card (Esc closes it). Questions and
   options never get term cards. Back returns to the same reading spot. Data: `content/meta/glossary.json`; to see
-  where a term's match forms hit, run `node scripts/glossary-hits.mjs content/meta/glossary.json [id ...]`.
+  where its match forms hit (every hit, not only the first per section), run `node scripts/glossary-hits.mjs [content/meta/glossary.json] [id ...]`. `npm run validate` also checks the glossary.
 - **Most asked** (`#/patterns`): ranked repeat themes from past papers (first 25 shown, the rest folded). Hidden when `content/meta/patterns.json` is missing.
 - **Marked** (`#/marked`).
 

@@ -1,7 +1,20 @@
-import { Fragment, useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
+import {
+  Fragment,
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type MouseEvent,
+  type ReactNode,
+} from 'react';
 import { TERM_BY_ID, TERM_MATCHER, TOPIC_BY_ID } from '../data';
-import { splitTerms, termCard, useOpenTerm, type Term } from '../lib/glossary';
+import { splitTerms, termCard, useIsOpenOn, useOpenTerm, type Term } from '../lib/glossary';
 import { href } from '../lib/router';
+import { scrollToId } from './Toc';
+
+const CARD_ID = 'term-card';
 
 /* ---------- Hover timing (mouse only) ---------- */
 
@@ -19,25 +32,49 @@ function scheduleHoverClose() {
   }, 250);
 }
 
+/* ---------- Focus handling ---------- */
+
+let suppressFocusOpen = false;
+/** Put focus back on a term without its focus handler reopening the card. */
+function returnFocus(el: HTMLElement) {
+  if (!el.isConnected) return;
+  suppressFocusOpen = true;
+  try {
+    el.focus({ preventScroll: true });
+  } finally {
+    suppressFocusOpen = false;
+  }
+}
+
+function isFocusVisible(el: Element): boolean {
+  try {
+    return el.matches(':focus-visible');
+  } catch {
+    return false;
+  }
+}
+
 /** A term in running text: dotted underline; hover, focus or tap shows its card. */
 export function TermLink({ id, children }: { id: string; children: ReactNode }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const open = useOpenTerm();
-  const isOpen = !!open && open.el === ref.current;
+  const isOpen = useIsOpenOn(ref);
   const term = TERM_BY_ID.get(id);
   if (!term) return <>{children}</>;
 
-  const toggle = () => {
+  const toggle = (fromKeyboard: boolean) => {
     clearTimers();
     const el = ref.current;
     if (!el) return;
     const cur = termCard.get();
-    termCard.set(cur && cur.el === el && cur.pinned ? null : { id, el, pinned: true });
+    if (cur && cur.el === el && cur.pinned) termCard.set(null);
+    else termCard.set({ id, el, pinned: true, focusCard: fromKeyboard });
   };
   const onKey = (e: KeyboardEvent<HTMLSpanElement>) => {
-    if (e.key === 'Enter' || e.key === ' ') {
+    if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
       e.preventDefault();
-      toggle();
+      // Keep page-wide shortcuts (the quiz's Space = show answer) from seeing this key.
+      e.stopPropagation();
+      toggle(true);
     }
   };
   return (
@@ -48,14 +85,14 @@ export function TermLink({ id, children }: { id: string; children: ReactNode }) 
       tabIndex={0}
       aria-haspopup="dialog"
       aria-expanded={isOpen}
+      aria-describedby={isOpen ? CARD_ID : undefined}
       aria-label={`${typeof children === 'string' ? children : term.term}: show meaning`}
-      onClick={toggle}
+      onClick={() => toggle(false)}
       onKeyDown={onKey}
       onPointerEnter={(e) => {
         if (e.pointerType !== 'mouse') return;
         window.clearTimeout(closeTimer);
-        const cur = termCard.get();
-        if (cur?.pinned) return;
+        if (termCard.get()?.pinned) return;
         window.clearTimeout(openTimer);
         const el = ref.current;
         openTimer = window.setTimeout(() => el && termCard.set({ id, el, pinned: false }), 200);
@@ -66,19 +103,15 @@ export function TermLink({ id, children }: { id: string; children: ReactNode }) 
         scheduleHoverClose();
       }}
       onFocus={(e) => {
-        // Keyboard focus (not a click) shows the card without pinning it.
+        // Keyboard focus (not a click) shows this term's card, replacing any other card.
         const el = e.currentTarget;
-        let visible = false;
-        try {
-          visible = el.matches(':focus-visible');
-        } catch {
-          visible = false;
-        }
-        if (visible && !termCard.get()?.pinned) termCard.set({ id, el, pinned: false });
+        if (suppressFocusOpen || !isFocusVisible(el)) return;
+        if (termCard.get()?.el === el) return;
+        termCard.set({ id, el, pinned: false });
       }}
       onBlur={(e) => {
         const next = e.relatedTarget as Node | null;
-        const card = document.getElementById('term-card');
+        const card = document.getElementById(CARD_ID);
         if (next && card?.contains(next)) return;
         const cur = termCard.get();
         if (cur && cur.el === e.currentTarget && !cur.pinned) termCard.set(null);
@@ -89,22 +122,20 @@ export function TermLink({ id, children }: { id: string; children: ReactNode }) 
   );
 }
 
-/** Plain text with glossary terms marked. `seen` limits marks to the first use per section. */
-export function TermText({ text, seen }: { text: string; seen?: Set<string> }) {
+/**
+ * Plain text split into text and terms. A plain function, not a component: `seen` (first use per
+ * section) is filled while the caller renders, so a repeated render with a fresh set gives the same result.
+ */
+export function termNodes(text: string, seen: Set<string>, keyPrefix = ''): ReactNode[] {
   const pieces = splitTerms(text, TERM_MATCHER, seen);
-  if (pieces.length === 1 && !pieces[0].id) return <>{text}</>;
-  return (
-    <>
-      {pieces.map((p, i) =>
-        p.id ? (
-          <TermLink key={i} id={p.id}>
-            {p.text}
-          </TermLink>
-        ) : (
-          <Fragment key={i}>{p.text}</Fragment>
-        ),
-      )}
-    </>
+  return pieces.map((p, i) =>
+    p.id ? (
+      <TermLink key={`${keyPrefix}${i}`} id={p.id}>
+        {p.text}
+      </TermLink>
+    ) : (
+      <Fragment key={`${keyPrefix}${i}`}>{p.text}</Fragment>
+    ),
   );
 }
 
@@ -156,16 +187,37 @@ export function rehypeTerms() {
 
 /* ---------- The card ---------- */
 
-function notesHref(t: Term): string | null {
+function notesTarget(t: Term): { hash: string; id: string } | null {
   if (!t.topic || !TOPIC_BY_ID.has(t.topic)) return null;
-  return t.heading ? href.topic(t.topic, 'notes', t.heading) : href.topic(t.topic, 'notes');
+  return t.heading
+    ? { hash: href.topic(t.topic, 'notes', t.heading), id: `h-${t.heading}` }
+    : { hash: href.topic(t.topic, 'notes'), id: 'sec-notes' };
+}
+
+/**
+ * A card link: close the card; when the link points at the page already shown (no hashchange
+ * would follow), scroll to its target instead.
+ */
+function cardLinkClick(e: MouseEvent<HTMLAnchorElement>, hash: string, targetId: string) {
+  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+  termCard.set(null);
+  if (hash === window.location.hash) {
+    e.preventDefault();
+    scrollToId(targetId);
+  }
+}
+
+interface Place {
+  top: number;
+  left: number;
+  maxHeight: number;
 }
 
 /** The one floating card for the term that is open. Mounted once, in App. */
 export function TermCard() {
   const open = useOpenTerm();
   const cardRef = useRef<HTMLDivElement>(null);
-  const [pos, setPos] = useState<{ top: number; left: number; above: boolean } | null>(null);
+  const [pos, setPos] = useState<Place | null>(null);
   const term = open ? TERM_BY_ID.get(open.id) : undefined;
 
   const place = useCallback(() => {
@@ -178,18 +230,21 @@ export function TermCard() {
     const r = open.el.getBoundingClientRect();
     const vw = document.documentElement.clientWidth;
     const vh = window.innerHeight;
-    const cw = card.offsetWidth;
-    const ch = card.offsetHeight;
     const margin = 8;
+    const gap = 8;
     const topBar = 64;
+    const cw = card.offsetWidth;
+    const natural = card.scrollHeight;
     let left = r.left + r.width / 2 - cw / 2;
     left = Math.max(margin, Math.min(left, vw - cw - margin));
-    const below = r.bottom + 8;
-    const aboveTop = r.top - ch - 8;
-    const fitsBelow = below + ch <= vh - margin;
-    const above = !fitsBelow && aboveTop >= topBar;
-    const top = above ? aboveTop : Math.min(below, Math.max(margin, vh - ch - margin));
-    setPos({ top, left, above });
+    const roomBelow = vh - margin - (r.bottom + gap);
+    const roomAbove = r.top - gap - topBar;
+    // Below when it fits; else the side with more room, capped so the card never covers its term.
+    const below = natural <= roomBelow || roomBelow >= roomAbove;
+    const room = Math.min(420, Math.max(120, below ? roomBelow : roomAbove));
+    const h = Math.min(natural, room);
+    const top = below ? r.bottom + gap : r.top - gap - h;
+    setPos({ top, left, maxHeight: room });
   }, [open]);
 
   useLayoutEffect(() => {
@@ -197,15 +252,20 @@ export function TermCard() {
     if (open) place();
   }, [open, place]);
 
+  // Pinned from the keyboard: focus moves into the card, so its links are the next Tab stops.
+  useEffect(() => {
+    if (open?.focusCard) cardRef.current?.focus({ preventScroll: true });
+  }, [open]);
+
   useEffect(() => {
     if (!open) return;
     const onScroll = () => place();
     const onKey = (e: globalThis.KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        const el = open.el;
-        termCard.set(null);
-        if (el.isConnected) el.focus({ preventScroll: true });
-      }
+      if (e.key !== 'Escape') return;
+      const inCard = !!cardRef.current && cardRef.current.contains(document.activeElement);
+      termCard.set(null);
+      // Only move focus when it was inside the card; a hover card leaves focus where it was.
+      if (inCard) returnFocus(open.el);
     };
     const onDown = (e: PointerEvent) => {
       const t = e.target as Node;
@@ -232,16 +292,33 @@ export function TermCard() {
   }, []);
 
   if (!open || !term) return null;
-  const notes = notesHref(term);
+  const notes = notesTarget(term);
   const topic = TOPIC_BY_ID.get(term.topic);
+  const allHash = href.terms(term.id);
+
+  // Tab past the last link (or Shift+Tab before the first) leaves the card: back to the term.
+  const onCardKey = (e: KeyboardEvent<HTMLDivElement>) => {
+    if (e.key !== 'Tab' || !cardRef.current) return;
+    const links = [...cardRef.current.querySelectorAll<HTMLElement>('a')];
+    const at = links.indexOf(document.activeElement as HTMLElement);
+    const leaving = e.shiftKey ? at <= 0 : at === links.length - 1;
+    if (!leaving) return;
+    e.preventDefault();
+    const el = open.el;
+    termCard.set(null);
+    returnFocus(el);
+  };
+
   return (
     <div
-      id="term-card"
+      id={CARD_ID}
       ref={cardRef}
-      className={pos?.above ? 'term-card above' : 'term-card'}
+      className="term-card"
       role="dialog"
       aria-label={`Meaning of ${term.term}`}
-      style={pos ? { top: pos.top, left: pos.left } : { top: 0, left: 0, visibility: 'hidden' }}
+      tabIndex={-1}
+      style={pos ? { top: pos.top, left: pos.left, maxHeight: pos.maxHeight } : { top: 0, left: 0, visibility: 'hidden' }}
+      onKeyDown={onCardKey}
       onPointerEnter={(e) => e.pointerType === 'mouse' && window.clearTimeout(closeTimer)}
       onPointerLeave={(e) => e.pointerType === 'mouse' && scheduleHoverClose()}
     >
@@ -253,8 +330,14 @@ export function TermCard() {
       <p className="term-meaning">{term.meaning}</p>
       {term.example && <p className="term-example">{term.example}</p>}
       <p className="term-links">
-        {notes && <a href={notes}>Read in {topic ? topic.title : 'notes'}</a>}
-        <a href={href.terms(term.id)}>All key terms</a>
+        {notes && (
+          <a href={notes.hash} onClick={(e) => cardLinkClick(e, notes.hash, notes.id)}>
+            Read in {topic ? topic.title : 'notes'}
+          </a>
+        )}
+        <a href={allHash} onClick={(e) => cardLinkClick(e, allHash, `term-${term.id}`)}>
+          All key terms
+        </a>
       </p>
     </div>
   );

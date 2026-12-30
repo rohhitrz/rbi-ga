@@ -1,5 +1,5 @@
 import { Fragment, useState, type ReactNode } from 'react';
-import { TermText } from './Terms';
+import { termNodes } from './Terms';
 
 const TOKEN = /(\*\*[^*\n]+?\*\*|`[^`\n]+`|\*[^*\s][^*\n]*?\*)/g;
 
@@ -20,25 +20,32 @@ function Cloze({ text }: { text: string }) {
 }
 
 /**
- * Lightweight inline markdown: **bold**, *italic*, `code`. Used for key points and options.
- * With `terms`, glossary terms get tap cards (first use per `terms` set only).
+ * Lightweight inline markdown: **bold**, *italic*, `code`, as nodes. A plain function (not a
+ * component) so that `terms` (glossary terms seen so far in this section) is filled during the
+ * caller's own render: a repeated render (React StrictMode) starts from a fresh set and gets the
+ * same result. Without `terms`, no term cards.
  */
-export function Inline({ text, cloze, terms }: { text: string; cloze?: boolean; terms?: Set<string> }) {
-  const plain = (t: string) => (terms ? <TermText text={t} seen={terms} /> : t);
+export function inlineNodes(text: string, opts: { cloze?: boolean; terms?: Set<string> } = {}): ReactNode[] {
+  const { cloze, terms } = opts;
   const parts = text.split(TOKEN);
-  return (
-    <>
-      {parts.map((p, i) => {
-        if (!p) return null;
-        let node: ReactNode = plain(p);
-        if (p.startsWith('**') && p.endsWith('**') && p.length > 4)
-          node = cloze ? <Cloze text={p.slice(2, -2)} /> : <strong>{plain(p.slice(2, -2))}</strong>;
-        else if (p.startsWith('`') && p.endsWith('`') && p.length > 2) node = <code>{p.slice(1, -1)}</code>;
-        else if (p.startsWith('*') && p.endsWith('*') && p.length > 2) node = <em>{plain(p.slice(1, -1))}</em>;
-        return <Fragment key={i}>{node}</Fragment>;
-      })}
-    </>
-  );
+  const out: ReactNode[] = [];
+  parts.forEach((p, i) => {
+    if (!p) return;
+    const plain = (t: string) => (terms ? termNodes(t, terms, `${i}-`) : t);
+    let node: ReactNode;
+    if (p.startsWith('**') && p.endsWith('**') && p.length > 4)
+      node = cloze ? <Cloze text={p.slice(2, -2)} /> : <strong>{plain(p.slice(2, -2))}</strong>;
+    else if (p.startsWith('`') && p.endsWith('`') && p.length > 2) node = <code>{p.slice(1, -1)}</code>;
+    else if (p.startsWith('*') && p.endsWith('*') && p.length > 2) node = <em>{plain(p.slice(1, -1))}</em>;
+    else node = plain(p);
+    out.push(<Fragment key={i}>{node}</Fragment>);
+  });
+  return out;
+}
+
+/** Inline markdown for options and other short text (no term cards). */
+export function Inline({ text, cloze }: { text: string; cloze?: boolean }) {
+  return <>{inlineNodes(text, { cloze })}</>;
 }
 
 function escapeRe(s: string) {

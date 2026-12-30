@@ -1,6 +1,9 @@
+import { execFileSync } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
+// @ts-expect-error plain JS module without types
+import { validateGlossary } from '../../scripts/validate-lib.mjs';
 import { buildMatcher, normaliseGlossary, splitTerms, type Glossary } from '../lib/glossary';
 import { extractHeadings } from '../lib/text';
 
@@ -49,7 +52,10 @@ describe('glossary matcher', () => {
   });
 });
 
-describe('glossary content', () => {
+// The real glossary (not the two-entry dev sample loaded by CONTENT_SRC=scripts/samples).
+const real = G.entries.length >= 50;
+
+describe.skipIf(!real)('glossary content', () => {
   it('has entries with unique ids, terms and match forms', () => {
     expect(G.entries.length).toBeGreaterThan(200);
     expect(G.entries.length).toBe(raw.entries.length);
@@ -89,3 +95,30 @@ describe('glossary content', () => {
     }
   });
 });
+
+describe.skipIf(!real)('glossary tools and coverage', () => {
+  it('every entry with match forms gets at least one card somewhere', () => {
+    const m = buildMatcher(G);
+    const text = topics.map((t) => [...t.keyPoints, t.notes].join('\n')).join('\n');
+    const hit = new Set(splitTerms(text, m).filter((p) => p.id).map((p) => p.id));
+    const dead = G.entries.filter((e) => e.match.length && !hit.has(e.id)).map((e) => e.id);
+    expect(dead).toEqual([]);
+  });
+  it('validate accepts the real glossary and rejects broken ones', () => {
+    expect(validateGlossary(raw, topics).errors).toEqual([]);
+    expect(validateGlossary(raw.entries, topics).errors.length).toBeGreaterThan(0);
+    const dup = { ...raw, entries: [raw.entries[0], raw.entries[0]] };
+    expect(validateGlossary(dup, topics).errors.join(' ')).toMatch(/duplicate id/);
+    const badHeading = { ...raw, entries: [{ ...raw.entries[0], heading: 'no-such-heading' }] };
+    expect(validateGlossary(badHeading, topics).errors.join(' ')).toMatch(/no heading/);
+  });
+  it('the documented hit script runs on the real file', () => {
+    const root = join(__dirname, '..', '..');
+    const out = execFileSync('node', ['scripts/glossary-hits.mjs', 'content/meta/glossary.json', 'sdf'], {
+      cwd: root,
+      encoding: 'utf8',
+    });
+    expect(out).toMatch(/^sdf \(.*\): [1-9]\d* hit/m);
+  });
+});
+

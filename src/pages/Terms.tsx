@@ -41,8 +41,15 @@ function TermEntry({ t, words, active }: { t: Term; words: string[]; active: boo
   );
 }
 
+/** The search survives Back from a term's notes link (kept for this visit only). */
+let lastQuery = '';
+
 export function Terms({ term }: { term?: string }) {
-  const [query, setQuery] = useState('');
+  const [query, setQueryState] = useState(() => (term ? '' : lastQuery));
+  const setQuery = (q: string) => {
+    lastQuery = q;
+    setQueryState(q);
+  };
   const words = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
 
   const groups = useMemo(() => {
@@ -62,7 +69,9 @@ export function Terms({ term }: { term?: string }) {
   }, [query]);
 
   useEffect(() => {
-    if (term) requestAnimationFrame(() => scrollToId(`term-${term}`, false));
+    if (!term) return;
+    lastQuery = '';
+    requestAnimationFrame(() => scrollToId(`term-${term}`, false));
   }, [term]);
 
   const shown = groups.out.reduce((n, g) => n + g.terms.length, 0) + groups.rest.length;

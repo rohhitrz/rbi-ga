@@ -631,9 +631,7 @@
       "example": "The corridor is 50 bps wide: SDF is repo minus 25 bps, MSF is repo plus 25 bps.",
       "topic": "monetary-policy",
       "heading": "4-policy-rates-and-liquidity-tools-29-dec-2026",
-      "match": [
-        "LAF corridor"
-      ],
+      "match": [],
       "src": "https://www.rbi.org.in/Scripts/FS_Overview.aspx?fn=2752"
     },
     {
@@ -826,10 +824,7 @@
       "example": "Lower tolerance level 2%, upper 6%, around the 4% target.",
       "topic": "monetary-policy",
       "heading": "1-the-framework",
-      "match": [
-        "tolerance band",
-        "tolerance level"
-      ],
+      "match": [],
       "src": "https://www.rbi.org.in/Scripts/FS_Overview.aspx?fn=2752"
     },
     {
@@ -884,10 +879,7 @@
       "example": null,
       "topic": "monetary-policy",
       "heading": "1-the-framework",
-      "match": [
-        "headline inflation",
-        "headline CPI"
-      ],
+      "match": [],
       "src": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22395"
     },
     {
@@ -1228,7 +1220,9 @@
       "match": [
         "Payments Bank",
         "Payments Banks",
-        "PBs"
+        "PBs",
+        "payments bank",
+        "payments banks"
       ],
       "src": "https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=13087"
     },
@@ -1434,7 +1428,8 @@
       "heading": "d-sibs-domestic-systemically-important-banks",
       "match": [
         "D-SIB",
-        "Domestic Systemically Important Bank"
+        "Domestic Systemically Important Bank",
+        "Domestic Systemically Important Banks"
       ],
       "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64025"
     },
@@ -2549,7 +2544,8 @@
       "topic": "payments",
       "heading": "8-payment-aggregators-ppis-cards-mandates",
       "match": [
-        "e-mandate"
+        "e-mandate",
+        "e-mandates"
       ],
       "src": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13374"
     },

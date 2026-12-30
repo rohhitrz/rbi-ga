@@ -52,7 +52,8 @@ export function normaliseGlossary(raw: unknown): Glossary {
       topic: str(r.topic).trim(),
       heading: strOrNull(r.heading),
       match: (Array.isArray(r.match) ? r.match : []).map(str).filter((m) => m.trim()),
-      src: strOrNull(r.src),
+      // Only web links: the value goes into an href.
+      src: /^https?:\/\//i.test(str(r.src).trim()) ? str(r.src).trim() : null,
     });
   }
   return {
@@ -90,10 +91,15 @@ export function buildMatcher(g: Glossary): Matcher {
   forms.sort((a, b) => b.form.length - a.form.length);
   if (!forms.length) return { re: null, idForGroup: [] };
   const body = forms.map((f) => `(${formSource(f.form)})`).join('|');
-  return {
-    re: new RegExp(`(?<![\\p{L}\\p{N}])(?:${body})(?![\\p{L}\\p{N}])`, 'gu'),
-    idForGroup: forms.map((f) => f.id),
-  };
+  try {
+    return {
+      re: new RegExp(`(?<![\\p{L}\\p{N}])(?:${body})(?![\\p{L}\\p{N}])`, 'gu'),
+      idForGroup: forms.map((f) => f.id),
+    };
+  } catch {
+    // Old browsers without lookbehind: lose the term cards, keep the site.
+    return { re: null, idForGroup: [] };
+  }
 }
 
 export interface Piece {
@@ -132,6 +138,8 @@ export interface OpenTerm {
   el: HTMLElement;
   /** Opened by hover (closes when the pointer leaves) or pinned by tap/click/keyboard. */
   pinned: boolean;
+  /** Pinned from the keyboard: move focus into the card. */
+  focusCard?: boolean;
 }
 
 let open: OpenTerm | null = null;
@@ -152,4 +160,13 @@ export const termCard = {
 
 export function useOpenTerm(): OpenTerm | null {
   return useSyncExternalStore(termCard.subscribe, termCard.get, termCard.get);
+}
+
+/** Whether the card is open on this element. Re-renders only when that answer changes. */
+export function useIsOpenOn(ref: { current: HTMLElement | null }): boolean {
+  return useSyncExternalStore(
+    termCard.subscribe,
+    () => !!ref.current && termCard.get()?.el === ref.current,
+    () => false,
+  );
 }

@@ -120,7 +120,7 @@ export function Quiz({
   // Keyboard: 1-5 / A-E choose, Space shows the answer, Left/Right move.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.ctrlKey || e.metaKey || e.altKey || isTypingTarget(e.target) || total === 0) return;
+      if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || isTypingTarget(e.target) || total === 0) return;
       const root = rootRef.current;
       const focusInside = !!root && e.target instanceof Node && root.contains(e.target);
       if (!focusInside && !inView(root)) return;
@@ -139,7 +139,15 @@ export function Quiz({
       if (key === ' ' || key === 'Spacebar') {
         const t = e.target as HTMLElement | null;
         const onOption = !!t?.closest?.('.options');
-        if (t && (t.tagName === 'A' || t.tagName === 'SUMMARY' || (t.tagName === 'BUTTON' && !onOption))) return;
+        if (
+          t &&
+          (t.tagName === 'A' ||
+            t.tagName === 'SUMMARY' ||
+            (t.tagName === 'BUTTON' && !onOption) ||
+            (t.getAttribute?.('role') === 'button' && !onOption) ||
+            !!t.closest?.('#term-card'))
+        )
+          return;
         e.preventDefault();
         store.reveal(item.mcq.id);
         return;
