@@ -14,6 +14,10 @@ export const TOPICS: Topic[] = buildTopics(modules);
 export const GROUPS = groupTopics(TOPICS);
 export const CONTENT_AS_OF = maxAsOf(TOPICS);
 export const TOPIC_BY_ID = new Map(TOPICS.map((t) => [t.id, t]));
+/** Topics in reading order (by group, as listed), numbered 1 to N straight through. */
+export const TOPIC_ORDER: Topic[] = GROUPS.flatMap((g) => g.topics);
+export const TOPIC_NUM = new Map(TOPIC_ORDER.map((t, i) => [t.id, i + 1]));
+export const nextTopic = (id: string): Topic | undefined => TOPIC_ORDER[TOPIC_NUM.get(id) ?? TOPIC_ORDER.length];
 
 export const PATTERNS: Patterns | null = (() => {
   const first = Object.values(metaModules)[0];

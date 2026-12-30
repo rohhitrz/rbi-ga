@@ -1,18 +1,18 @@
 import { inlineNodes } from './Inline';
 import { clozeStore, useStore } from '../lib/store';
 
-/** Toggle for the key-point self-test. */
+/** Toggle for the crash course self-test. Off on each visit. */
 export function ClozeToggle() {
   const on = useStore(clozeStore);
   return (
     <label className="check cloze-toggle">
       <input type="checkbox" checked={on} onChange={(e) => clozeStore.set(e.target.checked)} />
-      <span>Hide key terms</span>
+      <span>Test myself: hide the bold words</span>
     </label>
   );
 }
 
-/** Key points list. With "Hide key terms" on, bold terms are blanks until tapped. */
+/** Crash course points. With the self-test on, bold terms are blanks until tapped. */
 export function KeyPointList({ points, numbered }: { points: string[]; numbered?: boolean }) {
   const on = useStore(clozeStore);
   // Term cards mark each glossary term at its first use in this list. Not in the self-test:

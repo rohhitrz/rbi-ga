@@ -1,6 +1,6 @@
 import { useEffect, type MouseEvent } from 'react';
 import { TERM_BY_ID, TOPIC_BY_ID } from './data';
-import { href, useRoute, type Route } from './lib/router';
+import { href, onLeavePage, useRoute, type Route } from './lib/router';
 import { TopBar } from './components/TopBar';
 import { Home } from './pages/Home';
 import { Summary } from './pages/Summary';
@@ -10,17 +10,27 @@ import { Marked } from './pages/Marked';
 import { Mistakes } from './pages/Mistakes';
 import { Patterns } from './pages/Patterns';
 import { Terms } from './pages/Terms';
+import { Topics } from './pages/Topics';
+import { TopicPicker } from './components/TopicNav';
+import { clozeStore, mainAnswers } from './lib/store';
 import { TermCard } from './components/Terms';
 import { initScrollRestore, takeRestore } from './lib/scrollRestore';
 
 initScrollRestore();
+// Every new page starts with the answers hidden and the crash course self-test off.
+onLeavePage(() => {
+  mainAnswers.hideAll();
+  clozeStore.set(false);
+});
 
 function titleFor(route: Route): string {
   switch (route.name) {
     case 'home':
       return 'RBI Grade A GA';
     case 'summary':
-      return 'Crash course';
+      return 'Crash course on one page';
+    case 'topics':
+      return 'Topics';
     case 'topic':
       return TOPIC_BY_ID.get(route.id)?.title ?? 'Topic';
     case 'practice':
@@ -50,10 +60,7 @@ export function App() {
   const title = titleFor(route);
 
   useEffect(() => {
-    const deepLink =
-      (route.name === 'topic' && (route.section || route.heading)) ||
-      (route.name === 'summary' && route.topic) ||
-      (route.name === 'terms' && !!route.term && TERM_BY_ID.has(route.term));
+    const deepLink = (route.name === 'topic' && !!route.heading) || (route.name === 'terms' && !!route.term && TERM_BY_ID.has(route.term));
     const back = takeRestore();
     if (back !== null) {
       // Back to a page we left: return to the same spot, after any deep-link scroll has run.
@@ -68,7 +75,10 @@ export function App() {
       page = <Home />;
       break;
     case 'summary':
-      page = <Summary topic={route.topic} />;
+      page = <Summary />;
+      break;
+    case 'topics':
+      page = <Topics />;
       break;
     case 'topic': {
       const t = TOPIC_BY_ID.get(route.id);
@@ -99,7 +109,11 @@ export function App() {
       <a className="skip-link" href="#main" onClick={skipToMain}>
         Skip to content
       </a>
-      <TopBar title={title} isHome={route.name === 'home'} />
+      <TopBar
+        title={title}
+        isHome={route.name === 'home'}
+        slot={route.name === 'topic' && TOPIC_BY_ID.has(route.id) ? <TopicPicker id={route.id} title={title} /> : undefined}
+      />
       <div className="shell">{page}</div>
       <TermCard />
     </>

@@ -31,55 +31,13 @@ export function useStore<T>(s: Persisted<T>): T {
   return useSyncExternalStore(s.subscribe, s.get, s.get);
 }
 
-export interface AnswerStore {
-  value: Persisted<AnswerMap>;
-  /** Returns true if the pick was recorded (false when the question is already answered). */
-  choose(id: string, option: number): boolean;
-  reveal(id: string): void;
-  hide(id: string): void;
-  clear(ids?: string[]): void;
-}
-
-export function answerStore(key: string): AnswerStore {
-  const value = persisted<AnswerMap>(key, {});
-  const update = (id: string, next: AnswerState | null) => {
-    const cur = { ...value.get() };
-    if (next) cur[id] = next;
-    else delete cur[id];
-    value.set(cur);
-  };
-  return {
-    value,
-    choose(id, option) {
-      const cur = value.get()[id];
-      if (cur && (cur.r || typeof cur.c === 'number')) return false; // locked until "Hide answer"
-      update(id, { c: option, r: true });
-      return true;
-    },
-    reveal(id) {
-      const cur = value.get()[id];
-      update(id, { ...cur, r: true });
-    },
-    hide(id) {
-      update(id, null);
-    },
-    clear(ids) {
-      if (!ids) return value.set({});
-      const cur = { ...value.get() };
-      ids.forEach((id) => delete cur[id]);
-      value.set(cur);
-    },
-  };
-}
-
-/** Progress in topic pages, crash course, marked list. */
-/** Same as answerStore, but kept in memory only: every visit starts with all answers hidden. */
-export function memoryAnswerStore(): AnswerStore {
-  let value: AnswerMap = {};
+/** An observable value kept in memory only (gone on reload). */
+export function memory<T>(initial: T) {
+  let value = initial;
   const listeners = new Set<Listener>();
-  const box = {
+  return {
     get: () => value,
-    set(next: AnswerMap) {
+    set(next: T) {
       value = next;
       listeners.forEach((l) => l());
     },
@@ -88,36 +46,82 @@ export function memoryAnswerStore(): AnswerStore {
       return () => listeners.delete(l);
     },
   };
-  const update = (id: string, next: AnswerState | null) => {
-    const cur = { ...value };
+}
+
+export interface AnswerStore {
+  /** Results: the last pick per question (c) or that its answer was shown (r). Used for scores and progress. */
+  value: Persisted<AnswerMap>;
+  /** What is shown on screen now. For topic questions and Marked this is memory only, so every
+   * visit starts with all answers hidden while the results above are kept. */
+  shown: Persisted<AnswerMap>;
+  /** Returns true if the pick was recorded (false while the answer is showing). */
+  choose(id: string, option: number): boolean;
+  reveal(id: string): void;
+  /** Hide the answer. Where "shown" is kept apart from results, the result stays. */
+  hide(id: string): void;
+  /** Hide every answer on screen, keeping results. */
+  hideAll(): void;
+  /** Clear results (and what is shown). */
+  clear(ids?: string[]): void;
+}
+
+const isOpen = (a?: AnswerState) => !!a && (!!a.r || typeof a.c === 'number');
+
+function makeAnswerStore(value: Persisted<AnswerMap>, separateShown: boolean): AnswerStore {
+  const shown = separateShown ? memory<AnswerMap>({}) : value;
+  const put = (box: Persisted<AnswerMap>, id: string, next: AnswerState | null) => {
+    const cur = { ...box.get() };
     if (next) cur[id] = next;
     else delete cur[id];
     box.set(cur);
   };
+  const drop = (box: Persisted<AnswerMap>, ids?: string[]) => {
+    if (!ids) return box.set({});
+    const cur = { ...box.get() };
+    for (const id of ids) delete cur[id];
+    box.set(cur);
+  };
   return {
-    value: box,
+    value,
+    shown,
     choose(id, option) {
-      const cur = value[id];
-      if (cur && (cur.r || typeof cur.c === 'number')) return false;
-      update(id, { c: option, r: true });
+      if (isOpen(shown.get()[id])) return false; // locked until "Hide answer"
+      const next = { c: option, r: true };
+      put(shown, id, next);
+      if (separateShown) put(value, id, next); // the newest pick replaces the old result
       return true;
     },
     reveal(id) {
-      update(id, { ...value[id], r: true });
+      put(shown, id, { ...shown.get()[id], r: true });
+      if (separateShown && !value.get()[id]) put(value, id, { r: true });
     },
     hide(id) {
-      update(id, null);
+      put(shown, id, null);
+    },
+    hideAll() {
+      if (separateShown) shown.set({});
+      else value.set({});
     },
     clear(ids) {
-      if (!ids) return box.set({});
-      const cur = { ...value };
-      for (const id of ids) delete cur[id];
-      box.set(cur);
+      drop(value, ids);
+      if (separateShown) drop(shown, ids);
     },
   };
 }
 
-export const mainAnswers = answerStore('answers');
+/** Answers saved under one storage key and shown until hidden (practice sets, the mistakes deck).
+ * With `keepShown: false`, results are saved but nothing shows after a reload or a new visit. */
+export function answerStore(key: string, opts: { keepShown?: boolean } = {}): AnswerStore {
+  return makeAnswerStore(persisted<AnswerMap>(key, {}), opts.keepShown === false);
+}
+
+/** Kept in memory only: every visit starts with all answers hidden and nothing is saved. */
+export function memoryAnswerStore(): AnswerStore {
+  return makeAnswerStore(memory<AnswerMap>({}), false);
+}
+
+/** Topic questions and Marked: results saved, answers hidden again on every visit. */
+export const mainAnswers = answerStore('answers', { keepShown: false });
 /** Separate answers for the current mixed-practice session (starts fresh each session). */
 export const practiceAnswers = answerStore('practice-answers');
 /** Answers inside the "Revise my mistakes" deck (cleared on each visit). */
@@ -172,6 +176,34 @@ export interface PracticePrefs {
 }
 export const practicePrefs = persisted<PracticePrefs>('practice-prefs', { size: 25, extra: false, timer: false, off: [] });
 
-/** Key points: "Hide key terms" toggle. */
-export const clozeStore = persisted<boolean>('cloze', false);
+/** Crash course self-test, "Test myself: hide the bold words". Off on each visit. */
+export const clozeStore = memory<boolean>(false);
+
+/** Reading ticks per topic: crash course read (cc), notes read (notes). */
+export type ReadMap = Record<string, { cc?: boolean; notes?: boolean }>;
+export const readStore = persisted<ReadMap>('read', {});
+export function markRead(topicId: string, part: 'cc' | 'notes') {
+  const cur = readStore.get();
+  if (cur[topicId]?.[part]) return;
+  readStore.set({ ...cur, [topicId]: { ...cur[topicId], [part]: true } });
+}
+/** "Start again" on the crash course: clears crash course ticks only. */
+export function restartCrashCourse() {
+  const next: ReadMap = {};
+  for (const [id, r] of Object.entries(readStore.get())) if (r.notes) next[id] = { notes: true };
+  readStore.set(next);
+}
+
+/** The last place read, for the Continue card. A heading slug, not pixels, so it survives content changes. */
+export interface LastPlace {
+  topic: string;
+  tab: 'crash' | 'notes' | 'questions';
+  heading?: string;
+}
+export const lastPlaceStore = persisted<LastPlace | null>('last', null);
+export function setLastPlace(p: LastPlace) {
+  const cur = lastPlaceStore.get();
+  if (cur && cur.topic === p.topic && cur.tab === p.tab && cur.heading === p.heading) return;
+  lastPlaceStore.set(p);
+}
 export const practiceStore = persisted<PracticeSession | null>('practice', null);

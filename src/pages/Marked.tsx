@@ -37,11 +37,7 @@ export function Marked() {
             <button
               type="button"
               className="chip"
-              onClick={() => {
-                if (window.confirm('Hide all answers here so you can test yourself again?')) {
-                  mainAnswers.clear(items.map((i) => i.mcq.id));
-                }
-              }}
+              onClick={() => mainAnswers.hideAll()}
             >
               Hide all answers
             </button>

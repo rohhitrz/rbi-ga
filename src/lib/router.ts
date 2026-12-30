@@ -1,10 +1,14 @@
 import { useEffect, useState } from 'react';
 
-export type TopicSection = 'keypoints' | 'notes' | 'mcq' | 'extra';
+/** The three parts of a topic, shown as tabs. "keypoints" in old links means the crash course. */
+export type TopicTab = 'crash' | 'notes' | 'questions';
+/** Path words accepted after #/t/<id>/. */
+export type TopicSection = 'crash' | 'notes' | 'mcq' | 'extra';
 
 export type Route =
   | { name: 'home' }
-  | { name: 'summary'; topic?: string }
+  | { name: 'summary' }
+  | { name: 'topics' }
   | { name: 'topic'; id: string; section?: TopicSection; heading?: string }
   | { name: 'practice' }
   | { name: 'marked' }
@@ -13,7 +17,20 @@ export type Route =
   | { name: 'terms'; term?: string }
   | { name: 'notfound'; path: string };
 
-const SECTIONS: TopicSection[] = ['keypoints', 'notes', 'mcq', 'extra'];
+const SECTION_WORDS: Record<string, TopicSection> = {
+  crash: 'crash',
+  keypoints: 'crash',
+  notes: 'notes',
+  mcq: 'mcq',
+  questions: 'mcq',
+  extra: 'extra',
+};
+
+export function tabOf(section?: TopicSection): TopicTab {
+  if (section === 'crash') return 'crash';
+  if (section === 'mcq' || section === 'extra') return 'questions';
+  return 'notes';
+}
 
 export function parseHash(hash: string): Route {
   const path = hash.replace(/^#/, '').replace(/^\/+/, '').replace(/\/+$/, '');
@@ -27,7 +44,10 @@ export function parseHash(hash: string): Route {
   if (parts.length === 0) return { name: 'home' };
   switch (parts[0]) {
     case 'summary':
-      return { name: 'summary', topic: parts[1] };
+      // #/summary/<id> used to scroll the one-page crash course; it now opens that topic's Crash course tab.
+      return parts[1] ? { name: 'topic', id: parts[1], section: 'crash' } : { name: 'summary' };
+    case 'topics':
+      return { name: 'topics' };
     case 'practice':
       return { name: 'practice' };
     case 'marked':
@@ -39,8 +59,8 @@ export function parseHash(hash: string): Route {
     case 'terms':
       return { name: 'terms', term: parts[1] };
     case 't': {
-      if (!parts[1]) return { name: 'home' };
-      const section = SECTIONS.includes(parts[2] as TopicSection) ? (parts[2] as TopicSection) : undefined;
+      if (!parts[1]) return { name: 'topics' };
+      const section = SECTION_WORDS[parts[2] ?? ''];
       return { name: 'topic', id: parts[1], section, heading: section === 'notes' ? parts[3] : undefined };
     }
     default:
@@ -50,9 +70,12 @@ export function parseHash(hash: string): Route {
 
 export const href = {
   home: () => '#/',
-  summary: (topic?: string) => (topic ? `#/summary/${encodeURIComponent(topic)}` : '#/summary'),
+  summary: () => '#/summary',
+  topics: () => '#/topics',
   topic: (id: string, section?: TopicSection, heading?: string) =>
     `#/t/${encodeURIComponent(id)}${section ? `/${section}` : ''}${section === 'notes' && heading ? `/${encodeURIComponent(heading)}` : ''}`,
+  tab: (id: string, tab: TopicTab, heading?: string) =>
+    href.topic(id, tab === 'crash' ? 'crash' : tab === 'questions' ? 'mcq' : 'notes', heading),
   practice: () => '#/practice',
   marked: () => '#/marked',
   mistakes: () => '#/mistakes',
@@ -60,10 +83,20 @@ export const href = {
   terms: (id?: string) => (id ? `#/terms/${encodeURIComponent(id)}` : '#/terms'),
 };
 
+/** Run on every page change, before the new page renders (e.g. hide answers shown on the old page). */
+const leaveHooks = new Set<() => void>();
+export function onLeavePage(fn: () => void) {
+  leaveHooks.add(fn);
+  return () => leaveHooks.delete(fn);
+}
+
 export function useRoute(): Route {
   const [route, setRoute] = useState<Route>(() => parseHash(window.location.hash));
   useEffect(() => {
-    const on = () => setRoute(parseHash(window.location.hash));
+    const on = () => {
+      leaveHooks.forEach((f) => f());
+      setRoute(parseHash(window.location.hash));
+    };
     window.addEventListener('hashchange', on);
     return () => window.removeEventListener('hashchange', on);
   }, []);

@@ -48,14 +48,25 @@ export function Toc({
   title = 'On this page',
   sticky,
   variant = 'both',
+  showActive,
+  onActive,
 }: {
   items: TocItem[];
   title?: string;
   sticky?: boolean;
   /** mobile = collapsible box (hidden on wide screens); desktop = sidebar (wide screens only). */
   variant?: 'mobile' | 'desktop' | 'both';
+  /** Mobile box: show the section on screen as the label, e.g. "3 of 14: Banking". */
+  showActive?: (item: TocItem, index: number) => string;
+  /** Told when the section on screen changes. */
+  onActive?: (id: string) => void;
 }) {
   const active = useActive(items.map((i) => i.id));
+  useEffect(() => {
+    if (active && onActive) onActive(active);
+  }, [active]);
+  const activeIndex = active ? items.findIndex((i) => i.id === active) : -1;
+  const label = showActive && activeIndex >= 0 ? showActive(items[activeIndex], activeIndex) : title;
   const mobileRef = useRef<HTMLDetailsElement>(null);
   if (items.length < 2) return null;
 
@@ -90,7 +101,10 @@ export function Toc({
     <>
       {variant !== 'desktop' && (
         <details className={`toc-mobile${sticky ? ' sticky' : ''}`} ref={mobileRef}>
-          <summary>{title}</summary>
+          <summary>
+            {label !== title && <span className="sr-only">{title}: </span>}
+            <span className="toc-label">{label}</span>
+          </summary>
           {list}
         </details>
       )}

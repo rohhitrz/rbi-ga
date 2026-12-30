@@ -1,11 +1,17 @@
 import { useEffect, useMemo, useState } from 'react';
-import { CONTENT_AS_OF, GLOSSARY, GROUPS, LOAD_BY_TOPIC, PATTERNS, TOPIC_BY_ID, TOPICS, TOTALS } from '../data';
-import { isCore } from '../content';
-import { formatMinutes, plural } from '../lib/reading';
+import { CONTENT_AS_OF, GLOSSARY, PATTERNS, TOPIC_BY_ID, TOPIC_NUM, TOPIC_ORDER, TOPICS, TOTALS } from '../data';
 import { daysToExam, formatDate } from '../lib/dates';
-import { href } from '../lib/router';
-import { mainAnswers, markedStore, mistakesStore, useStore } from '../lib/store';
-import { score } from '../lib/scoring';
+import { href, type TopicTab } from '../lib/router';
+import {
+  lastPlaceStore,
+  markedStore,
+  mistakesStore,
+  readStore,
+  restartCrashCourse,
+  useStore,
+  type LastPlace,
+  type ReadMap,
+} from '../lib/store';
 import { extractHeadings, plainInline } from '../lib/text';
 import { Highlight } from '../components/Inline';
 import { IconSearch } from '../components/Icons';
@@ -22,7 +28,7 @@ function useDaysLeft() {
 interface SearchEntry {
   topicId: string;
   topicTitle: string;
-  kind: 'Key point' | 'Section';
+  kind: 'Crash course point' | 'Notes section';
   text: string;
   lower: string;
   link: string;
@@ -36,7 +42,7 @@ function buildIndex(): SearchEntry[] {
       out.push({
         topicId: t.id,
         topicTitle: t.title,
-        kind: 'Section',
+        kind: 'Notes section',
         text: h.text,
         lower: h.text.toLowerCase(),
         link: href.topic(t.id, 'notes', h.slug),
@@ -47,10 +53,10 @@ function buildIndex(): SearchEntry[] {
       out.push({
         topicId: t.id,
         topicTitle: t.title,
-        kind: 'Key point',
+        kind: 'Crash course point',
         text,
         lower: text.toLowerCase(),
-        link: href.topic(t.id, 'keypoints'),
+        link: href.tab(t.id, 'crash'),
       });
     }
   }
@@ -63,11 +69,39 @@ const MAX_RESULTS = 40;
 const UPDATES = { topic: 'economy-data', heading: 'update-before-the-exam' };
 const HAS_UPDATES = extractHeadings(TOPIC_BY_ID.get(UPDATES.topic)?.notes ?? '').some((h) => h.slug === UPDATES.heading);
 
+const TAB_WORD: Record<TopicTab, string> = { crash: 'Crash course', notes: 'Notes', questions: 'Questions' };
+
+interface Place {
+  topicId: string;
+  tab: TopicTab;
+  link: string;
+}
+
+/** Where Continue goes: the last place read, or the next one when that part was ticked off. */
+export function continuePlace(last: LastPlace | null, read: ReadMap): Place | null {
+  if (!last || !TOPIC_BY_ID.has(last.topic)) return null;
+  const i = TOPIC_ORDER.findIndex((t) => t.id === last.topic);
+  if (last.tab === 'crash' && read[last.topic]?.cc) {
+    const next = TOPIC_ORDER.slice(i + 1).find((t) => !read[t.id]?.cc);
+    return next ? { topicId: next.id, tab: 'crash', link: href.tab(next.id, 'crash') } : null;
+  }
+  if (last.tab === 'notes' && read[last.topic]?.notes) {
+    const next = TOPIC_ORDER[i + 1];
+    return next ? { topicId: next.id, tab: 'notes', link: href.tab(next.id, 'notes') } : null;
+  }
+  return {
+    topicId: last.topic,
+    tab: last.tab,
+    link: last.tab === 'notes' && last.heading ? href.topic(last.topic, 'notes', last.heading) : href.tab(last.topic, last.tab),
+  };
+}
+
 export function Home() {
   const days = useDaysLeft();
-  const answers = useStore(mainAnswers.value);
   const marked = useStore(markedStore);
   const mistakes = useStore(mistakesStore);
+  const read = useStore(readStore);
+  const last = useStore(lastPlaceStore);
   const [query, setQuery] = useState('');
   const index = useMemo(buildIndex, []);
   const terms = query.trim().toLowerCase().split(/\s+/).filter((t) => t.length > 0);
@@ -77,86 +111,28 @@ export function Home() {
     [index, query],
   );
   const deckCount = Object.keys(mistakes).length;
+  const n = TOPIC_ORDER.length;
+  const ccRead = TOPIC_ORDER.filter((t) => read[t.id]?.cc).length;
+  const notesRead = TOPIC_ORDER.filter((t) => read[t.id]?.notes).length;
+  const firstUnread = TOPIC_ORDER.find((t) => !read[t.id]?.cc) ?? TOPIC_ORDER[0];
+  const cont = continuePlace(last, read);
+  const contTopic = cont ? TOPIC_BY_ID.get(cont.topicId) : undefined;
 
   const countdown =
-    days > 1 ? `${days} days to go` : days === 1 ? '1 day to go' : days === 0 ? 'the exam is today' : 'the exam is over';
+    days > 1 ? `${days} days to go.` : days === 1 ? '1 day to go.' : days === 0 ? 'The exam is today.' : 'The exam is over.';
 
   return (
     <main id="main" tabIndex={-1} className="page home">
       <header className="home-head">
         <h1>RBI Grade A General Awareness</h1>
         <p className="meta num">
-          Exam on Mon 18 Jan 2027, {countdown}. General Awareness: 50 questions in 30 minutes, 1/3 mark off for each wrong
-          answer.
+          {countdown} Exam on Mon 18 Jan 2027.
         </p>
       </header>
 
-      <p className="start-row">
-        <a className="btn btn-primary btn-lg" href={href.practice()}>
-          Start a mixed quiz
-        </a>
-      </p>
-
-      <p className="totals num">
-        Your full load: crash course <b>{formatMinutes(TOTALS.kpMin)}</b>, all notes <b>{formatMinutes(TOTALS.notesMin)}</b>,{' '}
-        <b>{TOTALS.core}</b> must-do questions
-        {TOTALS.extra > 0 && <> (plus {TOTALS.extra} optional extra)</>}.
-      </p>
-
-      <ul className="quick-links" aria-label="Revision tools">
-        <li>
-          <a href={href.summary()}>
-            <span className="ql-title">Crash course</span>
-            <span className="ql-sub num">
-              Every topic&rsquo;s {TOTALS.keyPoints} key points on one page, {formatMinutes(TOTALS.kpMin)} read
-            </span>
-          </a>
-        </li>
-        {GLOSSARY.entries.length > 0 && (
-          <li>
-            <a href={href.terms()}>
-              <span className="ql-title">Key terms</span>
-              <span className="ql-sub num">
-                {GLOSSARY.entries.length} terms with full forms and plain meanings, like repo, SDF, CET1 and UDGAM
-              </span>
-            </a>
-          </li>
-        )}
-        <li>
-          <a href={href.mistakes()}>
-            <span className="ql-title">Revise my mistakes</span>
-            <span className="ql-sub num">
-              {deckCount ? `${plural(deckCount, 'question')} to try again` : 'Empty. Questions you get wrong collect here.'}
-            </span>
-          </a>
-        </li>
-        {PATTERNS && (
-          <li>
-            <a href={href.patterns()}>
-              <span className="ql-title">Most asked</span>
-              <span className="ql-sub">Themes that repeat in past RBI and similar papers</span>
-            </a>
-          </li>
-        )}
-        {HAS_UPDATES && (
-          <li>
-            <a href={href.topic(UPDATES.topic, 'notes', UPDATES.heading)}>
-              <span className="ql-title">Update before the exam</span>
-              <span className="ql-sub">Figures that get a new release before 18 Jan, with the dates</span>
-            </a>
-          </li>
-        )}
-        <li>
-          <a href={href.marked()}>
-            <span className="ql-title">Marked questions</span>
-            <span className="ql-sub num">{marked.length ? `${marked.length} marked` : 'Mark any question to collect it here'}</span>
-          </a>
-        </li>
-      </ul>
-
       <div className="search">
         <label htmlFor="search" className="sr-only">
-          Search key points and note headings
+          Search crash course points and notes headings
         </label>
         <span className="search-icon" aria-hidden="true">
           <IconSearch />
@@ -164,7 +140,7 @@ export function Home() {
         <input
           id="search"
           type="search"
-          placeholder="Search key points and headings, e.g. repo, UPI, SEBI"
+          placeholder="Search, e.g. repo, UPI, SEBI"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           autoComplete="off"
@@ -195,41 +171,64 @@ export function Home() {
           </ul>
         </section>
       ) : (
-        GROUPS.map((g) => (
-          <section key={g.group} className="group" aria-labelledby={`g-${g.group}`}>
-            <h2 className="group-title" id={`g-${g.group}`}>
-              {g.group}
-            </h2>
-            <ul className="topic-list">
-              {g.topics.map((t) => {
-                const l = LOAD_BY_TOPIC.get(t.id)!;
-                const s = score(t.mcqs.filter(isCore), answers);
-                return (
-                  <li key={t.id}>
-                    <a className="topic-row" href={href.topic(t.id)}>
-                      <span className="topic-title">
-                        {t.title}
-                      </span>
-                      {t.blurb && <span className="topic-blurb">{t.blurb}</span>}
-                      <span className="topic-load num">
-                        Key points {formatMinutes(l.kpMin)}, notes {formatMinutes(l.notesMin)}, {plural(l.core, 'must-do question')}
-                        {l.extra > 0 && `, ${l.extra} extra`}
-                      </span>
-                      <span className="topic-progress num">
-                        {s.attempted ? `${s.attempted}/${s.total} attempted, ${s.correct} correct` : 'Not started'}
-                      </span>
-                    </a>
-                  </li>
-                );
-              })}
-            </ul>
-          </section>
-        ))
+        <nav className="cards" aria-label="Revision">
+          {cont && contTopic && (
+            <a className="card card-continue" href={cont.link}>
+              <span className="card-kicker">Continue</span>
+              <span className="card-title num">
+                {TAB_WORD[cont.tab]}, topic {TOPIC_NUM.get(cont.topicId)} of {n}
+              </span>
+              <span className="card-sub">{contTopic.title}</span>
+            </a>
+          )}
+          <div className="card-wrap card-crash">
+            <a className="card card-main" href={href.tab(firstUnread.id, 'crash')}>
+              <span className="card-title">Crash course</span>
+              <span className="card-sub">The points to remember, topic by topic.</span>
+              <span className="card-status num">
+                {ccRead === 0
+                  ? `Start here. ${TOTALS.keyPoints} points in ${n} topics`
+                  : ccRead === n
+                    ? `All ${n} topics read`
+                    : `${ccRead} of ${n} topics read`}
+              </span>
+            </a>
+            {ccRead === n && (
+              <button type="button" className="link-btn small" onClick={restartCrashCourse}>
+                Start again
+              </button>
+            )}
+          </div>
+          <a className="card" href={href.topics()}>
+            <span className="card-title">Topics</span>
+            <span className="card-sub">Full notes and questions.</span>
+            <span className="card-status num">
+              {notesRead} of {n} notes read
+            </span>
+          </a>
+          <a className="card" href={href.practice()}>
+            <span className="card-title">Practice</span>
+            <span className="card-sub num">
+              Mixed quiz, my mistakes ({deckCount}), marked ({marked.length})
+            </span>
+          </a>
+          {PATTERNS && (
+            <a className="card" href={href.patterns()}>
+              <span className="card-title">Most asked</span>
+              <span className="card-sub">What past papers repeat, with answers</span>
+            </a>
+          )}
+        </nav>
       )}
+
+      <p className="home-links">
+        {GLOSSARY.entries.length > 0 && <a href={href.terms()}>Key terms</a>}
+        {HAS_UPDATES && <a href={href.topic(UPDATES.topic, 'notes', UPDATES.heading)}>Update before the exam</a>}
+      </p>
 
       <footer className="foot muted small">
         {CONTENT_AS_OF && <>Content checked up to {formatDate(CONTENT_AS_OF)}. </>}
-        Progress is saved in this browser only. Each topic lists its sources at the bottom.
+        Progress is saved in this browser only.
       </footer>
     </main>
   );

@@ -63,7 +63,10 @@ export function Quiz({
   hideScore,
   emptyText,
 }: QuizProps) {
+  // Results (score, question map) and what is on screen now. They differ for topic questions and
+  // Marked, where every visit starts with the answers hidden but earlier results still count.
   const answers = useStore(store.value);
+  const shown = useStore(store.shown);
   const marked = useStore(markedStore);
   const view = useStore(viewStore);
   const positions = useStore(positionStore);
@@ -187,7 +190,7 @@ export function Quiz({
       item={item}
       index={i}
       total={total}
-      state={answers[item.mcq.id]}
+      state={shown[item.mcq.id]}
       isMarked={marked.includes(item.mcq.id)}
       active={!single && i === pos}
       showTopic={showTopic}

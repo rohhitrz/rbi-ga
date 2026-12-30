@@ -13,7 +13,7 @@ const TOP = 25;
 
 /** The questions under one theme. Answers live in a store that only lasts for this visit. */
 function ThemeQuestions({ items, store }: { items: QuizItem[]; store: AnswerStore }) {
-  const answers = useStore(store.value);
+  const answers = useStore(store.shown);
   const marked = useStore(markedStore);
   return (
     <div className="rep-questions">

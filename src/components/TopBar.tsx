@@ -1,8 +1,9 @@
+import type { ReactNode } from 'react';
 import { useTheme } from '../lib/theme';
 import { href } from '../lib/router';
 import { IconAuto, IconBack, IconHome, IconMoon, IconSun } from './Icons';
 
-export function TopBar({ title, isHome }: { title: string; isHome: boolean }) {
+export function TopBar({ title, isHome, slot }: { title: string; isHome: boolean; slot?: ReactNode }) {
   const { theme, cycle } = useTheme();
   const back = () => {
     if (window.history.length > 1) window.history.back();
@@ -22,9 +23,11 @@ export function TopBar({ title, isHome }: { title: string; isHome: boolean }) {
             <IconHome />
           </a>
         </div>
-        <div className="topbar-title" title={title}>
-          {title}
-        </div>
+        {slot ?? (
+          <div className="topbar-title" title={title}>
+            {title}
+          </div>
+        )}
         <button
           type="button"
           className="theme-btn"

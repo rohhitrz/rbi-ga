@@ -1,158 +1,245 @@
-import { useEffect, useMemo, useState, type MouseEvent } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type MouseEvent } from 'react';
 import type { Topic } from '../types';
-import { LOAD_BY_TOPIC, REPEATS_BY_TOPIC, topicLoad } from '../data';
+import { LOAD_BY_TOPIC, nextTopic, REPEATS_BY_TOPIC, topicLoad } from '../data';
 import { isCore } from '../content';
 import { formatDate } from '../lib/dates';
-import { href, setHashQuietly, type TopicSection } from '../lib/router';
+import { href, setHashQuietly, tabOf, type TopicSection, type TopicTab } from '../lib/router';
 import { extractHeadings } from '../lib/text';
 import { formatMinutes, plural } from '../lib/reading';
-import { mainAnswers, positionStore, shuffleStore, useStore } from '../lib/store';
+import { score } from '../lib/scoring';
+import {
+  mainAnswers,
+  markRead,
+  positionStore,
+  setLastPlace,
+  shuffleStore,
+  useStore,
+} from '../lib/store';
 import { newSeed, seededShuffle } from '../lib/shuffle';
 import { Md } from '../components/Md';
 import { Quiz } from '../components/Quiz';
 import { ClozeToggle, KeyPointList } from '../components/KeyPoints';
-import { scrollToId, Toc, type TocItem } from '../components/Toc';
+import { scrollToId, Toc } from '../components/Toc';
+import { TopicList, topicTabStore } from '../components/TopicNav';
 
 type McqSet = 'core' | 'extra';
 
-const SECTION_TARGET: Record<TopicSection, string> = {
-  keypoints: 'sec-keypoints',
-  notes: 'sec-notes',
-  mcq: 'sec-mcq',
-  extra: 'sec-mcq',
-};
+const TABS: { tab: TopicTab; label: string }[] = [
+  { tab: 'crash', label: 'Crash course' },
+  { tab: 'notes', label: 'Notes' },
+  { tab: 'questions', label: 'Questions' },
+];
 
 export function TopicPage({ topic, section, heading }: { topic: Topic; section?: TopicSection; heading?: string }) {
   const load = LOAD_BY_TOPIC.get(topic.id) ?? topicLoad(topic);
   const repeats = REPEATS_BY_TOPIC.get(topic.id) ?? [];
+  const next = nextTopic(topic.id);
+  const [tab, setTab] = useState<TopicTab>(() => tabOf(section));
   const [set, setSet] = useState<McqSet>(section === 'extra' && load.extra > 0 ? 'extra' : 'core');
-  const [kpOpen, setKpOpen] = useState(true);
+  const answers = useStore(mainAnswers.value);
+  const coreMcqs = useMemo(() => topic.mcqs.filter(isCore), [topic]);
+  const done = score(coreMcqs, answers).attempted;
 
-  // Follow deep links (#/t/id/keypoints, /notes/<heading>, /mcq, /extra).
+  // Each tab keeps its own scroll spot during the visit.
+  const spots = useRef(new Map<TopicTab, number>());
+  const pendingScroll = useRef<number | null>(null);
+
+  // Follow the address (Back, Forward, links to a part or a notes heading).
   useEffect(() => {
+    setTab(tabOf(section));
     if (section === 'mcq') setSet('core');
     if (section === 'extra' && load.extra > 0) setSet('extra');
-    if (section === 'keypoints') setKpOpen(true);
-    const target = heading ? `h-${heading}` : section ? SECTION_TARGET[section] : null;
-    if (target) requestAnimationFrame(() => scrollToId(target, false));
-  }, [section, heading, topic.id]);
+    if (heading) requestAnimationFrame(() => scrollToId(`h-${heading}`, false));
+  }, [section, heading]);
 
-  const noteHeadings = useMemo(() => extractHeadings(topic.notes).filter((h) => h.level <= 2), [topic]);
-  const tocItems: TocItem[] = [
-    { id: 'sec-keypoints', label: 'Key points', hash: href.topic(topic.id, 'keypoints') },
-    ...noteHeadings.map((h) => ({ id: `h-${h.slug}`, label: h.text, hash: href.topic(topic.id, 'notes', h.slug), level: 3 })),
-    { id: 'sec-mcq', label: 'Practise this topic', hash: href.topic(topic.id, 'mcq') },
-  ];
+  useEffect(() => {
+    topicTabStore.set(tab);
+    if (tab !== 'notes') setLastPlace({ topic: topic.id, tab });
+    else if (!heading) setLastPlace({ topic: topic.id, tab });
+  }, [tab]);
 
-  const jump = (e: MouseEvent<HTMLAnchorElement>, s: TopicSection) => {
-    e.preventDefault();
-    if (s === 'keypoints') setKpOpen(true);
-    setHashQuietly(href.topic(topic.id, s));
-    requestAnimationFrame(() => scrollToId(SECTION_TARGET[s]));
+  useLayoutEffect(() => {
+    if (pendingScroll.current !== null) {
+      window.scrollTo(0, pendingScroll.current);
+      pendingScroll.current = null;
+    }
+  }, [tab]);
+
+  /** Changing tabs replaces the address, so it adds no Back step. */
+  const switchTab = (t: TopicTab, e?: MouseEvent) => {
+    e?.preventDefault();
+    if (t === tab) return;
+    spots.current.set(tab, window.scrollY);
+    pendingScroll.current = spots.current.get(t) ?? 0;
+    setHashQuietly(href.tab(topic.id, t));
+    setTab(t);
   };
 
-  const loadLine = [
-    `key points ${formatMinutes(load.kpMin)}`,
-    `notes ${formatMinutes(load.notesMin)}`,
-    plural(load.core, 'must-do question'),
-  ];
-  if (load.extra) loadLine.push(`${load.extra} extra`);
+  const noteHeadings = useMemo(() => extractHeadings(topic.notes).filter((h) => h.level <= 2), [topic]);
+  const noteItems = noteHeadings.map((h) => ({ id: `h-${h.slug}`, label: h.text, hash: href.topic(topic.id, 'notes', h.slug) }));
+
+  const sidebar =
+    tab === 'notes' ? (
+      <Toc items={noteItems} variant="desktop" />
+    ) : (
+      <nav className="toc-desktop" aria-label="All topics">
+        <p className="toc-title">{tab === 'crash' ? 'Crash course' : 'Topics'}</p>
+        <TopicList current={topic.id} tab={tab} />
+      </nav>
+    );
 
   return (
     <div className="with-toc">
-      <Toc items={tocItems} variant="desktop" />
-      <main id="main" tabIndex={-1} className="page topic">
-        <header className="page-head">
+      {sidebar}
+      <main id="main" tabIndex={-1} className={`page topic tab-${tab}`}>
+        <header className="page-head topic-head">
           <h1>{topic.title}</h1>
-          {topic.blurb && <p className="lead">{topic.blurb}</p>}
-          <p className="meta num">
-            Reading time: {loadLine.join(', ')}.
-            {topic.asOf && <> Checked up to {formatDate(topic.asOf)}.</>}
-          </p>
+          {topic.asOf && <p className="meta">Checked up to {formatDate(topic.asOf)}.</p>}
         </header>
 
-        <nav className="secnav" aria-label="Parts of this topic">
-          <a href={href.topic(topic.id, 'keypoints')} onClick={(e) => jump(e, 'keypoints')}>
-            Key points
-          </a>
-          <a href={href.topic(topic.id, 'notes')} onClick={(e) => jump(e, 'notes')}>
-            Notes
-          </a>
-          <a href={href.topic(topic.id, 'mcq')} onClick={(e) => jump(e, 'mcq')}>
-            Questions <span className="num">({load.core})</span>
-          </a>
+        <nav className="tabs" aria-label="Parts of this topic">
+          {TABS.map(({ tab: t, label }) => (
+            <a
+              key={t}
+              href={href.tab(topic.id, t)}
+              aria-current={t === tab ? 'page' : undefined}
+              className={t === tab ? 'current' : undefined}
+              onClick={(e) => switchTab(t, e)}
+            >
+              {label}
+              {t === 'questions' && (
+                <span className="tab-count num">
+                  {done}/{coreMcqs.length}
+                </span>
+              )}
+            </a>
+          ))}
         </nav>
 
-        {repeats.length > 0 && (
-          <section className="asked" aria-labelledby="asked-h">
-            <h2 id="asked-h">Themes asked in past papers</h2>
-            <ul>
-              {repeats.slice(0, 5).map((r, i) => (
-                <li key={i}>
-                  <b>{r.theme}</b>
-                  {r.detail && <>: {r.detail}</>}
-                  {r.seen && <span className="muted small"> Seen: {r.seen}.</span>}
-                </li>
-              ))}
-            </ul>
-            <p className="small">
-              <a href={href.patterns()}>All most-asked themes</a>
-            </p>
-          </section>
-        )}
-
-        <section id="sec-keypoints" className="anchor kp-section">
-          <details open={kpOpen} onToggle={(e) => setKpOpen((e.target as HTMLDetailsElement).open)}>
-            <summary>
-              <h2>Key points</h2>
-              <span className="muted small num">
-                {topic.keyPoints.length} points, {formatMinutes(load.kpMin)}
-              </span>
-            </summary>
+        {tab === 'crash' && (
+          <section className="tabpanel" aria-label="Crash course">
+            <p className="tab-lead num">{plural(topic.keyPoints.length, 'point')} to remember</p>
             {topic.keyPoints.length > 0 ? (
               <>
                 <ClozeToggle />
                 <KeyPointList points={topic.keyPoints} numbered />
               </>
             ) : (
-              <p className="empty">Key points for this topic are not ready yet.</p>
+              <p className="empty">The crash course for this topic is not ready yet.</p>
             )}
-          </details>
-        </section>
+            <div className="next-row">
+              <a className="btn btn-primary btn-lg" href={next ? href.tab(next.id, 'crash') : href.home()} onClick={() => markRead(topic.id, 'cc')}>
+                {next ? `Next topic: ${next.title}` : 'Finish crash course'}
+              </a>
+              <p className="quiet-links">
+                <a href={href.tab(topic.id, 'notes')} onClick={(e) => switchTab('notes', e)}>
+                  Full notes on this topic
+                </a>
+                <a href={href.tab(topic.id, 'questions')} onClick={(e) => switchTab('questions', e)}>
+                  Questions on this topic
+                </a>
+              </p>
+            </div>
+          </section>
+        )}
 
-        <section id="sec-notes" className="anchor notes" aria-label="Notes">
-          <Toc
-            items={noteHeadings.map((h) => ({ id: `h-${h.slug}`, label: h.text, hash: href.topic(topic.id, 'notes', h.slug) }))}
-            title="Jump to a notes section"
-            variant="mobile"
-          />
-          {topic.notes.trim() ? (
-            <Md anchors terms className="prose">
-              {topic.notes}
-            </Md>
-          ) : (
-            <p className="empty">Notes for this topic are not ready yet.</p>
-          )}
-        </section>
-
-        <section id="sec-mcq" className="anchor practise" aria-labelledby="mcq-h">
-          <h2 id="mcq-h">Practise this topic</h2>
-          <TopicQuiz topic={topic} set={set} onSet={setSet} core={load.core} extra={load.extra} />
-        </section>
-
-        {topic.sources.length > 0 && (
-          <details className="sources">
-            <summary>Sources ({topic.sources.length})</summary>
-            <ol>
-              {topic.sources.map((s, i) => (
-                <li key={i}>
-                  <a href={s.url} target="_blank" rel="noopener noreferrer">
-                    {s.title}
+        {tab === 'notes' && (
+          <section className="tabpanel notes" aria-label="Notes">
+            <p className="tab-lead num">The full detail behind the points, about {formatMinutes(load.notesMin)}</p>
+            {repeats.length > 0 && (
+              <details className="asked">
+                <summary>What past papers asked on this topic ({repeats.length})</summary>
+                <ul>
+                  {repeats.map((r, i) => (
+                    <li key={i}>
+                      <b>{r.theme}</b>
+                      {r.detail && <>: {r.detail}</>}
+                      {r.seen && <span className="muted small"> Seen: {r.seen}.</span>}
+                    </li>
+                  ))}
+                </ul>
+                <p className="small">
+                  <a href={href.patterns()}>Answers to every most-asked theme</a>
+                </p>
+              </details>
+            )}
+            <Toc
+              items={noteItems}
+              title="Jump to a notes section"
+              sticky
+              variant="mobile"
+              showActive={(it) => it.label}
+              onActive={(id) => setLastPlace({ topic: topic.id, tab: 'notes', heading: id.replace(/^h-/, '') })}
+            />
+            {topic.notes.trim() ? (
+              <Md anchors terms className="prose">
+                {topic.notes}
+              </Md>
+            ) : (
+              <p className="empty">Notes for this topic are not ready yet.</p>
+            )}
+            {topic.sources.length > 0 && (
+              <details className="sources">
+                <summary>Sources ({topic.sources.length})</summary>
+                <ol>
+                  {topic.sources.map((s, i) => (
+                    <li key={i}>
+                      <a href={s.url} target="_blank" rel="noopener noreferrer">
+                        {s.title}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </details>
+            )}
+            <div className="next-row">
+              <a
+                className="btn btn-primary btn-lg"
+                href={href.tab(topic.id, 'questions')}
+                onClick={(e) => {
+                  markRead(topic.id, 'notes');
+                  switchTab('questions', e);
+                }}
+              >
+                Practise this topic
+              </a>
+              <p className="quiet-links">
+                {next ? (
+                  <a href={href.tab(next.id, 'notes')} onClick={() => markRead(topic.id, 'notes')}>
+                    Notes for the next topic: {next.title}
                   </a>
-                </li>
-              ))}
-            </ol>
-          </details>
+                ) : (
+                  <a href={href.topics()}>All topics</a>
+                )}
+              </p>
+            </div>
+          </section>
+        )}
+
+        {tab === 'questions' && (
+          <section className="tabpanel practise" aria-label="Questions">
+            <p className="tab-lead num">
+              {plural(load.core, 'must-do question')}
+              {load.extra > 0 && `, plus ${load.extra} extra`}
+            </p>
+            <TopicQuiz topic={topic} set={set} onSet={setSet} core={load.core} extra={load.extra} />
+            <div className="next-row">
+              {next ? (
+                <a className="btn btn-primary btn-lg" href={href.tab(next.id, 'notes')}>
+                  Next topic: {next.title}
+                </a>
+              ) : (
+                <a className="btn btn-primary btn-lg" href={href.topics()}>
+                  All topics
+                </a>
+              )}
+              {next && (
+                <p className="quiet-links">
+                  <a href={href.topics()}>All topics</a>
+                </p>
+              )}
+            </div>
+          </section>
         )}
       </main>
     </div>
@@ -219,7 +306,7 @@ function TopicQuiz({
         resetLabel="Reset answers"
         onReset={() => {
           const what = set === 'extra' ? 'extra' : 'must-do';
-          if (window.confirm(`Clear your answers to the ${what} questions in "${topic.title}"? Marked questions stay marked.`)) {
+          if (window.confirm(`Clear your results for the ${what} questions in "${topic.title}"? Marked questions stay marked.`)) {
             mainAnswers.clear(mcqs.map((m) => m.id));
             resetPos();
           }
