@@ -306,5 +306,40 @@
     "title": "7 sawaal: bank aur payments",
     "sub": "Limit, din, aur kaun kya chalata hai",
     "secs": 353
+  },
+  {
+    "id": "ma-3",
+    "for": "asked",
+    "title": "Sawaal: desh ka hisaab",
+    "sub": "GDP, rank, Budget aur GST. Ruko, socho, phir jawab",
+    "secs": 218
+  },
+  {
+    "id": "ma-4",
+    "for": "asked",
+    "title": "Sawaal: bazaar, beema, pension",
+    "sub": "Notice money, LIC, NPS aur UPS ke jaal",
+    "secs": 184
+  },
+  {
+    "id": "ma-5",
+    "for": "asked",
+    "title": "Sawaal: duniya aur bank ki khabar",
+    "sub": "COP, ASEAN, NDB, BIS aur bank ke saude",
+    "secs": 173
+  },
+  {
+    "id": "ma-6",
+    "for": "asked",
+    "title": "Sawaal: RBI ke number aur naam",
+    "sub": "MSF, Sutra, e-rupee aur ₹300 crore wale jaal",
+    "secs": 190
+  },
+  {
+    "id": "ma-7",
+    "for": "asked",
+    "title": "Sawaal: GK aur current affairs",
+    "sub": "Ramsar, tiger, samvidhaan, space aur Nobel",
+    "secs": 166
   }
 ]
