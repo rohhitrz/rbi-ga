@@ -210,6 +210,20 @@
     "secs": 199
   },
   {
+    "id": "io-1",
+    "for": "intl-orgs",
+    "title": "Duniya ki badi meetings, 2026",
+    "sub": "Trade deal, G20, BRICS, SCO, Quad aur COP",
+    "secs": 181
+  },
+  {
+    "id": "io-2",
+    "for": "intl-orgs",
+    "title": "IMF se WTO tak",
+    "sub": "Kaun kahan baitha hai, aur kya karta hai",
+    "secs": 164
+  },
+  {
     "id": "ma-1",
     "for": "asked",
     "title": "6 sawaal: RBI aur repo",
