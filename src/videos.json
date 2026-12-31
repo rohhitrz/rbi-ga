@@ -266,6 +266,34 @@
     "secs": 188
   },
   {
+    "id": "ff-1",
+    "for": "forms",
+    "title": "SDF, MSF, CRR, SLR: naam kholo",
+    "sub": "Har akshar ka matlab, aur SDR alag kyun hai",
+    "secs": 261
+  },
+  {
+    "id": "ff-2",
+    "for": "forms",
+    "title": "NPA, CRAR, PCA: bank ki sehat",
+    "sub": "Beemari, jaanch aur dawai wale naam",
+    "secs": 281
+  },
+  {
+    "id": "ff-3",
+    "for": "forms",
+    "title": "PRAVAAH se UPI tak",
+    "sub": "RBI ke portal, AI wale naam aur payment ke naam",
+    "secs": 245
+  },
+  {
+    "id": "ff-4",
+    "for": "forms",
+    "title": "SEBI se FATF tak",
+    "sub": "Share bazaar, sarkari data aur duniya ke naam",
+    "secs": 276
+  },
+  {
     "id": "ma-1",
     "for": "asked",
     "title": "6 sawaal: RBI aur repo",

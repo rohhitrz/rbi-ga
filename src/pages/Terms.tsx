@@ -91,7 +91,7 @@ export function Terms({ term }: { term?: string }) {
             {GLOSSARY.asOf && ` Checked up to ${formatDate(GLOSSARY.asOf)}.`}
           </p>
         </header>
-        <VideoList videos={videosFor('terms')} />
+        <VideoList videos={[...videosFor('terms'), ...videosFor('forms')]} />
         <div className="search">
           <label htmlFor="term-search" className="sr-only">
             Search key terms
