@@ -133,6 +133,27 @@
     "secs": 203
   },
   {
+    "id": "mk-1",
+    "for": "markets-regulators",
+    "title": "Kaun kiski nigraani karta hai?",
+    "sub": "SEBI, IRDAI, PFRDA, IFSCA: naam ka matlab aur head",
+    "secs": 235
+  },
+  {
+    "id": "mk-2",
+    "for": "markets-regulators",
+    "title": "Ek raat se 8 saal tak ka udhaar",
+    "sub": "Call money, T-bill, CP, CD aur gold bond",
+    "secs": 158
+  },
+  {
+    "id": "mk-3",
+    "for": "markets-regulators",
+    "title": "IPO se pension tak",
+    "sub": "Share, beema, UPS aur post office ki savings",
+    "secs": 210
+  },
+  {
     "id": "ma-1",
     "for": "asked",
     "title": "6 sawaal: RBI aur repo",

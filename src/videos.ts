@@ -1,7 +1,7 @@
 import list from './videos.json';
 import { TOPIC_NUM } from './data';
 
-/** One Hinglish video. `for` is "terms" (Key terms), "asked" (Most asked) or a topic id. */
+/** One Hinglish video. `for` is "terms" (Key terms), "forms" (Full forms), "asked" (Most asked) or a topic id. */
 export interface Video {
   id: string;
   for: string;
@@ -13,8 +13,8 @@ export interface Video {
   num: number;
 }
 
-/** Watching order: key terms, then the topics 1 to 14, then most asked. */
-const place = (f: string) => (f === 'terms' ? 0 : f === 'asked' ? 1000 : (TOPIC_NUM.get(f) ?? 999));
+/** Watching order: key terms, then the topics 1 to 14, then full forms, then most asked. */
+const place = (f: string) => (f === 'terms' ? 0 : f === 'asked' ? 1001 : f === 'forms' ? 1000 : (TOPIC_NUM.get(f) ?? 999));
 
 export const VIDEOS: Video[] = (list as Omit<Video, 'num'>[])
   .map((v, i) => ({ v, i }))

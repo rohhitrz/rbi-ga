@@ -6,7 +6,7 @@ import { useStore, watchedStore } from '../lib/store';
 import { VideoList } from '../components/Videos';
 import { VIDEOS, videoMinutes, type Video } from '../videos';
 
-/** Every video in watching order: key terms, topics 1 to 14, most asked. */
+/** Every video in watching order: key terms, topics 1 to 14, full forms, most asked. */
 export function Videos() {
   const watched = useStore(watchedStore);
   const done = VIDEOS.filter((v) => watched.includes(v.id)).length;
@@ -26,9 +26,9 @@ export function Videos() {
       </header>
       {groups.map(([f, vs]) => {
         const t = TOPIC_BY_ID.get(f);
-        const link = f === 'terms' ? href.terms() : f === 'asked' ? href.patterns() : href.tab(f, 'crash');
-        const name = f === 'terms' ? 'Key terms, from zero' : f === 'asked' ? 'Most asked questions' : `Topic ${TOPIC_NUM.get(f)}: ${t?.title ?? f}`;
-        const go = f === 'terms' ? 'All key terms' : f === 'asked' ? 'All most asked themes' : 'Crash course points';
+        const link = f === 'terms' || f === 'forms' ? href.terms() : f === 'asked' ? href.patterns() : href.tab(f, 'crash');
+        const name = f === 'terms' ? 'Key terms, from zero' : f === 'forms' ? 'Full forms, with meaning' : f === 'asked' ? 'Most asked questions' : `Topic ${TOPIC_NUM.get(f)}: ${t?.title ?? f}`;
+        const go = f === 'terms' || f === 'forms' ? 'All key terms' : f === 'asked' ? 'All most asked themes' : 'Crash course points';
         return (
           <section key={f} className="video-group" aria-labelledby={`vg-${f}`}>
             <h2 className="group-title" id={`vg-${f}`}>
