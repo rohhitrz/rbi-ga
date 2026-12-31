@@ -119,6 +119,20 @@
     "secs": 214
   },
   {
+    "id": "bn-1",
+    "for": "banking-news",
+    "title": "Videsh se khareedaar aaye",
+    "sub": "RBL, IDBI, Yes Bank aur AT-1 ki kahani",
+    "secs": 207
+  },
+  {
+    "id": "bn-2",
+    "for": "banking-news",
+    "title": "Kursi, number aur inaam",
+    "sub": "Bank ke naye boss, loan ki raftaar, bank of the year",
+    "secs": 203
+  },
+  {
     "id": "ma-1",
     "for": "asked",
     "title": "6 sawaal: RBI aur repo",
