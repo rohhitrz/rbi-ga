@@ -341,5 +341,26 @@
     "title": "Sawaal: GK aur current affairs",
     "sub": "Ramsar, tiger, samvidhaan, space aur Nobel",
     "secs": 166
+  },
+  {
+    "id": "ma-8",
+    "for": "asked",
+    "title": "Sawaal: UPI aur chhote khaate",
+    "sub": "UPI Lite, 123PAY, Tap & Pay aur financial inclusion",
+    "secs": 184
+  },
+  {
+    "id": "ma-9",
+    "for": "asked",
+    "title": "Sawaal: yojana, vyaapar aur mission",
+    "sub": "PMSBY, Lakhpati Didi, CETA, green hydrogen",
+    "secs": 180
+  },
+  {
+    "id": "ma-10",
+    "for": "asked",
+    "title": "Sawaal: section aur limit",
+    "sub": "CRR, SLR, MPC, CET1 aur LRS ke number",
+    "secs": 193
   }
 ]
