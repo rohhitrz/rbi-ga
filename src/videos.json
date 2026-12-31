@@ -196,6 +196,20 @@
     "secs": 179
   },
   {
+    "id": "rp-1",
+    "for": "reports-indices",
+    "title": "RBI ka report card",
+    "sub": "Kaun si report kab aati hai, aur usme kya nikla",
+    "secs": 218
+  },
+  {
+    "id": "rp-2",
+    "for": "reports-indices",
+    "title": "Duniya mein India ka number",
+    "sub": "HDI, hunger, passport, aur famous committees",
+    "secs": 199
+  },
+  {
     "id": "ma-1",
     "for": "asked",
     "title": "6 sawaal: RBI aur repo",
