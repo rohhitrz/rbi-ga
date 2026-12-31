@@ -154,6 +154,27 @@
     "secs": 210
   },
   {
+    "id": "ec-1",
+    "for": "economy-data",
+    "title": "Desh ki tankhwah: GDP",
+    "sub": "GDP kya hai, base year kyun badla, India kis number par",
+    "secs": 207
+  },
+  {
+    "id": "ec-2",
+    "for": "economy-data",
+    "title": "Factory, naukri aur GST",
+    "sub": "IIP, core industry, PLFS, labour code, Finance Commission",
+    "secs": 245
+  },
+  {
+    "id": "ec-3",
+    "for": "economy-data",
+    "title": "Duniya ke saath lena dena",
+    "sub": "Trade deficit, CAD, FDI aur naye samjhaute",
+    "secs": 146
+  },
+  {
     "id": "ma-1",
     "for": "asked",
     "title": "6 sawaal: RBI aur repo",
