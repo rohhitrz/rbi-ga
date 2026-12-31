@@ -98,6 +98,27 @@
     "secs": 261
   },
   {
+    "id": "rn-1",
+    "for": "rbi-in-news",
+    "title": "20 saal baad khula darwaza",
+    "sub": "Naye licence, naye niyam, aur jo bank bahar hue",
+    "secs": 218
+  },
+  {
+    "id": "rn-2",
+    "for": "rbi-in-news",
+    "title": "Policy ke din sirf repo nahi aata",
+    "sub": "Account Aggregator, bond, FPI, aur aapka loan",
+    "secs": 206
+  },
+  {
+    "id": "rn-3",
+    "for": "rbi-in-news",
+    "title": "RBI, AI aur quantum computer",
+    "sub": "RAAI, Q-SAFE, cyber niyam aur naye log",
+    "secs": 214
+  },
+  {
     "id": "ma-1",
     "for": "asked",
     "title": "6 sawaal: RBI aur repo",
