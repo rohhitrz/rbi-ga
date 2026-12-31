@@ -238,6 +238,20 @@
     "secs": 156
   },
   {
+    "id": "sd-1",
+    "for": "ca-sports-sci-defence",
+    "title": "2026: khel ka saal",
+    "sub": "T20 World Cup, FIFA, Asian Games, chess",
+    "secs": 143
+  },
+  {
+    "id": "sd-2",
+    "for": "ca-sports-sci-defence",
+    "title": "Missile, rocket aur AI",
+    "sub": "Defence, space aur technology, 2026",
+    "secs": 183
+  },
+  {
     "id": "ma-1",
     "for": "asked",
     "title": "6 sawaal: RBI aur repo",
