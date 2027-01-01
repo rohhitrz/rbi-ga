@@ -4,6 +4,8 @@ import { href } from '../lib/router';
 import { plural } from '../lib/reading';
 import { ClozeToggle, KeyPointList } from '../components/KeyPoints';
 import { Toc } from '../components/Toc';
+import { VideoList } from '../components/Videos';
+import { videosFor } from '../videos';
 
 /** Every topic's crash course on one page, for a last skim before the exam. */
 export function Summary() {
@@ -20,8 +22,9 @@ export function Summary() {
             {TOTALS.keyPoints} points in {TOPIC_ORDER.length} topics, about {skim} min to skim. For a first read, open the{' '}
             <a href={href.tab(TOPIC_ORDER[0]?.id ?? '', 'crash')}>crash course topic by topic</a>.
           </p>
-          <ClozeToggle />
         </header>
+        <VideoList videos={videosFor('crash')} />
+        <ClozeToggle />
         <Toc
           items={items}
           title="Jump to a topic"

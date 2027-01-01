@@ -93,7 +93,7 @@ describe('pages render', () => {
       const p = html.indexOf(`./videos/${v.id}.jpg`);
       expect(p, v.id).toBeGreaterThan(at);
       at = p;
-      const hash = v.for === 'terms' || v.for === 'forms' ? '#/terms' : v.for === 'asked' ? '#/patterns' : `#/t/${v.for}/crash`;
+      const hash = v.for === 'crash' ? '#/summary' : v.for === 'terms' || v.for === 'forms' ? '#/terms' : v.for === 'asked' ? '#/patterns' : `#/t/${v.for}/crash`;
       expect(strip(render(hash)), v.id).toContain(`./videos/${v.id}.jpg`);
       for (const ext of ['mp4', 'jpg']) expect(readdirSync(join(__dirname, '../../public/videos')), v.id).toContain(`${v.id}.${ext}`);
     }

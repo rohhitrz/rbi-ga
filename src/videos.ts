@@ -1,7 +1,7 @@
 import list from './videos.json';
 import { TOPIC_NUM } from './data';
 
-/** One Hinglish video. `for` is "terms" (Key terms), "forms" (Full forms), "asked" (Most asked) or a topic id. */
+/** One Hinglish video. `for` is "crash" (Crash course), "terms" (Key terms), "forms" (Full forms), "asked" (Most asked) or a topic id. */
 export interface Video {
   id: string;
   for: string;
@@ -9,17 +9,19 @@ export interface Video {
   sub: string;
   /** Length in seconds. */
   secs: number;
-  /** Number in the watching order, from 1. */
-  num: number;
+  /** Place in the watching order: C1, C2... for the crash course, then 1, 2... for the rest. */
+  num: string;
 }
 
-/** Watching order: key terms, then the topics 1 to 14, then full forms, then most asked. */
-const place = (f: string) => (f === 'terms' ? 0 : f === 'asked' ? 1001 : f === 'forms' ? 1000 : (TOPIC_NUM.get(f) ?? 999));
+/** Watching order: crash course, key terms, then the topics 1 to 14, then full forms, then most asked. */
+const place = (f: string) => (f === 'crash' ? -1 : f === 'terms' ? 0 : f === 'asked' ? 1001 : f === 'forms' ? 1000 : (TOPIC_NUM.get(f) ?? 999));
+
+const CRASH = list.filter((v) => v.for === 'crash').length;
 
 export const VIDEOS: Video[] = (list as Omit<Video, 'num'>[])
   .map((v, i) => ({ v, i }))
   .sort((a, b) => place(a.v.for) - place(b.v.for) || a.i - b.i)
-  .map(({ v }, i) => ({ ...v, num: i + 1 }));
+  .map(({ v }, i) => ({ ...v, num: i < CRASH ? `C${i + 1}` : String(i + 1 - CRASH) }));
 
 export const videosFor = (f: string) => VIDEOS.filter((v) => v.for === f);
 export const videoFile = (v: Video) => `./videos/${v.id}.mp4`;
