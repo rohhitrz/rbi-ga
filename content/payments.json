@@ -2,7 +2,7 @@
   "id": "payments",
   "title": "Payment Systems & Fintech",
   "group": "RBI & Banking",
-  "asOf": "2026-12-29",
+  "asOf": "2027-01-01",
   "blurb": "RBI and NPCI payment systems, current UPI limits and data, PAs/PPIs, authentication, e-rupee, fraud measures and payments news up to Dec 2026 - a high-yield area in RBI GA.",
   "keyPoints": [
     "**PSS Act, 2007** governs payments; **Payments Regulatory Board** is chaired by the **RBI Governor** (from **9 May 2025**).",
@@ -10,8 +10,8 @@
     "**NPCI:** set up **Dec 2008**, Section 8 company promoted by RBI and IBA; **MD & CEO Dilip Asbe**.",
     "**NTSL** (4 Nov 2026) is NPCI's 4th subsidiary, led by **Vishal Kanvaty**; others are NIPL, NBBL, NBSL.",
     "**UPI limits:** P2P **₹1 lakh**; tax **₹5 lakh**; **UPI Lite ₹1,000 / ₹5,000**; **UPI 123PAY ₹10,000**.",
-    "**Record UPI month (data to Nov 2026): Oct 2026**, **25.47 bn** transactions worth **₹31.53 lakh crore**; Nov 2026: 24.72 bn.",
-    "**30% UPI market-share cap** (Nov 2020): deadline **31 Dec 2026** (set Dec 2024); no extension announced by 29 Dec.",
+    "**Record UPI month: Dec 2026**, **25.85 bn** transactions worth **₹32.37 lakh crore** (earlier record: Oct 2026, 25.47 bn).",
+    "**30% UPI market-share cap** (Nov 2020): deadline extended on 31 Dec 2026 to **31 Dec 2027** (third extension).",
     "**UPI MDR plan** (15 Sep 2026): **0.4%** above ₹2,000, cap **₹300**; deferred on **13 Oct 2026**.",
     "**UPI in 11 countries:** **Bhutan** first (**Jul 2021**); **Maldives** joined **30 Jul 2026** via **Favara**.",
     "**GFF 2026** (Mumbai, 8-11 Sep; opened by PM Modi): **UPI Tap & Pay on PoS machines** (no PIN up to **₹5,000**), **MyUPI** on **FiMI**.",
@@ -20,7 +20,7 @@
     "**24 Dec 2026 directions:** frauds to **CPFIR via DAKSH within 7 days**; **₹100 a day** for late reversal.",
     "**e-rupee pilots:** wholesale **1 Nov 2022**, retail **1 Dec 2022**. **Authentication Directions** in force **1 Apr 2026**."
   ],
-  "notes": "## 1. Legal framework\n- **Payment and Settlement Systems (PSS) Act, 2007** is the law under which RBI regulates payment systems.\n- **Payments Regulatory Board (PRB):** set up after a PSS Act amendment effective **9 May 2025**; chaired by the **RBI Governor**. 1st meeting **5 Jan 2026**, 2nd **9 Dec 2026**.\n\n## 2. RTGS and NEFT (run by RBI)\n\n| Feature | RTGS | NEFT |\n|---|---|---|\n| Settlement | Gross, real time | Net, in **half-hourly batches** |\n| Limits | **Minimum ₹2 lakh**, no maximum | No minimum or maximum |\n| 24x7 since | **14 Dec 2020** | **16 Dec 2019** |\n\n- NEFT allows walk-in **cash remittance up to ₹50,000** per transaction.\n- **Positive Pay** is offered for cheques of **₹50,000 and above**; banks may make it compulsory from **₹5 lakh**.\n- **Cheque clearing (CTS, run by NPCI):** **continuous clearing** since **4 Oct 2025**, so cheques clear the same day. Phase 2 (banks confirm within **3 hours**) was due on 3 Jan 2026 and is **postponed until further notice**.\n\n## 3. NPCI and its products\n- **NPCI:** incorporated **December 2008** as a not-for-profit (now **Section 8**) company, promoted by **RBI and IBA**; HQ **Mumbai**; **MD & CEO: Dilip Asbe**.\n- Four wholly owned subsidiaries: **NIPL** (UPI and RuPay abroad), **NBBL** (runs BBPS, now **Bharat Connect**), **NBSL** (BHIM) and **NPCI Tech Solutions (NTSL)**.\n- **NTSL** (announced **4 Nov 2026**) is NPCI's technology arm for AI and blockchain; **MD & CEO: Vishal Kanvaty**.\n\n| Product | Launch |\n|---|---|\n| IMPS | Nov 2010 |\n| RuPay | Mar 2012 |\n| NACH | Dec 2012 |\n| UPI | Pilot Apr 2016; public Aug 2016 |\n| BHIM, NETC FASTag | Dec 2016 |\n| BBPS | Oct 2017 |\n| **UPI 123PAY** (feature phones) | **8 Mar 2022** |\n\n- **UPI 123PAY** has four modes: IVR, missed call, app-based and proximity sound.\n\n## 4. UPI limits\n\n| Category | Limit |\n|---|---|\n| Person to person (P2P) | **₹1 lakh** per transaction |\n| Tax payments | **₹5 lakh** per transaction |\n| Insurance, capital markets (from Sep 2025) | ₹5 lakh per transaction; **₹10 lakh a day** |\n| **UPI Lite** | **₹1,000 per transaction; ₹5,000 total** |\n| Other offline payments | ₹500 per transaction; ₹2,000 total |\n| **UPI 123PAY** | **₹10,000** per transaction |\n| **UPI-ATM** (cardless cash withdrawal) | **₹10,000** per transaction, within the UPI daily limit |\n| **UPI Tap & Pay** on NFC PoS machines (from Sep 2026) | No PIN up to **₹5,000** |\n| **UPI Circle** full delegation | ₹5,000 per transaction; ₹15,000 a month (up to 5 secondary users) |\n\n## 5. UPI numbers and rules\n- **Record month (data up to Nov 2026): October 2026**, with **25.47 billion** transactions worth **₹31.53 lakh crore**. **November 2026:** **24.72 billion**, ₹31.13 lakh crore.\n- **741 banks** were live on UPI (Jul 2026).\n- **Market-share cap:** in **Nov 2020** NPCI capped any third-party UPI app at **30% of volume**. In **Dec 2024** NPCI pushed the deadline to **31 Dec 2026**; as of 29 Dec 2026 no further extension had been announced (one was reported to be under consideration).\n- **Proposed UPI MDR:** NPCI circular of **15 Sep 2026**: **0.4%** on select merchant payments **above ₹2,000**, capped at **₹300**. It was **deferred on 13 Oct 2026** by NPCI's **UPI & Services Steering Committee** and remains on hold (Dec 2026).\n- **UPI abroad: 11 countries.** **Bhutan** was first (**13 Jul 2021**, BHIM-UPI QR launch). Added in 2026: **Cambodia** and **Greece** (June) and **Maldives** (**30 Jul 2026**, via its **\"Favara\"** system).\n\n## 6. Global Fintech Fest (GFF) 2026\n- **7th edition**, **8-11 Sep 2026**, **Mumbai**; organised by **PCI, NPCI and the Fintech Convergence Council**; **inaugurated by PM Narendra Modi**.\n- NPCI launches: **UPI Tap & Pay on NFC PoS machines** (no PIN up to ₹5,000; the older version, tapping an NFC tag or QR, came at GFF 2023); **MyUPI**, an AI interface built on NPCI's small language model **FiMI**; a **Unified Ticketing Platform** (pilots with Chennai Metro Rail and ASI); **RuPay credit card on UPI International** (France, Mauritius, UAE, US).\n\n## 7. Payments Vision 2028 and DPI\n- **Payments Vision 2028** (**27 Mar 2026**): theme **\"Shaping India's Payment Frontier\"**; **15 initiatives** up to Dec 2028, e.g. TReDS interoperability, a switch on/off for all digital modes, **shared fraud liability** between issuing and beneficiary banks, and e-cheques.\n- RBI Digital Payments Index (base Mar 2018 = 100): see Reports & indices.\n\n## 8. Payment aggregators, PPIs, cards, mandates\n- **Payment Aggregators (Master Direction, 15 Sep 2025):** types **PA-P** (physical), **PA-CB** (cross-border), **PA-O** (online). Non-bank PA net worth **₹15 crore** at application and **₹25 crore** by the end of the 3rd year. PA-CB limit **₹25 lakh** per transaction. Banks need no separate authorisation.\n- **Prepaid Payment Instruments (PPIs):** full-KYC **₹2 lakh**; small PPI and gift PPI **₹10,000**; mass-transit PPI **₹3,000**.\n- **Card tokenisation:** from **1 Oct 2022** only card issuers and card networks may store card data.\n- **e-mandates:** later debits without extra authentication up to **₹15,000** (**₹1 lakh** for mutual funds, insurance premiums and credit card bills); **pre-debit alert at least 24 hours** before.\n- **Domestic Money Transfer Directions (11 Nov 2026):** cash payout up to **₹10,000 per transaction** and **₹25,000 a month** per beneficiary; walk-in cash remittance via **NEFT** at a branch up to **₹50,000**; cash pay-in via BCs/ATMs **₹5,000 per transaction**, ₹25,000 a month.\n\n## 9. Authentication Directions (in force 1 Apr 2026)\n- Issued **25 Sep 2025**, effective **1 Apr 2026**.\n- Every digital payment needs **two distinct factors** (know, have, are). For all payments other than card-present ones (so UPI and online too), one factor must be **dynamic**. SMS OTP is still allowed, but no longer the only option.\n- Exempt from additional factor authentication: small contactless card payments, e-mandate debits after the first, **NETC FASTag**, small offline payments and **UPI Tap & Pay** on NFC PoS machines.\n\n## 10. RBI's consolidated payment directions (24 Dec 2026)\n- **Miscellaneous Directions:** only **UPI QR and Bharat QR** are interoperable; all payment touchpoints must be **geo-tagged**; every payment fraud, even attempted, must be reported to **CPFIR via DAKSH within 7 calendar days**; credit lines on UPI only from **scheduled commercial banks** (not Payments Banks or RRBs).\n- **Customer Protection Directions:** failed UPI/IMPS credit reversed by **T+1**, ATM no-cash by **T+5**; **₹100 per day** automatic compensation for delay.\n- A third set covers operational governance.\n\n## 11. CBDC (e-rupee)\n- **Wholesale pilot: 1 Nov 2022** (settles G-sec trades). **Retail pilot: 1 Dec 2022** (token-based).\n- Retail e-rupee in circulation: **₹771.66 crore** on 31 Mar 2026, **down 24%** in a year.\n- Programmable e-rupee was used for **PDS food subsidy** in Gujarat, Puducherry and Chandigarh.\n\n## 12. Account Aggregator and digital lending\n- **Account Aggregators** are **NBFCs** under a **2016** Master Direction. Data moves from providers (**FIPs**) to users (**FIUs**) only with **explicit customer consent**. **17 AAs** hold RBI registration (DFS).\n- **Digital Lending Directions, 2025:** lenders report their apps on RBI's **CIMS** portal for a public directory of **Digital Lending Apps**.\n\n## 13. Fraud prevention\n- **MuleHunter.AI:** mule-account detection tool from the **RBI Innovation Hub (RBIH)**, live in **31 banks**.\n- **'.bank.in' domain:** banks to migrate by **31 Oct 2025**; registrar **IDRBT**.\n- **Financial Fraud Risk Indicator (FRI):** launched by the **Department of Telecommunications** (**22 May 2025**); rates mobile numbers medium, high or very high risk.\n- Small-value digital fraud relief from 1 Jan 2027: see Banking regulation.\n",
+  "notes": "## 1. Legal framework\n- **Payment and Settlement Systems (PSS) Act, 2007** is the law under which RBI regulates payment systems.\n- **Payments Regulatory Board (PRB):** set up after a PSS Act amendment effective **9 May 2025**; chaired by the **RBI Governor**. 1st meeting **5 Jan 2026**, 2nd **9 Dec 2026**.\n\n## 2. RTGS and NEFT (run by RBI)\n\n| Feature | RTGS | NEFT |\n|---|---|---|\n| Settlement | Gross, real time | Net, in **half-hourly batches** |\n| Limits | **Minimum ₹2 lakh**, no maximum | No minimum or maximum |\n| 24x7 since | **14 Dec 2020** | **16 Dec 2019** |\n\n- NEFT allows walk-in **cash remittance up to ₹50,000** per transaction.\n- **Positive Pay** is offered for cheques of **₹50,000 and above**; banks may make it compulsory from **₹5 lakh**.\n- **Cheque clearing (CTS, run by NPCI):** **continuous clearing** since **4 Oct 2025**, so cheques clear the same day. Phase 2 (banks confirm within **3 hours**) was due on 3 Jan 2026 and is **postponed until further notice**.\n\n## 3. NPCI and its products\n- **NPCI:** incorporated **December 2008** as a not-for-profit (now **Section 8**) company, promoted by **RBI and IBA**; HQ **Mumbai**; **MD & CEO: Dilip Asbe**.\n- Four wholly owned subsidiaries: **NIPL** (UPI and RuPay abroad), **NBBL** (runs BBPS, now **Bharat Connect**), **NBSL** (BHIM) and **NPCI Tech Solutions (NTSL)**.\n- **NTSL** (announced **4 Nov 2026**) is NPCI's technology arm for AI and blockchain; **MD & CEO: Vishal Kanvaty**.\n\n| Product | Launch |\n|---|---|\n| IMPS | Nov 2010 |\n| RuPay | Mar 2012 |\n| NACH | Dec 2012 |\n| UPI | Pilot Apr 2016; public Aug 2016 |\n| BHIM, NETC FASTag | Dec 2016 |\n| BBPS | Oct 2017 |\n| **UPI 123PAY** (feature phones) | **8 Mar 2022** |\n\n- **UPI 123PAY** has four modes: IVR, missed call, app-based and proximity sound.\n\n## 4. UPI limits\n\n| Category | Limit |\n|---|---|\n| Person to person (P2P) | **₹1 lakh** per transaction |\n| Tax payments | **₹5 lakh** per transaction |\n| Insurance, capital markets (from Sep 2025) | ₹5 lakh per transaction; **₹10 lakh a day** |\n| **UPI Lite** | **₹1,000 per transaction; ₹5,000 total** |\n| Other offline payments | ₹500 per transaction; ₹2,000 total |\n| **UPI 123PAY** | **₹10,000** per transaction |\n| **UPI-ATM** (cardless cash withdrawal) | **₹10,000** per transaction, within the UPI daily limit |\n| **UPI Tap & Pay** on NFC PoS machines (from Sep 2026) | No PIN up to **₹5,000** |\n| **UPI Circle** full delegation | ₹5,000 per transaction; ₹15,000 a month (up to 5 secondary users) |\n\n## 5. UPI numbers and rules\n- **Record month: December 2026**, with **25.85 billion** transactions worth **₹32.37 lakh crore**. The earlier record was October 2026 (25.47 billion, ₹31.53 lakh crore); November 2026 had 24.72 billion.\n- **741 banks** were live on UPI (Jul 2026).\n- **Market-share cap:** in **Nov 2020** NPCI capped any third-party UPI app at **30% of volume**. On **31 Dec 2026** NPCI extended the deadline a **third time**, to **31 Dec 2027**. In Nov 2026 **PhonePe had 44.93%** and **Google Pay 31.41%**.\n- **Proposed UPI MDR:** NPCI circular of **15 Sep 2026**: **0.4%** on select merchant payments **above ₹2,000**, capped at **₹300**. It was **deferred on 13 Oct 2026** by NPCI's **UPI & Services Steering Committee** and remains on hold (Dec 2026).\n- **UPI abroad: 11 countries.** **Bhutan** was first (**13 Jul 2021**, BHIM-UPI QR launch). Added in 2026: **Cambodia** and **Greece** (June) and **Maldives** (**30 Jul 2026**, via its **\"Favara\"** system).\n\n## 6. Global Fintech Fest (GFF) 2026\n- **7th edition**, **8-11 Sep 2026**, **Mumbai**; organised by **PCI, NPCI and the Fintech Convergence Council**; **inaugurated by PM Narendra Modi**.\n- NPCI launches: **UPI Tap & Pay on NFC PoS machines** (no PIN up to ₹5,000; the older version, tapping an NFC tag or QR, came at GFF 2023); **MyUPI**, an AI interface built on NPCI's small language model **FiMI**; a **Unified Ticketing Platform** (pilots with Chennai Metro Rail and ASI); **RuPay credit card on UPI International** (France, Mauritius, UAE, US).\n\n## 7. Payments Vision 2028 and DPI\n- **Payments Vision 2028** (**27 Mar 2026**): theme **\"Shaping India's Payment Frontier\"**; **15 initiatives** up to Dec 2028, e.g. TReDS interoperability, a switch on/off for all digital modes, **shared fraud liability** between issuing and beneficiary banks, and e-cheques.\n- RBI Digital Payments Index (base Mar 2018 = 100): see Reports & indices.\n\n## 8. Payment aggregators, PPIs, cards, mandates\n- **Payment Aggregators (Master Direction, 15 Sep 2025):** types **PA-P** (physical), **PA-CB** (cross-border), **PA-O** (online). Non-bank PA net worth **₹15 crore** at application and **₹25 crore** by the end of the 3rd year. PA-CB limit **₹25 lakh** per transaction. Banks need no separate authorisation.\n- **Prepaid Payment Instruments (PPIs):** full-KYC **₹2 lakh**; small PPI and gift PPI **₹10,000**; mass-transit PPI **₹3,000**.\n- **Card tokenisation:** from **1 Oct 2022** only card issuers and card networks may store card data.\n- **e-mandates:** later debits without extra authentication up to **₹15,000** (**₹1 lakh** for mutual funds, insurance premiums and credit card bills); **pre-debit alert at least 24 hours** before.\n- **Domestic Money Transfer Directions (11 Nov 2026):** cash payout up to **₹10,000 per transaction** and **₹25,000 a month** per beneficiary; walk-in cash remittance via **NEFT** at a branch up to **₹50,000**; cash pay-in via BCs/ATMs **₹5,000 per transaction**, ₹25,000 a month.\n\n## 9. Authentication Directions (in force 1 Apr 2026)\n- Issued **25 Sep 2025**, effective **1 Apr 2026**.\n- Every digital payment needs **two distinct factors** (know, have, are). For all payments other than card-present ones (so UPI and online too), one factor must be **dynamic**. SMS OTP is still allowed, but no longer the only option.\n- Exempt from additional factor authentication: small contactless card payments, e-mandate debits after the first, **NETC FASTag**, small offline payments and **UPI Tap & Pay** on NFC PoS machines.\n\n## 10. RBI's consolidated payment directions (24 Dec 2026)\n- **Miscellaneous Directions:** only **UPI QR and Bharat QR** are interoperable; all payment touchpoints must be **geo-tagged**; every payment fraud, even attempted, must be reported to **CPFIR via DAKSH within 7 calendar days**; credit lines on UPI only from **scheduled commercial banks** (not Payments Banks or RRBs).\n- **Customer Protection Directions:** failed UPI/IMPS credit reversed by **T+1**, ATM no-cash by **T+5**; **₹100 per day** automatic compensation for delay.\n- A third set covers operational governance.\n\n## 11. CBDC (e-rupee)\n- **Wholesale pilot: 1 Nov 2022** (settles G-sec trades). **Retail pilot: 1 Dec 2022** (token-based).\n- Retail e-rupee in circulation: **₹771.66 crore** on 31 Mar 2026, **down 24%** in a year.\n- Programmable e-rupee was used for **PDS food subsidy** in Gujarat, Puducherry and Chandigarh.\n\n## 12. Account Aggregator and digital lending\n- **Account Aggregators** are **NBFCs** under a **2016** Master Direction. Data moves from providers (**FIPs**) to users (**FIUs**) only with **explicit customer consent**. **17 AAs** hold RBI registration (DFS).\n- **Digital Lending Directions, 2025:** lenders report their apps on RBI's **CIMS** portal for a public directory of **Digital Lending Apps**.\n- **Default Loss Guarantee (DLG):** a fintech partner can promise to bear part of a lender's losses, up to **5%** of that loan portfolio.\n- **Unified Lending Interface (ULI):** RBI's platform, built by the **RBI Innovation Hub**, that gives lenders a borrower's data (land records, milk sales, GST) in one place, **with consent**, for quick loans. \"What UPI did for payments, ULI is to do for loans.\"\n\n## 13. Fraud prevention\n- **MuleHunter.AI:** mule-account detection tool from the **RBI Innovation Hub (RBIH)**, live in **31 banks**.\n- **'.bank.in' domain:** banks to migrate by **31 Oct 2025**; registrar **IDRBT**.\n- **Financial Fraud Risk Indicator (FRI):** launched by the **Department of Telecommunications** (**22 May 2025**); rates mobile numbers medium, high or very high risk.\n- **Digital Payments Intelligence Platform (DPIP):** shares fraud signals between banks in real time; run by a separate company, **IDPIC**, promoted by **SBI and Bank of Baroda**; being tested with 8 banks.\n- Small-value digital fraud relief from 1 Jan 2027: see Banking regulation.\n",
   "mcqs": [
     {
       "id": "payments-001",
@@ -254,17 +254,17 @@
     },
     {
       "id": "payments-015",
-      "q": "Up to November 2026, which month held the UPI record, with about 25.47 billion transactions worth ₹31.53 lakh crore?",
+      "q": "Which month of 2026 held the UPI record, with about 25.85 billion transactions worth ₹32.37 lakh crore?",
       "options": [
         "August 2026",
         "September 2026",
-        "October 2026",
+        "December 2026",
         "November 2026",
-        "July 2026"
+        "October 2026"
       ],
       "answer": 2,
-      "explain": "October 2026 was the record month, and the first above 25 billion transactions. November 2026 fell 2.9% to 24.72 billion.",
-      "src": "https://inc42.com/buzz/upi-transactions-fall-2-9-mom-to-24-72-bn-in-november/",
+      "explain": "December 2026 is the record month. The earlier record was October 2026 with 25.47 billion.",
+      "src": "https://www.business-standard.com/finance/news/upi-transactions-december-2026-record-25-85-billion-npci-digital-payments-127010100299_1.html",
       "tag": "UPI data",
       "level": "core"
     },
@@ -286,7 +286,7 @@
     },
     {
       "id": "payments-017",
-      "q": "Consider the following about the UPI market-share cap:\nI. It was introduced by NPCI in November 2020.\nII. It limits any third-party UPI app to 30% of total UPI transaction volume.\nIII. In December 2024, NPCI extended its compliance deadline to 31 December 2026.\nWhich is/are correct?",
+      "q": "Consider the following about the UPI market-share cap:\nI. It was introduced by NPCI in November 2020.\nII. It limits any third-party UPI app to 30% of total UPI transaction volume.\nIII. On 31 December 2026, NPCI extended its compliance deadline to 31 December 2027.\nWhich is/are correct?",
       "options": [
         "Only I",
         "I and II only",
@@ -295,8 +295,8 @@
         "I, II and III"
       ],
       "answer": 4,
-      "explain": "All three are correct. NPCI introduced the 30% volume cap in Nov 2020 and, in Dec 2024, pushed the deadline to 31 Dec 2026. As of 29 Dec 2026 no further extension had been announced.",
-      "src": "https://inc42.com/buzz/npci-likely-to-defer-upi-market-cap-deadline-amid-mdr-uncertainty-report/",
+      "explain": "All three are correct. This was the third extension: the earlier deadlines were the end of 2022, 2024 and 2026.",
+      "src": "https://www.business-standard.com/finance/news/npci-extends-upi-market-share-cap-deadline-for-third-time-to-december-2027-126123101218_1.html",
       "tag": "UPI market share",
       "level": "core"
     },
@@ -782,6 +782,54 @@
       "src": "https://www.scconline.com/blog/post/2026/11/17/rbi-issues-rbi-domestic-money-transfer-directions-2026/",
       "tag": "Money transfer",
       "level": "extra"
+    },
+    {
+      "id": "payments-051",
+      "q": "In digital lending, a Default Loss Guarantee (DLG) given by a fintech partner to a lender is capped at what share of the loan portfolio?",
+      "options": [
+        "2%",
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "answer": 1,
+      "explain": "RBI caps DLG cover at 5% of the loan portfolio. DLG means the partner promises to bear part of the loss if borrowers default.",
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848",
+      "tag": "digital lending",
+      "level": "core"
+    },
+    {
+      "id": "payments-052",
+      "q": "The Unified Lending Interface (ULI), developed by the RBI Innovation Hub, is meant to:",
+      "options": [
+        "Settle government bonds between banks",
+        "Let users send money through any UPI app",
+        "Report suspected mule accounts to police",
+        "Trade MSME invoices online",
+        "Give lenders consent-based borrower data for quick loans"
+      ],
+      "answer": 4,
+      "explain": "ULI brings land records and other borrower data to lenders in one place, with consent, so that loans are approved faster. TReDS is for MSME invoices.",
+      "src": "https://rbihub.in/?p=17580",
+      "tag": "digital lending",
+      "level": "core"
+    },
+    {
+      "id": "payments-053",
+      "q": "Which platform is being set up to share digital payment fraud signals between banks in real time?",
+      "options": [
+        "TReDS",
+        "UDGAM",
+        "Digital Payments Intelligence Platform (DPIP)",
+        "PRAVAAH",
+        "CKYCRR"
+      ],
+      "answer": 2,
+      "explain": "DPIP shares fraud signals between banks. UDGAM is for unclaimed deposits, PRAVAAH for RBI approvals and TReDS for MSME invoices.",
+      "src": "https://www.freepressjournal.in/business/rbi-speeds-up-idpic-rollout-to-combat-digital-payment-frauds-pilot-running-with-8-banks",
+      "tag": "fraud",
+      "level": "extra"
     }
   ],
   "sources": [
@@ -908,6 +956,14 @@
     {
       "title": "NPCI - Interoperable Cardless Cash Withdrawal (UPI-ATM)",
       "url": "https://www.npci.org.in/what-we-do/nfs/product-overview/interoperable-cardless-cash-withdrawal"
+    },
+    {
+      "title": "Business Standard: UPI record in December 2026",
+      "url": "https://www.business-standard.com/finance/news/upi-transactions-december-2026-record-25-85-billion-npci-digital-payments-127010100299_1.html"
+    },
+    {
+      "title": "Business Standard: UPI 30% cap deadline moved to December 2027",
+      "url": "https://www.business-standard.com/finance/news/npci-extends-upi-market-share-cap-deadline-for-third-time-to-december-2027-126123101218_1.html"
     }
   ]
 }

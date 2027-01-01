@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2027-01-01",
   "skip": [
     "Triparty Repo Agent"
   ],
@@ -3154,7 +3154,7 @@
       "meaning": "Government savings schemes sold through post offices and banks, such as PPF, NSC and Sukanya Samriddhi. The government resets their interest rates every quarter.",
       "example": null,
       "topic": "markets-regulators",
-      "heading": "8-small-savings-rates-oct-dec-2026-unchanged",
+      "heading": "8-small-savings-rates-jan-mar-2027-unchanged",
       "match": [
         "Small savings schemes",
         "small savings"
@@ -3169,7 +3169,7 @@
       "meaning": "A 15-year government savings account with tax benefits, open to any resident individual through a post office or bank.",
       "example": null,
       "topic": "markets-regulators",
-      "heading": "8-small-savings-rates-oct-dec-2026-unchanged",
+      "heading": "8-small-savings-rates-jan-mar-2027-unchanged",
       "match": [
         "PPF",
         "Public Provident Fund"
@@ -3184,7 +3184,7 @@
       "meaning": "A government savings account opened in the name of a girl child by a parent or guardian, for her education and marriage.",
       "example": null,
       "topic": "markets-regulators",
-      "heading": "8-small-savings-rates-oct-dec-2026-unchanged",
+      "heading": "8-small-savings-rates-jan-mar-2027-unchanged",
       "match": [
         "SSY",
         "Sukanya Samriddhi"
@@ -3199,7 +3199,7 @@
       "meaning": "A 5-year government savings scheme for people aged 60 and above that pays interest every quarter. Those who have retired can join from 55, and retired defence staff from 50.",
       "example": null,
       "topic": "markets-regulators",
-      "heading": "8-small-savings-rates-oct-dec-2026-unchanged",
+      "heading": "8-small-savings-rates-jan-mar-2027-unchanged",
       "match": [
         "SCSS",
         "Senior Citizens Savings Scheme"
@@ -3214,7 +3214,7 @@
       "meaning": "A 5-year government savings certificate bought at a post office or an authorised bank, with tax benefits; the interest is paid at maturity.",
       "example": null,
       "topic": "markets-regulators",
-      "heading": "8-small-savings-rates-oct-dec-2026-unchanged",
+      "heading": "8-small-savings-rates-jan-mar-2027-unchanged",
       "match": [
         "NSC",
         "National Savings Certificate"
@@ -3229,7 +3229,7 @@
       "meaning": "A government savings certificate sold at post offices and authorised banks that doubles the money invested over a fixed period (115 months at 7.5%).",
       "example": null,
       "topic": "markets-regulators",
-      "heading": "8-small-savings-rates-oct-dec-2026-unchanged",
+      "heading": "8-small-savings-rates-jan-mar-2027-unchanged",
       "match": [
         "KVP",
         "Kisan Vikas Patra"
@@ -3244,7 +3244,7 @@
       "meaning": "A post office deposit of a lump sum that pays interest to the depositor every month.",
       "example": null,
       "topic": "markets-regulators",
-      "heading": "8-small-savings-rates-oct-dec-2026-unchanged",
+      "heading": "8-small-savings-rates-jan-mar-2027-unchanged",
       "match": [
         "Monthly Income Scheme"
       ],
@@ -5530,6 +5530,125 @@
         "theatre command"
       ],
       "src": "https://www.nextias.com/ca/editorial-analysis/12-12-2026/debate-over-integrated-theatre-commands"
+    },
+    {
+      "id": "uli",
+      "term": "ULI",
+      "full": "Unified Lending Interface",
+      "nameNote": null,
+      "meaning": "An RBI platform that lets a lender see a borrower's records in one place, only with consent, so that a loan can be approved in minutes.",
+      "example": "A farmer's land record reaches the bank online, without a trip to the office.",
+      "topic": "payments",
+      "heading": "12-account-aggregator-and-digital-lending",
+      "match": [
+        "ULI",
+        "Unified Lending Interface"
+      ],
+      "src": "https://rbihub.in/?p=17580"
+    },
+    {
+      "id": "dlg",
+      "term": "DLG",
+      "full": "Default Loss Guarantee",
+      "nameNote": null,
+      "meaning": "A promise by a loan app or fintech partner to bear part of the lender's loss if borrowers do not repay.",
+      "example": "RBI caps it at 5% of the loan portfolio.",
+      "topic": "payments",
+      "heading": "12-account-aggregator-and-digital-lending",
+      "match": [
+        "DLG",
+        "Default Loss Guarantee"
+      ],
+      "src": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848"
+    },
+    {
+      "id": "dpip",
+      "term": "DPIP",
+      "full": "Digital Payments Intelligence Platform",
+      "nameNote": null,
+      "meaning": "A system that lets banks warn each other about suspected fraud in digital payments at once.",
+      "example": null,
+      "topic": "payments",
+      "heading": "13-fraud-prevention",
+      "match": [
+        "DPIP",
+        "Digital Payments Intelligence Platform"
+      ],
+      "src": "https://www.freepressjournal.in/business/rbi-speeds-up-idpic-rollout-to-combat-digital-payment-frauds-pilot-running-with-8-banks"
+    },
+    {
+      "id": "srva",
+      "term": "SRVA",
+      "full": "Special Rupee Vostro Account",
+      "nameNote": null,
+      "meaning": "A rupee account that a foreign bank keeps with an Indian bank, so that foreign trade can be paid for in rupees instead of dollars. \"Vostro\" is Italian for \"yours\".",
+      "example": null,
+      "topic": "monetary-policy",
+      "heading": "9-external-sector",
+      "match": [
+        "SRVA",
+        "SRVAs",
+        "Special Rupee Vostro Account",
+        "Special Rupee Vostro Accounts"
+      ],
+      "src": "https://www.drishtiias.com/daily-updates/daily-news-analysis/srvas-and-internationalization-of-rupee"
+    },
+    {
+      "id": "household-debt",
+      "term": "Household debt",
+      "full": null,
+      "nameNote": null,
+      "meaning": "All the money that families owe to banks and other lenders, such as home, gold and personal loans. It is usually shown as a share of GDP.",
+      "example": "45.9% of GDP in March 2026.",
+      "topic": "reports-indices",
+      "heading": "1-rbi-publications",
+      "match": [
+        "Household debt"
+      ],
+      "src": "https://www.nationalheraldindia.com/business/rbi-warns-against-complacency-as-gold-loan-stress-builds"
+    },
+    {
+      "id": "mis-selling",
+      "term": "Mis-selling",
+      "full": null,
+      "nameNote": null,
+      "meaning": "Selling a product to a customer without clear consent, or by hiding or twisting facts about it.",
+      "example": "An insurance policy added to a loan without telling the customer.",
+      "topic": "banking-regulation",
+      "heading": "7-customer-protection",
+      "match": [
+        "Mis-selling"
+      ],
+      "src": "https://www.business-standard.com/industry/banking/rbi-tightens-norms-on-compulsory-bundling-of-third-party-products-126061501221_1.html"
+    },
+    {
+      "id": "dark-patterns",
+      "term": "Dark patterns",
+      "full": null,
+      "nameNote": null,
+      "meaning": "Tricks in an app or website that push people into a choice they did not mean to make, such as a box already ticked or a hidden cancel button.",
+      "example": null,
+      "topic": "banking-regulation",
+      "heading": "7-customer-protection",
+      "match": [
+        "dark patterns",
+        "Dark patterns"
+      ],
+      "src": "https://www.business-standard.com/industry/banking/rbi-tightens-norms-on-compulsory-bundling-of-third-party-products-126061501221_1.html"
+    },
+    {
+      "id": "bima-sugam",
+      "term": "Bima Sugam",
+      "full": null,
+      "nameNote": null,
+      "meaning": "One online marketplace where people can compare, buy and manage policies of all insurance companies.",
+      "example": null,
+      "topic": "markets-regulators",
+      "heading": "6-insurance",
+      "match": [
+        "Bima Sugam"
+      ],
+      "src": "https://www.aninews.in/news/business/bima-sugam-launches-motor-insurance-renewals-for-cars-and-two-wheelers-rollovers-with-10-general-insurers20261231145902/"
     }
   ]
 }

@@ -789,6 +789,22 @@
       "src": "https://newsonair.gov.in/pm-modi-inaugurates-alluri-sitarama-raju-international-airport-in-andhra-pradesh/",
       "tag": "firsts",
       "level": "extra"
+    },
+    {
+      "id": "ca-sports-sci-defence-056",
+      "q": "TRISHNA, a satellite mission to study the Earth's heat and water use, is a joint project of ISRO and the space agency of:",
+      "options": [
+        "France",
+        "Japan",
+        "USA",
+        "Israel",
+        "Russia"
+      ],
+      "answer": 0,
+      "explain": "TRISHNA is by ISRO and CNES of France. NISAR was with NASA (USA) and LUPEX/Chandrayaan-5 is with JAXA (Japan).",
+      "src": "https://www.careerpower.in/news/ga-questions-asked-in-ibps-po-2026-mains-exam/",
+      "tag": "space",
+      "level": "core"
     }
   ],
   "sources": [

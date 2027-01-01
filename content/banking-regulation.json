@@ -2,7 +2,7 @@
   "id": "banking-regulation",
   "title": "Banking Structure & Regulation",
   "group": "RBI & Banking",
-  "asOf": "2026-12-29",
+  "asOf": "2027-01-01",
   "blurb": "The rules of Indian banking: bank types and counts, licensing, Basel III, NPAs/ECL, PCA, PSL, deposit insurance, customer protection, NBFCs, recovery laws and 2025-26 legal changes. These exact limits are the most-asked RBI-paper facts.",
   "keyPoints": [
     "**124 commercial banks** (Mar 2026): **12 PSBs**, 21 private, **44 foreign**, **28 RRBs**, 11 SFBs, **6 Payments Banks** (5 after Paytm PB's exit), 2 LABs.",
@@ -20,9 +20,10 @@
     "**KYC updation:** high risk **2 years**, medium **8**, low **10**; **CKYCR** run by **CERSAI**.",
     "**NBFC SBR:** all **deposit-taking NBFCs** sit in Middle Layer or above; **17 NBFCs** named to the Upper Layer in 2026-27 (**19** with 2 retained).",
     "**Recovery:** ARC NOF **₹300 crore**; DRT minimum **₹20 lakh**; IBC default **₹1 crore**, limit **330 days**.",
-    "**Laws:** substantial interest **₹2 crore**; **4 nominees**; Bill (24 Dec 2026) lifts PSB foreign cap **20% → 49%**."
+    "**Laws:** substantial interest **₹2 crore**; **4 nominees**; Bill (24 Dec 2026) lifts PSB foreign cap **20% → 49%**.",
+    "**From 1 Jan 2027:** recovery calls only **8 AM-7 PM**; **full refund** for mis-selling; fraud reported in **5 days**; SMS above **₹500**; KCC for **6 years**."
   ],
-  "notes": "## 1. Structure of Indian banking\n\n**Commercial banks at 31 Mar 2026: 124.**\n\n| Category | Number |\n|---|---|\n| Public sector banks (PSBs) incl. SBI | **12** |\n| Private sector banks | **21** |\n| Foreign banks | **44** |\n| Regional Rural Banks (RRBs) | **28** |\n| Small Finance Banks (SFBs) | **11** |\n| Payments Banks (PBs) | **6** (now **5**; Paytm PB licence cancelled 24 Apr 2026) |\n| Local Area Banks (LABs) | **2** |\n\n- Co-operative banks (Mar 2026): **1,440 UCBs**, **34 State Co-operative Banks** and **352 DCCBs**. DICGC insures **1,950** banks in all.\n\n### PSB mergers (how we got to 12)\n- **1 Apr 2017:** 5 associate banks and Bharatiya Mahila Bank merged into **SBI**.\n- **1 Apr 2019:** **Vijaya Bank + Dena Bank** merged into **Bank of Baroda**.\n- **1 Apr 2020 (10 banks into 4):**\n\n| Anchor bank | Merged into it |\n|---|---|\n| **Punjab National Bank** | Oriental Bank of Commerce + United Bank of India |\n| **Canara Bank** | Syndicate Bank |\n| **Union Bank of India** | Andhra Bank + Corporation Bank |\n| **Indian Bank** | Allahabad Bank |\n\n- Dec 2026: the Govt told Parliament that **no proposal for PSB merger or disinvestment** is under consideration.\n\n### Regional Rural Banks\n- **RRB Act, 1976**. Ownership: **Centre 50% : Sponsor bank 35% : State 15%**.\n- **One State, One RRB** (effective **1 May 2025**): **26 RRBs merged into 11**, so RRBs fell from **43 to 28**.\n- RRB PSL target is **75%**. **Basel III norms do not apply to RRBs.**\n\n### Urban co-operative banks (UCBs)\n- Four tiers by deposits: **Tier 1 up to ₹100 crore; Tier 2 ₹100-1,000 crore; Tier 3 ₹1,000-10,000 crore; Tier 4 above ₹10,000 crore**.\n- UCB licensing has resumed: final guidelines came on **30 Nov 2026**, ending a freeze in place since **2004**. Applicants: credit co-operative societies with **10+ years**, deposits **at least ₹10,000 crore**, net worth **₹300 crore** (details: see RBI in news).\n\n## 2. Licensing norms\n\n| Licence | Entry norm | Other conditions |\n|---|---|---|\n| **Universal bank** (on tap) | Capital / net worth **₹1,000 crore** | Promoters **40% for 5 years**, down to **26% within 15 years**; **list within 6 years**; 25% branches in unbanked rural centres |\n| **Small Finance Bank** (on tap, 2025) | Net worth **₹300 crore** (UCBs converting: ₹150 crore) | Same promoter rule; **list within 8 years**; **50% of loans up to ₹25 lakh**; PSL **60%** |\n| **Payments Bank** | Max balance **₹2 lakh per customer** | **Cannot lend** |\n\n- **Paytm Payments Bank exit:** licence cancelled **24 Apr 2026** (s.22(4), BR Act); removed from the RBI Act's **Second Schedule** by notification dated **31 Jul 2026** (Gazette 7 Sep 2026), announced in RBI's press release of **7 Oct 2026**.\n\n- **SFB to universal bank (amended 3 Dec 2026):** **5 years** of satisfactory track record; net profit in the last 2 years; **GNPA up to 3% and NNPA up to 1%**; **net worth at least ₹1,000 crore**; **average total assets at least ₹50,000 crore**; shares **listed**.\n- **AU Small Finance Bank** was the first SFB to get in-principle approval to become a universal bank (**7 Aug 2025**).\n- **Fino Payments Bank** was the first PB to get in-principle approval to become an SFB (**5 Dec 2025**).\n\n## 3. Basel III capital and liquidity\n\n| Ratio | India (Basel global) |\n|---|---|\n| CET1 | **5.5%** (4.5%) |\n| Tier 1 capital | **7%** (6%) |\n| Total capital (CRAR) | **9%** (8%) |\n| Capital Conservation Buffer (CCB) | **2.5%** |\n| CRAR + CCB | **11.5%** (10.5%) |\n| Leverage ratio | **4% D-SIBs, 3.5% others** (3%) |\n| LCR and NSFR | **100%** each |\n\n- **Countercyclical Capital Buffer (CCyB):** 0-2.5% of risk-weighted assets; main indicator is the **credit-to-GDP gap**. On **18 May 2026** RBI said it is **not necessary to activate** it; it has never been activated.\n\n### D-SIBs (Domestic Systemically Important Banks)\nList of **23 Nov 2026** (framework of 2014):\n\n| Bank | Bucket | Additional CET1 |\n|---|---|---|\n| **SBI** | **4** | **0.80%** |\n| **HDFC Bank** | **2** | **0.40%** |\n| **ICICI Bank** | **1** | **0.20%** |\n\n## 4. Asset quality: NPA, SMA, ECL, PCA\n- **NPA:** interest or instalment overdue **more than 90 days**. Farm loans: **2 crop seasons** (short-duration crops) or **1 crop season** (long-duration crops).\n- **Special Mention Accounts:** **SMA-0** up to 30 days overdue; **SMA-1** 31-60 days; **SMA-2** 61-90 days.\n- Provisions: standard assets 0.25-1% (**commercial real estate 1%**); **substandard 15%** (unsecured **25%**); loss **100%**.\n\n### Expected Credit Loss (ECL)\n- Final directions **27 Apr 2026**, **effective 1 Apr 2027** for commercial banks (not SFBs, PBs, LABs or RRBs).\n- **Stage 1:** 12-month ECL. **Stages 2 and 3:** lifetime ECL. The **90-day NPA definition is kept**.\n- The one-time capital hit can be spread up to **FY2030-31**.\n\n### Prompt Corrective Action (PCA)\n- Revised framework effective **1 Jan 2022** (re-issued 31 Jul 2026, same thresholds); not for SFBs, PBs, LABs and RRBs.\n- Parameters: **capital (CRAR / CET1), asset quality (Net NPA), leverage (Tier 1 leverage ratio)**.\n- **Net NPA thresholds: 6% to below 9% = Threshold 1; 9% to below 12% = Threshold 2; 12% or more = Threshold 3.**\n\n## 5. Priority Sector Lending (PSL)\n\n| Target (% of ANBC) | Domestic SCBs | RRBs | SFBs | UCBs |\n|---|---|---|---|---|\n| **Total** | **40%** | **75%** | **60%** | **60%** |\n| Agriculture | **18%** | 18% | 18% | - |\n| Micro enterprises | **7.5%** | 7.5% | 7.5% | 7.5% |\n| Weaker sections | **12%** | 15% | 12% | 12% |\n\n- Within agriculture: **small and marginal farmers 10%**, non-corporate farmers 14%.\n- SFB total cut from 75% to **60%** (Jun 2025).\n- Education loans up to **₹25 lakh** qualify.\n- Collateral-free MSE loans: limit raised from ₹10 lakh to **₹20 lakh** (from 1 Apr 2026).\n\n### PSL Certificates (PSLCs)\n- Four kinds: **Agriculture, SF/MF, Micro Enterprises, General**.\n- Traded on RBI's **e-Kuber** portal; lot **₹25 lakh**; all expire on **31 March**.\n- Only the PSL achievement is sold: **no transfer of credit risk or loans**.\n\n## 6. Deposit insurance (DICGC)\n- **DICGC Act, 1961**; wholly owned RBI subsidiary.\n- Cover: **₹5 lakh per depositor per bank** (since 4 Feb 2020). The **premium is paid by the bank**, not the depositor.\n- Covers commercial banks (incl. RRBs) and co-operative banks, but **not PACS**, government deposits, inter-bank deposits or deposits received outside India.\n- **Section 18A:** depositors of a bank under restrictions are paid within **90 days**.\n- **Risk-Based Premium** from **1 Apr 2026**, replacing the flat **12 paise per ₹100**. **LABs, Payments Banks** and UCBs under SAF/PCA keep paying the card rate.\n\n## 7. Customer protection\n- **Reserve Bank - Integrated Ombudsman Scheme (RB-IOS), 2026**, effective **1 Jul 2026**: **no limit on the disputed amount**; compensation up to **₹30 lakh** for consequential loss (was ₹20 lakh) and up to **₹3 lakh** for harassment and expenses. Covers banks, NBFCs, non-bank PPI issuers and credit information companies.\n- Small-value digital fraud relief from **1 Jan 2027**: **85% of net loss or ₹25,000** (lower), once in a lifetime, for losses up to ₹50,000.\n\n## 8. KYC / AML\n- Law: **PMLA, 2002**. Periodic KYC updation: **high risk every 2 years, medium 8 years, low 10 years**.\n- **Central KYC Records Registry (CKYCR)** is run by **CERSAI**; each customer gets a **14-digit KYC Identifier Number (KIN)**.\n- FI-Index: see Reports & indices. PMJDY: see Budget & schemes.\n\n## 9. NBFCs: Scale-Based Regulation (SBR)\n\n| Layer | Who |\n|---|---|\n| **Base** | Non-deposit NBFCs with assets **below ₹1,000 crore**; NBFC-P2P, NBFC-AA, NOFHCs |\n| **Middle** | **All deposit-taking NBFCs** (any size); non-deposit NBFCs of **₹1,000 crore or more**; HFCs, CICs |\n| **Upper** | Assets of **₹1 lakh crore or more** (new test from 24 Jun 2026; Govt-owned NBFCs now included); **CET1 at least 9%** |\n| **Top** | Ideally **empty** |\n\n- **Upper Layer list 2026-27 (6 Aug 2026): 17 NBFCs identified** (new: REC, PFC, IRFC, HUDCO). PNB Housing Finance and Sammaan Capital stay in under the 5-year rule, so **19** are in the layer.\n\n## 10. Recovery and insolvency\n- **SARFAESI Act, 2002:** secured lenders enforce security **without court**; not for loans of **₹1 lakh or less**.\n- **Asset Reconstruction Companies (ARCs):** minimum **Net Owned Fund ₹300 crore** (from 31 Mar 2026); **₹1,000 crore** to act as resolution applicant under IBC.\n- **Debts Recovery Tribunals (DRTs):** minimum claim **₹20 lakh** (from ₹10 lakh, Sep 2018); appeals go to DRAT.\n- **IBC, 2016:** minimum default **₹1 crore** (since 24 Mar 2020); insolvency resolution **180 + 90 days**, outer limit **330 days** incl. litigation; **NCLT** for companies; regulator **IBBI**.\n- **IBC (Amendment) Act, 2026** (assent **6 Apr 2026**): most provisions in force from **26 May 2026**. Not yet in force (Dec 2026): the new **Creditor-Initiated Insolvency Resolution Process (CIIRP)** and the frameworks for **group** and **cross-border insolvency**.\n\n## 11. Banking laws\n### Banking Laws (Amendment) Act, 2025\n- **\"Substantial interest\"** raised from **₹5 lakh to ₹2 crore** (from 1 Aug 2025).\n- Co-operative bank directors' tenure **8 → 10 years** (from 1 Aug 2025).\n- **Up to 4 nominees** per deposit account, simultaneous or successive; lockers only successive (from **1 Nov 2025**).\n\n### Banking Corporate Governance Reforms Bill, 2026\n- Introduced in Lok Sabha on **24 Dec 2026**; sent to the **Standing Committee on Finance**.\n- Raises the **foreign investment cap in PSBs (incl. SBI) from 20% to 49%**; the Govt keeps at least **51%**.\n- Compare private banks: foreign investment up to **74%**; voting cap **26%**; buying **5% or more** needs prior RBI approval (**Section 12B, BR Act**).\n\nBank health numbers (Trend & Progress 2025-26): see Reports & indices.\n",
+  "notes": "## 1. Structure of Indian banking\n\n**Commercial banks at 31 Mar 2026: 124.**\n\n| Category | Number |\n|---|---|\n| Public sector banks (PSBs) incl. SBI | **12** |\n| Private sector banks | **21** |\n| Foreign banks | **44** |\n| Regional Rural Banks (RRBs) | **28** |\n| Small Finance Banks (SFBs) | **11** |\n| Payments Banks (PBs) | **6** (now **5**; Paytm PB licence cancelled 24 Apr 2026) |\n| Local Area Banks (LABs) | **2** |\n\n- Co-operative banks (Mar 2026): **1,440 UCBs**, **34 State Co-operative Banks** and **352 DCCBs**. DICGC insures **1,950** banks in all.\n\n### PSB mergers (how we got to 12)\n- **1 Apr 2017:** 5 associate banks and Bharatiya Mahila Bank merged into **SBI**.\n- **1 Apr 2019:** **Vijaya Bank + Dena Bank** merged into **Bank of Baroda**.\n- **1 Apr 2020 (10 banks into 4):**\n\n| Anchor bank | Merged into it |\n|---|---|\n| **Punjab National Bank** | Oriental Bank of Commerce + United Bank of India |\n| **Canara Bank** | Syndicate Bank |\n| **Union Bank of India** | Andhra Bank + Corporation Bank |\n| **Indian Bank** | Allahabad Bank |\n\n- Dec 2026: the Govt told Parliament that **no proposal for PSB merger or disinvestment** is under consideration.\n\n### Regional Rural Banks\n- **RRB Act, 1976**. Ownership: **Centre 50% : Sponsor bank 35% : State 15%**.\n- **One State, One RRB** (effective **1 May 2025**): **26 RRBs merged into 11**, so RRBs fell from **43 to 28**.\n- RRB PSL target is **75%**. **Basel III norms do not apply to RRBs.**\n\n### Urban co-operative banks (UCBs)\n- Four tiers by deposits: **Tier 1 up to ₹100 crore; Tier 2 ₹100-1,000 crore; Tier 3 ₹1,000-10,000 crore; Tier 4 above ₹10,000 crore**.\n- UCB licensing has resumed: final guidelines came on **30 Nov 2026**, ending a freeze in place since **2004**. Applicants: credit co-operative societies with **10+ years**, deposits **at least ₹10,000 crore**, net worth **₹300 crore** (details: see RBI in news).\n\n## 2. Licensing norms\n\n| Licence | Entry norm | Other conditions |\n|---|---|---|\n| **Universal bank** (on tap) | Capital / net worth **₹1,000 crore** | Promoters **40% for 5 years**, down to **26% within 15 years**; **list within 6 years**; 25% branches in unbanked rural centres |\n| **Small Finance Bank** (on tap, 2025) | Net worth **₹300 crore** (UCBs converting: ₹150 crore) | Same promoter rule; **list within 8 years**; **50% of loans up to ₹25 lakh**; PSL **60%** |\n| **Payments Bank** | Max balance **₹2 lakh per customer** | **Cannot lend** |\n\n- **Paytm Payments Bank exit:** licence cancelled **24 Apr 2026** (s.22(4), BR Act); removed from the RBI Act's **Second Schedule** by notification dated **31 Jul 2026** (Gazette 7 Sep 2026), announced in RBI's press release of **7 Oct 2026**.\n\n- **SFB to universal bank (amended 3 Dec 2026):** **5 years** of satisfactory track record; net profit in the last 2 years; **GNPA up to 3% and NNPA up to 1%**; **net worth at least ₹1,000 crore**; **average total assets at least ₹50,000 crore**; shares **listed**.\n- **AU Small Finance Bank** was the first SFB to get in-principle approval to become a universal bank (**7 Aug 2025**).\n- **Fino Payments Bank** was the first PB to get in-principle approval to become an SFB (**5 Dec 2025**).\n\n## 3. Basel III capital and liquidity\n\n| Ratio | India (Basel global) |\n|---|---|\n| CET1 | **5.5%** (4.5%) |\n| Tier 1 capital | **7%** (6%) |\n| Total capital (CRAR) | **9%** (8%) |\n| Capital Conservation Buffer (CCB) | **2.5%** |\n| CRAR + CCB | **11.5%** (10.5%) |\n| Leverage ratio | **4% D-SIBs, 3.5% others** (3%) |\n| LCR and NSFR | **100%** each |\n\n- **Countercyclical Capital Buffer (CCyB):** 0-2.5% of risk-weighted assets; main indicator is the **credit-to-GDP gap**. On **18 May 2026** RBI said it is **not necessary to activate** it; it has never been activated.\n\n### D-SIBs (Domestic Systemically Important Banks)\nList of **23 Nov 2026** (framework of 2014):\n\n| Bank | Bucket | Additional CET1 |\n|---|---|---|\n| **SBI** | **4** | **0.80%** |\n| **HDFC Bank** | **2** | **0.40%** |\n| **ICICI Bank** | **1** | **0.20%** |\n\n## 4. Asset quality: NPA, SMA, ECL, PCA\n- **NPA:** interest or instalment overdue **more than 90 days**. Farm loans: **2 crop seasons** (short-duration crops) or **1 crop season** (long-duration crops).\n- **Special Mention Accounts:** **SMA-0** up to 30 days overdue; **SMA-1** 31-60 days; **SMA-2** 61-90 days.\n- Provisions: standard assets 0.25-1% (**commercial real estate 1%**); **substandard 15%** (unsecured **25%**); loss **100%**.\n\n### Expected Credit Loss (ECL)\n- Final directions **27 Apr 2026**, **effective 1 Apr 2027** for commercial banks (not SFBs, PBs, LABs or RRBs).\n- **Stage 1:** 12-month ECL. **Stages 2 and 3:** lifetime ECL. The **90-day NPA definition is kept**.\n- The one-time capital hit can be spread up to **FY2030-31**.\n\n### Prompt Corrective Action (PCA)\n- Revised framework effective **1 Jan 2022** (re-issued 31 Jul 2026, same thresholds); not for SFBs, PBs, LABs and RRBs.\n- Parameters: **capital (CRAR / CET1), asset quality (Net NPA), leverage (Tier 1 leverage ratio)**.\n- **Net NPA thresholds: 6% to below 9% = Threshold 1; 9% to below 12% = Threshold 2; 12% or more = Threshold 3.**\n\n## 5. Priority Sector Lending (PSL)\n\n| Target (% of ANBC) | Domestic SCBs | RRBs | SFBs | UCBs |\n|---|---|---|---|---|\n| **Total** | **40%** | **75%** | **60%** | **60%** |\n| Agriculture | **18%** | 18% | 18% | - |\n| Micro enterprises | **7.5%** | 7.5% | 7.5% | 7.5% |\n| Weaker sections | **12%** | 15% | 12% | 12% |\n\n- Within agriculture: **small and marginal farmers 10%**, non-corporate farmers 14%.\n- SFB total cut from 75% to **60%** (Jun 2025).\n- Education loans up to **₹25 lakh** qualify.\n- Collateral-free MSE loans: limit raised from ₹10 lakh to **₹20 lakh** (from 1 Apr 2026).\n\n### PSL Certificates (PSLCs)\n- Four kinds: **Agriculture, SF/MF, Micro Enterprises, General**.\n- Traded on RBI's **e-Kuber** portal; lot **₹25 lakh**; all expire on **31 March**.\n- Only the PSL achievement is sold: **no transfer of credit risk or loans**.\n\n## 6. Deposit insurance (DICGC)\n- **DICGC Act, 1961**; wholly owned RBI subsidiary.\n- Cover: **₹5 lakh per depositor per bank** (since 4 Feb 2020). The **premium is paid by the bank**, not the depositor.\n- Covers commercial banks (incl. RRBs) and co-operative banks, but **not PACS**, government deposits, inter-bank deposits or deposits received outside India.\n- **Section 18A:** depositors of a bank under restrictions are paid within **90 days**.\n- **Risk-Based Premium** from **1 Apr 2026**, replacing the flat **12 paise per ₹100**. **LABs, Payments Banks** and UCBs under SAF/PCA keep paying the card rate.\n\n## 7. Customer protection\n- **Reserve Bank - Integrated Ombudsman Scheme (RB-IOS), 2026**, effective **1 Jul 2026**: **no limit on the disputed amount**; compensation up to **₹30 lakh** for consequential loss (was ₹20 lakh) and up to **₹3 lakh** for harassment and expenses. Covers banks, NBFCs, non-bank PPI issuers and credit information companies.\n\n**New customer rules from 1 Jan 2027**\n| Rule | What it says |\n|---|---|\n| **Loan recovery** | Calls and visits only **8 AM to 7 PM**; unless the borrower asks for another time; calls are **recorded**; the lender must name the agency at least **one day** before the first visit; new agents need an **IIBF** certificate first |\n| **Phone lock** | Only if that lender financed the device and the loan agreement allows it; some limits after **30 days** overdue, full lock only after **60 days**; incoming calls, SMS and SOS never blocked |\n| **Mis-selling** | Selling without clear consent or with wrong information: bank must **refund the full amount** and pay for the loss. Forced bundling and **dark patterns** banned |\n| **Fraud** | Report within **5 calendar days** to the bank and the cybercrime system (**1930**). Small-value relief: **85% of net loss or ₹25,000** (lower), once in a lifetime, for losses up to ₹50,000, even if the customer was careless. For frauds within **one year** of the start |\n| **SMS alert** | Compulsory for electronic transactions **above ₹500** |\n| **Kisan Credit Card** | Tenure **6 years** (new); no collateral up to **₹2 lakh** (as before) |\n\n## 8. KYC / AML\n- Law: **PMLA, 2002**. Periodic KYC updation: **high risk every 2 years, medium 8 years, low 10 years**.\n- **Central KYC Records Registry (CKYCR)** is run by **CERSAI**; each customer gets a **14-digit KYC Identifier Number (KIN)**.\n- FI-Index: see Reports & indices. PMJDY: see Budget & schemes.\n\n## 9. NBFCs: Scale-Based Regulation (SBR)\n\n| Layer | Who |\n|---|---|\n| **Base** | Non-deposit NBFCs with assets **below ₹1,000 crore**; NBFC-P2P, NBFC-AA, NOFHCs |\n| **Middle** | **All deposit-taking NBFCs** (any size); non-deposit NBFCs of **₹1,000 crore or more**; HFCs, CICs |\n| **Upper** | Assets of **₹1 lakh crore or more** (new test from 24 Jun 2026; Govt-owned NBFCs now included); **CET1 at least 9%** |\n| **Top** | Ideally **empty** |\n\n- **Upper Layer list 2026-27 (6 Aug 2026): 17 NBFCs identified** (new: REC, PFC, IRFC, HUDCO). PNB Housing Finance and Sammaan Capital stay in under the 5-year rule, so **19** are in the layer.\n\n## 10. Recovery and insolvency\n- **SARFAESI Act, 2002:** secured lenders enforce security **without court**; not for loans of **₹1 lakh or less**.\n- **Asset Reconstruction Companies (ARCs):** minimum **Net Owned Fund ₹300 crore** (from 31 Mar 2026); **₹1,000 crore** to act as resolution applicant under IBC.\n- **Debts Recovery Tribunals (DRTs):** minimum claim **₹20 lakh** (from ₹10 lakh, Sep 2018); appeals go to DRAT.\n- **IBC, 2016:** minimum default **₹1 crore** (since 24 Mar 2020); insolvency resolution **180 + 90 days**, outer limit **330 days** incl. litigation; **NCLT** for companies; regulator **IBBI**.\n- **IBC (Amendment) Act, 2026** (assent **6 Apr 2026**): most provisions in force from **26 May 2026**. Not yet in force (Dec 2026): the new **Creditor-Initiated Insolvency Resolution Process (CIIRP)** and the frameworks for **group** and **cross-border insolvency**.\n\n## 11. Banking laws\n- **Bankers' Books Evidence Act, 2026** (in force **1 Oct 2026**) replaced the **1891** Act: bank records, digital ones too, can be used as proof in court.\n### Banking Laws (Amendment) Act, 2025\n- **\"Substantial interest\"** raised from **₹5 lakh to ₹2 crore** (from 1 Aug 2025).\n- Co-operative bank directors' tenure **8 → 10 years** (from 1 Aug 2025).\n- **Up to 4 nominees** per deposit account, simultaneous or successive; lockers only successive (from **1 Nov 2025**).\n\n### Banking Corporate Governance Reforms Bill, 2026\n- Introduced in Lok Sabha on **24 Dec 2026**; sent to the **Standing Committee on Finance**.\n- Raises the **foreign investment cap in PSBs (incl. SBI) from 20% to 49%**; the Govt keeps at least **51%**.\n- Compare private banks: foreign investment up to **74%**; voting cap **26%**; buying **5% or more** needs prior RBI approval (**Section 12B, BR Act**).\n\nBank health numbers (Trend & Progress 2025-26): see Reports & indices.\n",
   "mcqs": [
     {
       "id": "banking-regulation-001",
@@ -800,6 +801,103 @@
       "src": "https://www.businesstoday.in/industry/banks/story/fm-introduces-banking-corporate-governance-reforms-bill-in-lok-sabha-referred-to-standing-committee-575611-2026-12-24",
       "tag": "laws",
       "level": "core"
+    },
+    {
+      "id": "banking-regulation-056",
+      "q": "Under RBI's recovery directions in force from 1 January 2027, lenders and their agents may call or visit a borrower only between:",
+      "options": [
+        "7 AM and 9 PM",
+        "9 AM and 6 PM",
+        "8 AM and 7 PM",
+        "10 AM and 5 PM",
+        "8 AM and 9 PM"
+      ],
+      "answer": 2,
+      "explain": "Contact is allowed only from 8 AM to 7 PM, unless the borrower asks for another time. Recovery calls must be recorded.",
+      "src": "https://www.timesindian.com/business/rbi-loan-recovery-rules-from-january-1-2027-8-am-to-7-pm-call-window",
+      "tag": "customer protection",
+      "level": "core",
+      "often": true
+    },
+    {
+      "id": "banking-regulation-057",
+      "q": "Consider the following about RBI's recovery rules from 1 January 2027:\nI. A lender can lock a phone only if it financed that phone.\nII. A full lock is allowed only after the loan is 60 days overdue.\nIII. Incoming calls can be blocked during a full lock.\nWhich is/are correct?",
+      "options": [
+        "I only",
+        "II only",
+        "I and III only",
+        "I and II only",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explain": "I and II are correct. III is wrong: incoming calls, SMS and emergency SOS can never be blocked.",
+      "src": "https://www.business-standard.com/finance/news/rbi-extends-recovery-norms-deadline-eases-certification-timeline-126080602037_1.html",
+      "tag": "customer protection",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-058",
+      "q": "If mis-selling by a bank is established under RBI's rules effective 1 January 2027, the bank must:",
+      "options": [
+        "Refund the full amount paid and compensate the loss",
+        "Refund 50% of the amount paid",
+        "Offer another product of equal value",
+        "Refund only its commission",
+        "Pay a fixed ₹25,000"
+      ],
+      "answer": 0,
+      "explain": "The bank refunds the entire amount and compensates any loss. ₹25,000 is the cap of the separate small-value fraud relief.",
+      "src": "https://www.business-standard.com/industry/banking/rbi-tightens-norms-on-compulsory-bundling-of-third-party-products-126061501221_1.html",
+      "tag": "customer protection",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-059",
+      "q": "From 1 January 2027, banks must send an SMS alert for every electronic transaction above:",
+      "options": [
+        "₹100",
+        "₹1,000",
+        "₹2,000",
+        "₹5,000",
+        "₹500"
+      ],
+      "answer": 4,
+      "explain": "SMS is compulsory above ₹500. For ₹500 or less it depends on the bank's policy.",
+      "src": "https://openthemagazine.com/business/explained-new-year-2027-rbi-changes-upi-alerts-from-january-1-can-cyber-fraud-victims-now-get-25000-back",
+      "tag": "customer protection",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-060",
+      "q": "Under RBI's revised Kisan Credit Card directions, effective 1 January 2027, the tenure of the KCC facility is:",
+      "options": [
+        "3 years",
+        "6 years",
+        "5 years",
+        "7 years",
+        "10 years"
+      ],
+      "answer": 1,
+      "explain": "Tenure rises from 5 to 6 years. Farm loans up to ₹2 lakh per borrower need no collateral.",
+      "src": "https://c4scourses.in/banking-finance/rbi-defers-revised-kisan-credit-card-kcc-directions-implementation-to-1-january-2027/",
+      "tag": "KCC",
+      "level": "core"
+    },
+    {
+      "id": "banking-regulation-061",
+      "q": "The Bankers' Books Evidence Act, 2026, in force from 1 October 2026, replaced an Act of which year?",
+      "options": [
+        "1881",
+        "1934",
+        "1949",
+        "1891",
+        "1872"
+      ],
+      "answer": 3,
+      "explain": "It replaced the Bankers' Books Evidence Act, 1891 and covers digital bank records too. 1881 is the Negotiable Instruments Act.",
+      "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2317151&reg=48&lang=2",
+      "tag": "banking laws",
+      "level": "extra"
     }
   ],
   "sources": [
@@ -926,6 +1024,14 @@
     {
       "title": "RBI: PCA in Supervisory Directions 2026 (31 Jul 2026)",
       "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13637"
+    },
+    {
+      "title": "Business Standard: RBI recovery directions from 1 Jan 2027",
+      "url": "https://www.business-standard.com/finance/news/rbi-extends-recovery-norms-deadline-eases-certification-timeline-126080602037_1.html"
+    },
+    {
+      "title": "Business Standard: RBI rules against mis-selling (Jun 2026)",
+      "url": "https://www.business-standard.com/industry/banking/rbi-tightens-norms-on-compulsory-bundling-of-third-party-products-126061501221_1.html"
     }
   ]
 }

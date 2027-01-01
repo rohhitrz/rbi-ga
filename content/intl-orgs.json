@@ -793,6 +793,38 @@
       "src": "https://english.himalayapost.com/archives/323",
       "tag": "Bilateral",
       "level": "extra"
+    },
+    {
+      "id": "intl-orgs-051",
+      "q": "Which member of the World Bank Group lends mainly to the private sector?",
+      "options": [
+        "IDA",
+        "IBRD",
+        "MIGA",
+        "ICSID",
+        "IFC"
+      ],
+      "answer": 4,
+      "explain": "The International Finance Corporation (IFC) supports private companies. IDA helps the poorest countries, MIGA gives guarantees and ICSID settles investment disputes.",
+      "src": "https://www.bankersadda.com/ga-questions-asked-in-sbi-clerk-mains-exam-2026/",
+      "tag": "World Bank",
+      "level": "core"
+    },
+    {
+      "id": "intl-orgs-052",
+      "q": "Where is the SAARC Development Fund headquartered?",
+      "options": [
+        "Kathmandu",
+        "Thimphu",
+        "Dhaka",
+        "Colombo",
+        "New Delhi"
+      ],
+      "answer": 1,
+      "explain": "The fund is in Thimphu, Bhutan. The SAARC Secretariat is in Kathmandu, Nepal.",
+      "src": "https://www.bankersadda.com/ga-questions-asked-in-sbi-clerk-mains-exam-2026/",
+      "tag": "SAARC",
+      "level": "extra"
     }
   ],
   "sources": [
