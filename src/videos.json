@@ -84,6 +84,13 @@
     "secs": 208
   },
   {
+    "id": "br-4",
+    "for": "banking-regulation",
+    "title": "1 January se aapke naye haq",
+    "sub": "Loan wasooli, galat bikri aur online thagi: 2027 ke naye RBI rule",
+    "secs": 214
+  },
+  {
     "id": "pay-1",
     "for": "payments",
     "title": "Ek chai aur UPI ka safar",
@@ -362,5 +369,12 @@
     "title": "Sawaal: section aur limit",
     "sub": "CRR, SLR, MPC, CET1 aur LRS ke number",
     "secs": 193
+  },
+  {
+    "id": "ma-11",
+    "for": "asked",
+    "title": "Sawaal: naye saal ki taaza khabar",
+    "sub": "30 December se 1 January tak jo badla",
+    "secs": 223
   }
 ]
