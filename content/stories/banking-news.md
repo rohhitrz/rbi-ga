@@ -26,7 +26,7 @@ Ab 2026 dekhiye. 30 November tak bankon ke loan saal bhar mein **20.3%** badh ch
 :::
 
 :::ask Loan aage aur deposit peeche. Bank ko do alag cheezon ki kami kaise pad sakti hai?
-Ek, dene ke liye paisa, kyunki deposit utni tezi se nahi aa rahe. Do, gadda, kyunki loan badhne ke saath capital bhi badhna chahiye. Byaaj badhakar deposit mil jaate hain, par capital sirf maalik la sakta hai ya bank ka apna munafa.
+Ek, dene ke liye paisa, kyunki deposit utni tezi se nahi aa rahe. Do, gadda, kyunki loan badhne ke saath capital bhi badhna chahiye. Byaaj badhakar deposit mil jaate hain, par sabse pakka capital sirf maalik la sakta hai ya bank ka apna munafa.
 :::
 
 Isi doosri kami se naye maalik ki baat uthti hai. Aur videshi bank aana kyun chahte hain? Jahan loan itni tezi se badh raha ho, wahan dukaan kholna sab chahte hain.
@@ -55,7 +55,7 @@ Bombay High Court ne unki baat maani, aur **October 2026 mein Supreme Court** ne
 - 30 December 2026 | Board ki haan: SMBC kam se kam 62% tak
 :::
 
-Ab 30 December wali khabar poori samajh aati hai. **SMBC** (Japan ka Sumitomo Mitsui Banking Corporation) ke paas pehle se **24.99%** hai. Naye paise aur apni India wali branches milakar woh **kam se kam 62%** par pahunchega. Par yeh abhi plan hai. Shareholders aur regulators ki manzoori baaki hai.
+Ab 30 December wali khabar poori samajh aati hai. **SMBC** (Japan ka Sumitomo Mitsui Banking Corporation) ke paas pehle se lagbhag **24.9%** hai. Naye paise aur apni India wali branches milakar woh **kam se kam 62%** par pahunchega. Par yeh abhi plan hai. Shareholders aur regulators ki manzoori baaki hai.
 
 ## Dubai wala sauda ho chuka hai
 
@@ -85,7 +85,7 @@ Ghar ke andar bhi ek halchal hai. RBI ne **Kotak Mahindra Bank** ko **IndusInd B
 |---|---|---|
 | Emirates NBD (Dubai) | RBL Bank, 60% | Poora, June 2026 |
 | MUFG (Japan) | Shriram Finance, 20% | Poora, April 2026 |
-| SMBC (Japan) | Yes Bank, 24.99% se 62% | Manzoori baaki |
+| SMBC (Japan) | Yes Bank, 24.9% se kam se kam 62% | Manzoori baaki |
 | Fairfax (Canada) | IDBI Bank, 60.72% | RBI ki haan baaki |
 | Kotak Mahindra Bank | IndusInd Bank, 9.99% tak | Sirf ijaazat |
 
@@ -116,7 +116,7 @@ Toh agli baar khabar aaye ki kisi bank ne hissa becha, do cheezein poochhiye. Pa
 
 :::exam
 - **Emirates NBD**: RBL Bank ka **60%** (poora, 18 June 2026)
-- **MUFG**: Shriram Finance **20%**; **SMBC**: Yes Bank **24.99%**, plan **kam se kam 62%**
+- **MUFG**: Shriram Finance **20%**; **SMBC**: Yes Bank lagbhag **24.9%**, plan **kam se kam 62%**
 - **Fairfax**: IDBI Bank **60.72%**, **₹81** ka share, RBI ki manzoori baaki
 - **AT-1**: Yes Bank ka **₹8,415 crore** ka write-down Supreme Court ne bhi galat maana
 - **Anup Bagchi** HDFC Bank, **Anup Kumar Saha** Kotak; **C.S. Setty** SBI aur IBA

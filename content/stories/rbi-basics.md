@@ -105,7 +105,7 @@ File ke aakhir mein ek purana khaata tha, jise das saal se kisi ne chhua nahi. S
 - = | 10 saal tak koi na poochhe, toh deposit yahan aata hai, **BR Act Section 26A**. Paisa dooba nahi, mausi ya unke bachche baad mein bhi maang sakte hain.
 :::
 
-Par bachchon ko pata kaise chale ki kis bank mein dhoondhna hai? Iske liye RBI ne **UDGAM** portal banaya, jahan bahut saare bankon ka lawaris deposit ek jagah khoja ja sakta hai.
+Par bachchon ko pata kaise chale ki kis bank mein dhoondhna hai? Iske liye RBI ne **UDGAM** portal banaya, jahan bahut saare bankon ka lawaris deposit ek jagah khoja ja sakta hai. 1 January 2027 ko iska naya roop **UDGAM 2.0** aaya, abhi **40 bankon** ke saath.
 
 Kitaabein band karte hue Verma ji ne teen number aur likhwaye. RBI Act **45ZB** se Monetary Policy Committee banti hai, jo byaaj ki dar tay karti hai. BR Act **36ACA** se RBI kisi bank ka poora board hata sakta hai. Teesra tha RBI Act **47**. Uske aage unhone kuch nahi likhwaya, bas bole, "Yeh shaam ke liye."
 
@@ -129,7 +129,7 @@ Usi deewar par do naam aur the:
 
 | Naam | Kya hai |
 |---|---|
-| **PRAVAAH** | RBI se licence ya manzoori maangne ka online portal (28 May 2024) |
+| **PRAVAAH** | RBI se licence ya manzoori maangne ka online portal (28 May 2024). 1 January 2027 se reports bhi isi par bhej sakte hain |
 | **FREE-AI** | Finance mein AI kaise ho, is par committee report: **7 Sutras, 26 recommendations** |
 
 :::trick PRAVAAH aur UDGAM

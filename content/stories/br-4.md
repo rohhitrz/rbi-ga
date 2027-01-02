@@ -37,7 +37,7 @@ Pehli shart, phone wahi lock kar sakta hai **jisne usi phone ke liye loan diya**
 - 30 din tak | Kuch nahi | Phone poora chalega
 :::
 
-Aur sabse zaroori shart: lock lagne ke baad bhi **aane wali call, SMS aur emergency SOS** kabhi band nahi honge. Ghar mein koi beemar pad jaaye toh kist ke chakkar mein kisi ki madad nahi rukni chahiye. Aur paisa aate hi ek ghante mein lock khulna chahiye. Der hui ya galat lock laga, toh har ghante ₹250 grahak ko.
+Aur sabse zaroori shart: lock lagne ke baad bhi **aane wali call, SMS aur emergency SOS** kabhi band nahi honge. Ghar mein koi beemar pad jaaye toh kist ke chakkar mein kisi ki madad nahi rukni chahiye. Aur paisa aate hi ek ghante mein lock khulna chahiye. Der hui ya galat lock laga, toh har ghante ₹250 grahak ko (zyada se zyada loan ki rakam jitna).
 
 :::ask Maan lijiye Ramesh ne phone naqad liya hota, aur kist kisi bank ke personal loan ki ruki hoti. Kya woh bank uska phone lock kar sakta tha?
 Nahi. Lock ka haq sirf use hai jisne usi phone ke liye paisa diya. Personal loan wale bank ko doosre raaste se wasooli karni hogi.

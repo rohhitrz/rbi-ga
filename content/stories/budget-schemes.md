@@ -132,7 +132,7 @@ Tarun Plus. ₹8 lakh wala Tarun tha, aur Tarun chukane wale ko hi ₹20 lakh ta
 
 Is ghar ka kamra pakka **PMAY-Gramin** se hua, PM Awas Yojana ka gaon wala hissa. Maidan mein **₹1.20 lakh**, pahaad aur North-East mein **₹1.30 lakh**, kyunki wahan saamaan pahunchana mehnga hai. Sheher ke liye PMAY-Urban 2.0 hai, 1 crore ghar.
 
-Usi chhat par ab solar lagana hai. **PM Surya Ghar** mein subsidy **₹78,000** tak hai aur mahine ki **300 unit** bijli free.
+Usi chhat par ab solar lagana hai. **PM Surya Ghar** mein subsidy **₹78,000** tak hai aur mahine ki **300 unit** tak bijli free.
 
 Aur Dadaji. **Ayushman Vay Vandana** 29 October 2024 se **70 aur upar** ke sab logon ke liye hai, chahe ghar ameer ho ya gareeb. Parivaar ko saal mein **₹5 lakh** tak ka ilaaj milta hai. Option mein "only for poor families" dikhe toh galat hai. Aur Ramesh ka sadak par accident ho jaaye, toh **PM RAHAT** se 7 din tak **₹1.5 lakh** ka cashless ilaaj.
 

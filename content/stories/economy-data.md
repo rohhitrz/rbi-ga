@@ -84,7 +84,7 @@ Naukri ginne mein log ek galti karte hain. Jo kaam dhoondh hi nahi raha, jaise c
 
 Woh 60 wala hissa **LFPR** hai, Labour Force Participation Rate. Sarkar ka survey **PLFS**, Periodic Labour Force Survey, November 2026 mein berozgaari **4.7%** batata hai (gaon 3.9%, sheher 6.3%) aur auraton ka LFPR **36.1%**.
 
-Salma ne ek ladke ko ek saal ke contract par rakha hai, jise fixed-term naukri kehte hain. Pehle gratuity, yaani naukri chhodne par milne wali rakam, ke liye use kai saal rukna padta. **21 November 2025** se **chaar Labour Codes** lage, jo 29 purane kaanoon ki jagah aaye, aur fixed-term wale ko gratuity **1 saal** baad hi milne lagi.
+Salma ne ek ladke ko ek saal ke contract par rakha hai, jise fixed-term naukri kehte hain. Pehle gratuity, yaani naukri chhodne par milne wali rakam, ke liye use 5 saal rukna padta. **21 November 2025** se **chaar Labour Codes** lage, jo 29 purane kaanoon ki jagah aaye, aur fixed-term wale ko gratuity **1 saal** baad hi milne lagi.
 
 ## Do ghaate, do alag jeb
 
@@ -111,7 +111,7 @@ Saamaan ka ghaata itna bada rehta hai, phir bhi July se September mein CAD GDP k
 
 Baaki kami bharne mein **FDI** kaam aata hai, yaani videshi company ka yahan business mein lagaya paisa. April se September 2026 mein sabse zyada **Singapore** se aaya.
 
-Bechna aasaan ho, iske liye desh aapas mein import par lagne wala tax kam karte hain. Isi samjhaute ko **FTA** kehte hain, Free Trade Agreement. New Zealand wala **20 October 2026** se laagu hai. India-EU wala **16 December 2026** ko **Brussels** mein sign hua, par **abhi laagu nahi**. Salma ke biscuit Auckland kam import tax par ja sakte hain, Paris abhi nahi.
+Bechna aasaan ho, iske liye desh aapas mein import par lagne wala tax kam karte hain. Isi samjhaute ko **FTA** kehte hain, Free Trade Agreement. New Zealand wala **20 October 2026** se laagu hai. India-EU wala **16 December 2026** ko **Brussels** mein sign hua, par **abhi laagu nahi**. Salma ke biscuit Auckland ab bina import tax ke ja sakte hain, Paris abhi nahi.
 
 :::time Exam se pehle yeh number badlenge
 - 7 January | 2026-27 ki GDP, First Advance Estimates

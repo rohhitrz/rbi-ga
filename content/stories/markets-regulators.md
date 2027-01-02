@@ -67,7 +67,7 @@ Aam bank kisaan ya chhoti factory ko loan dene mein ghabrata hai, kyunki rakam c
 | **NABARD** | Kheti aur gaon | 12 July 1982; **CRAFICARD** committee, chair B. Sivaraman |
 | **SIDBI** | Chhote udyog | HQ **Lucknow** |
 | **NHB** | Ghar | Ghar ka loan dene wali companies (HFC) ab **RBI** ke neeche |
-| **NaBFID** | Sadak, bijli jaise bade kaam | December 2022 se |
+| **NaBFID** | Sadak, bijli jaise bade kaam | Act 2021 ka, kaam December 2022 se |
 
 EXIM Bank (export aur import) jod dijiye toh paanch hue. RBI inhe **AIFI** kehta hai, All-India Financial Institutions. DICGC is list mein nahi aata, woh toh deposit ka beema karti hai.
 
@@ -114,7 +114,7 @@ Nikalte waqt sone ka daam kaun tay kare? Pichhle **3 business days** ke **IBJA**
 
 Meena didi ne aakhir faisla kar liya. Company jab pehli baar aam logon ko share bechti hai, use **IPO** kehte hain, Initial Public Offering. Jio Platforms ka IPO (October 2026) India ka ab tak ka sabse bada tha. Meena didi jaisi chhoti company ke liye alag manch hai, SME platform.
 
-Chhoti company mein paisa doobne ka khatra bhi zyada hota hai. Isliye wahan kam se kam ₹2 lakh lagane padte hain, taaki koi bina soche na kood jaaye. 22 December 2026 ko SEBI ki **216th Board meeting** ne ise **₹1 lakh** karna manzoor kiya. Yeh bhi ki **₹4,000 crore** se badi company seedha Main Board par hi jaaye, jahan badi companies hoti hain. Dono baatein manzoor hui hain, abhi laagu nahi.
+Chhoti company mein paisa doobne ka khatra bhi zyada hota hai. Isliye wahan kam se kam ₹2 lakh lagane padte hain, taaki koi bina soche na kood jaaye. 22 December 2026 ko SEBI ki **216th Board meeting** ne ise **₹1 lakh** karna manzoor kiya. Yeh bhi ki IPO ke baad jis company ki kul keemat (market cap) **₹4,000 crore** se zyada ho, woh seedha Main Board par hi jaaye, jahan badi companies hoti hain. Dono baatein manzoor hui hain, abhi laagu nahi.
 
 Ab kisi ne yeh share bech diye. Uska paisa kab aayega? T matlab Trade, yaani bechne ka din, aur **T+1** matlab agla working day. Intezaar lamba ho toh saamne wala mukar sakta hai, isliye yeh time ghatta gaya hai. **28 March 2024** se usi din wala **T+0** bhi shuru hua, shuru mein 25 companies ke share ke saath. Ise lena marzi ki baat hai.
 
@@ -160,7 +160,7 @@ Yeh wahi chaar umpire hain jo Meena didi ko Patna mein alag alag milte hain, aur
 :::
 
 :::recap
-- GIFT City mein bank aur share bazaar ka regulator kaun hai? | IFSCA, 27 April 2020 se. Videshi companies ko ek hi khidki mile, isliye.
+- GIFT City mein bank aur share bazaar ka regulator kaun hai? | IFSCA, jo 27 April 2020 ko bana. Videshi companies ko ek hi khidki mile, isliye.
 - 14 din ka bank se bank udhaar kya kehlata hai? | Notice money. Term money 14 din ke baad shuru hota hai.
 - CP aur CD mein farak? | CP company ka udhaar hai, CD bank ka. Dono mein kam se kam ₹5 lakh, 7 din se 1 saal.
 - SGB se jaldi nikalne par daam kaise tay hota hai? | IBJA ke 999 gold ke pichhle 3 business days ke closing price ka simple average.

@@ -103,26 +103,27 @@ Phir December mein do report aage ka khatra dekhti hain. **RAAI Guidance** (Resp
 
 Apna byaaj ka rate batate hi RBI ek aur kaagaz nikaalta hai, Statement on Developmental and Regulatory Policies. Ismein aise badlaav hote hain jo aam aadmi ke loan tak pahunchte hain.
 
-Maan lijiye Dinesh ji ka beta dukaan ke liye loan lene gaya. Bank ne chhe mahine ka statement maanga. **Account Aggregator (AA)** grahak ki haan lekar woh data ek bank se doosre tak pahuncha deta hai, courier ki tarah. Yeh khud ek **NBFC** hota hai, Non-Banking Financial Company. Dikkat yeh thi ki alag alag courier aapas mein jude nahi the, isliye **7 October** ke kaagaz mein RBI ne 31 December 2026 tak **interoperability** ka lakshya rakha, yaani sab ek doosre se baat karein.
+Maan lijiye Dinesh ji ka beta dukaan ke liye loan lene gaya. Bank ne chhe mahine ka statement maanga. **Account Aggregator (AA)** grahak ki haan lekar woh data ek bank se doosre tak pahuncha deta hai, courier ki tarah. Yeh khud ek **NBFC** hota hai, Non-Banking Financial Company. Dikkat yeh thi ki alag alag courier aapas mein jude nahi the, isliye **7 October** ke kaagaz mein RBI ne 31 December 2026 tak **interoperability** ka lakshya rakha, yaani sab ek doosre se baat karein. Exam mein yahi tareekh yaad rakhiye.
 
-Bank loan dena chahta hai, par uske paas dene ko paisa bhi chahiye. Loan tez badh rahe hain aur deposit peeche hain. Isliye **4 December** ke kaagaz mein RBI ne kaha ki bank **general-purpose bond** bech sakenge. Bond yaani niveshakon se liya udhaar, aur general-purpose yaani woh paisa kisi ek tay kaam se bandha nahi. Draft abhi aana hai. Usi din videshi niveshakon (**FPI**, Foreign Portfolio Investor) ke liye company bond mein do uljhe raaste hatakar ek **Single Access Route** bana: naye nivesh par koi upari limit nahi, aur yeh shart bhi nahi ki bond kitne saal ka bacha ho.
+Bank loan dena chahta hai, par uske paas dene ko paisa bhi chahiye. Loan tez badh rahe hain aur deposit peeche hain. Isliye **4 December** ke kaagaz mein RBI ne kaha ki bank **general-purpose bond** bech sakenge. Bond yaani niveshakon se liya udhaar, aur general-purpose yaani woh paisa kisi ek tay kaam se bandha nahi. Iska **draft** usi din aaya, final niyam abhi baaki hai. Usi din videshi niveshakon (**FPI**, Foreign Portfolio Investor) ke liye company bond mein do uljhe raaste hatakar ek **Single Access Route** bana: naye nivesh par koi upari limit nahi, aur yeh shart bhi nahi ki bond kitne saal ka bacha ho.
 
-Loan mil gaya, toh ab EMI ki baat. Bank ke naye floating ghar aur gaadi ke loan, jo repo jaise bahar ke rate se bandhe hain (EBLR), pehle se har 3 mahine mein reset hote hain. Baaki floating loan mein yeh pakka nahi tha. 12 August ka ek draft kehta hai ki ab **saare** floating loan kam se kam **har 3 mahine** mein reset hon. Repo gire aur bank chhe mahine baad rate ghataye, toh beech ka zyada byaaj grahak ki jeb se jaata hai. Kheti ke loan mein 12 mahine tak ki chhoot hai.
+Loan mil gaya, toh ab EMI ki baat. Bank ke naye floating ghar aur gaadi ke loan, jo repo jaise bahar ke rate se bandhe hain (EBLR), pehle se har 3 mahine mein reset hote hain. Baaki floating loan mein yeh pakka nahi tha. 12 August ka ek draft kehta hai ki ab bankon ke **baaki floating loan** bhi kam se kam **har 3 mahine** mein reset hon (kuch chhote lender isse bahar hain). Repo gire aur bank chhe mahine baad rate ghataye, toh beech ka zyada byaaj grahak ki jeb se jaata hai. Kheti ke loan mein 12 mahine tak ki chhoot hai.
 
 :::ask In sabmein se kaunsi cheezein abhi sirf draft ya ailaan hain, niyam nahi?
-Saare floating loan par 3 mahine ka reset (EBLR wale loan par yeh pehle se niyam hai), 60 din wali rok, aur bankon ke general-purpose bond. Option mein "RBI has mandated" in teeno ke saath likha ho toh woh galat hai.
+Baaki floating loan par bhi 3 mahine ka reset (EBLR wale loan par yeh pehle se niyam hai), 60 din wali rok, aur bankon ke general-purpose bond. Option mein "RBI has mandated" in teeno ke saath likha ho toh woh galat hai.
 :::
 
 ## Kursiyon par kaun
 
-RBI mein Deputy Governor ke neeche **Executive Director (ED)** hote hain, jo vibhaag sambhalte hain. Chaar naye ED hain. Dinesh ji ke deposit ka beema jis vibhaag mein hai, woh Suman Ray ke paas hai.
+RBI mein Deputy Governor ke neeche **Executive Director (ED)** hote hain, jo vibhaag sambhalte hain. July 2026 se paanch naye ED bane hain. Dinesh ji ke deposit ka beema jis vibhaag mein hai, woh Suman Ray ke paas hai.
 
 | Naya ED | Kya dekhte hain |
 |---|---|
 | Sudhakar Malli | Supervision, yaani bankon ki jaanch |
 | Suman Ray | DICGC, yaani deposit ka beema |
-| Monisha Chakraborty | Foreign exchange aur financial markets |
+| Monisha Chakraborty | Foreign exchange, aur financial markets ke niyam |
 | Ravi Shankar | Statistics, yaani aankde |
+| Reeny Ajith (1 January 2027 se) | International vibhaag, aur RBI ki apni bazaar mein khareed-bikri |
 
 Aur jab khatra kisi ek regulator ke bas ka na ho, tab **FSDC** (Financial Stability and Development Council) hai, jahan RBI, share bazaar ka regulator SEBI, beema aur pension wale sab saath baithte hain. Council ki chair Finance Minister hain, par uski **Sub-Committee ke chair RBI Governor** hote hain. Iski 34vi meeting **21 December 2026** ko hui. Exam yahin phasata hai. Bazaar par salaah ke liye 4 November ko ek alag committee bhi bani, **TCCFM**, jiske chair Deputy Governor **Rohit Jain** hain.
 
