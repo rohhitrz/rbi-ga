@@ -2873,8 +2873,3 @@ details.asked > p {
     gap: 2px;
   }
 }
-.fig-name::first-letter,
-.vs-col li::first-letter,
-.ff-so::first-letter {
-  text-transform: uppercase;
-}

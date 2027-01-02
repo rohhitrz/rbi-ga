@@ -4,7 +4,12 @@ import { Md } from './Md';
 import type { Part, Row } from '../lib/story';
 
 const cell = (r: Row, i: number) => r.cells[i] ?? '';
-const points = (s: string) => s.split(/\s*;\s*/).filter(Boolean);
+/** "a; b; c" as separate points, each starting with a capital. */
+const points = (s: string) =>
+  s
+    .split(/\s*;\s*/)
+    .filter(Boolean)
+    .map((p) => p[0].toUpperCase() + p.slice(1));
 
 function Figure({ type, title, children }: { type: string; title: string; children: ReactNode }) {
   return (
