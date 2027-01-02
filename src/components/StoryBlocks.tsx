@@ -142,7 +142,7 @@ function Tree({ title, rows }: { title: string; rows: Row[] }) {
 }
 
 function Parts({ title, rows }: { title: string; rows: Row[] }) {
-  const nums = rows.map((r) => Number(cell(r, 1).replace(/[^\d.]/g, '')) || 0);
+  const nums = rows.map((r) => Number(/\d[\d,]*(\.\d+)?/.exec(cell(r, 1))?.[0].replace(/,/g, '') ?? 0));
   const max = Math.max(...nums, 1);
   return (
     <Figure type="parts" title={title}>

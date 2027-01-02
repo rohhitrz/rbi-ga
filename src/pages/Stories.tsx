@@ -56,7 +56,7 @@ export function ReadingOrder() {
   return (
     <ol className="read-order">
       <li>Kahani padhiye</li>
-      <li>End ke 5 fact yaad kijiye</li>
+      <li>End ke 5-7 fact yaad kijiye</li>
       <li>Sawaal kijiye</li>
     </ol>
   );

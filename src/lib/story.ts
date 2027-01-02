@@ -39,7 +39,7 @@ export function parseRows(lines: string[]): Row[] {
   const out: Row[] = [];
   for (const line of lines) {
     const m = /^(-{1,2})\s+(.*)$/.exec(line.trim());
-    if (m) out.push({ depth: m[1].length, cells: m[2].split(/\s+\|\s+/).map((c) => c.trim()) });
+    if (m) out.push({ depth: m[1].length, cells: m[2].split(/\s+\|(?=\s|$)/).map((c) => c.trim()) });
   }
   return out;
 }

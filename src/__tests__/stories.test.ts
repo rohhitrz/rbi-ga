@@ -18,6 +18,9 @@ describe('story parser', () => {
       { depth: 2, cells: ['b'] },
     ]);
   });
+  it('keeps empty cells in their place', () => {
+    expect(parseBody(':::parts T\n- a | 15 |\n- b | | c\n:::')).toMatchObject([{ rows: [{ cells: ['a', '15', ''] }, { cells: ['b', '', 'c'] }] }]);
+  });
   it('refuses unknown and unclosed blocks', () => {
     expect(() => parseBody(':::foo\n:::')).toThrow(/unknown/);
     expect(() => parseBody(':::ask q\nx')).toThrow(/not closed/);
