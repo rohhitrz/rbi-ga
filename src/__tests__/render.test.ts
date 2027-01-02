@@ -100,6 +100,28 @@ describe('pages render', () => {
     expect(strip(render('#/'))).toContain('href="#/videos"');
   });
 
+  it('stories: on the homepage above everything else, one list, every page renders and leads to the questions', async () => {
+    const { STORIES, FORMS } = await import('../stories');
+    const home = strip(render('#/'));
+    expect(home.indexOf('#/story/')).toBeGreaterThan(-1);
+    expect(home.indexOf('#/story/')).toBeLessThan(home.indexOf('id="search"'));
+    const list = strip(render('#/stories'));
+    for (const s of STORIES) {
+      expect(list, s.id).toContain(`href="#/story/${s.id}"`);
+      const html = strip(render(`#/story/${s.id}`));
+      expect(html, s.id).toContain('class="exam-box"');
+      expect(html, s.id).toContain(`href="#/t/${s.topic}/mcq"`);
+      expect(html, s.id).not.toMatch(/\*\*|:::/);
+      if (s.set === 'topic') expect(strip(render(`#/t/${s.topic}/crash`))).toContain(`href="#/story/${s.id}"`);
+    }
+    expect(strip(render('#/story/nope'))).toContain('Page not found');
+    const { GLOSSARY } = await import('../data');
+    const ids = GLOSSARY.entries.filter((t) => t.full).map((t) => t.id);
+    expect(Object.keys(FORMS).sort()).toEqual([...ids].sort());
+    const forms = strip(render('#/full-forms'));
+    for (const id of ids) expect(forms).toContain(`href="#/terms/${id}"`);
+  });
+
   it('topics page: numbered rows with one status line, never "Not started" for a read part', async () => {
     const { readStore } = await import('../lib/store');
     const first = TOPICS_ORDERED()[0];

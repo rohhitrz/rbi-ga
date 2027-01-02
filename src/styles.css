@@ -2854,3 +2854,22 @@ details.asked > p {
   border-top: 1px solid var(--border-strong);
   line-height: 1.5;
 }
+.ff-word {
+  display: block;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+.ff-word b {
+  font-weight: 600;
+  color: var(--text);
+}
+.ff-so {
+  display: block;
+  margin-top: 4px;
+}
+@media (max-width: 479px) {
+  .full-forms .forms-box dl > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+}

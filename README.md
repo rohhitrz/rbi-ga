@@ -25,6 +25,8 @@ A static, offline-friendly study site for the RBI Grade A (General) 2026 Phase I
   where its match forms hit (every hit, not only the first per section), run `node scripts/glossary-hits.mjs [content/meta/glossary.json] [id ...]`. `npm run validate` also checks the glossary.
 - **Most asked** (`#/patterns`): ranked repeat themes from past papers (first 25 shown, the rest folded). Hidden when `content/meta/patterns.json` is missing.
 - **Marked** (`#/marked`).
+- **Stories** (`#/stories`, `#/story/<id>`): one Hinglish story per summary, first on the home page. Files: `content/stories/<id>.md`, a small header plus `:::type` blocks (drawings, questions, term breakdowns; see `src/lib/story.ts`). `npm test` checks every file.
+- **Full forms** (`#/full-forms`): every glossary entry with a full form, taken apart word by word. Data: `content/meta/full-forms.json`, by glossary id.
 - **Videos** (`#/videos`): short Hinglish explainers in watching order, also at the top of the matching Crash course tab, Key terms
   and Most asked. List: `src/videos.json`; files: `public/videos/<id>.mp4` and `.jpg`. Only the stills load before a tap.
 

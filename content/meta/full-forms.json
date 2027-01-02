@@ -1,0 +1,4048 @@
+{
+ "central-board": {
+  "words": [
+   [
+    "Central Board",
+    "RBI ki sabse upar ki team"
+   ],
+   [
+    "Directors",
+    "bade faisle lene wale log"
+   ]
+  ],
+  "so": "RBI ke bade faisle yahin hote hain. Governor, Deputy Governors aur Government ke chune directors saath baithkar tay karte hain, jaise RBI ki bachi kamai mein se Government ko kitna dena hai."
+ },
+ "bfs": {
+  "words": [
+   [
+    "Board",
+    "faisle lene wali committee"
+   ],
+   [
+    "Financial",
+    "paise ka kaam karne wali sansthayein"
+   ],
+   [
+    "Supervision",
+    "nazar rakhna, jaanch karna"
+   ]
+  ],
+  "so": "Central Board ki yeh committee dekhti hai ki banks, financial institutions aur NBFCs par nigrani theek chal rahi hai ya nahi. November 1994 mein bani."
+ },
+ "dea-fund": {
+  "words": [
+   [
+    "Depositor",
+    "jisne bank mein paisa rakha"
+   ],
+   [
+    "Education and Awareness",
+    "logon ko samjhana aur jagana"
+   ],
+   [
+    "Fund",
+    "alag rakha hua paisa"
+   ]
+  ],
+  "so": "10 saal tak deposit ko kisi ne chheda nahi, toh bank use RBI ke is fund mein bhejta hai. Paisa dooba nahi, claim kar sakte hain."
+ },
+ "crb": {
+  "words": [
+   [
+    "Contingent",
+    "achanak aane wali musibat ke liye"
+   ],
+   [
+    "Risk",
+    "nuksaan ka khatra"
+   ],
+   [
+    "Buffer",
+    "pehle se rakha cushion"
+   ]
+  ],
+  "so": "RBI apni kamai ka kuch hissa bure waqt ke liye bachata hai, taaki financial crisis jaisa jhatka jhel sake. FY 2025-26 mein balance sheet ka 6.5%."
+ },
+ "spmcil": {
+  "words": [
+   [
+    "Security Printing",
+    "nakal na ho sake aisi chhapai"
+   ],
+   [
+    "Minting",
+    "sikke dhaalna"
+   ],
+   [
+    "Corporation",
+    "company, yeh wali Government ki"
+   ]
+  ],
+  "so": "Government ki company jo Nashik aur Dewas mein note chhapti hai aur sikke dhaalne wali mint chalati hai. Yeh company Finance Ministry ki hai, RBI ki nahi."
+ },
+ "brbnmpl": {
+  "words": [
+   [
+    "Note Mudran",
+    "note ki chhapai"
+   ],
+   [
+    "Private Limited",
+    "aisi company jiske shares bazaar mein nahi bikte"
+   ]
+  ],
+  "so": "RBI ki apni note chhapne wali company, press Mysuru aur Salboni mein. Nashik aur Dewas dikhe toh woh Government wali SPMCIL hai."
+ },
+ "rebit": {
+  "words": [
+   [
+    "Information Technology",
+    "computer aur software ka kaam"
+   ]
+  ],
+  "so": "RBI ki apni IT team, company ke roop mein. RBI ke systems aur cyber security sambhalti hai, aur UDGAM portal banane mein bhi haath isi ka tha."
+ },
+ "iftas": {
+  "words": [
+   [
+    "Financial Technology",
+    "banks ke kaam ki technology"
+   ],
+   [
+    "Allied Services",
+    "usse judi baaki services"
+   ]
+  ],
+  "so": "Banks ke beech ki private wiring yahi sambhalti hai: INFINET network aur SFMS messaging. 2019 se poori tarah RBI ki company hai."
+ },
+ "rbih": {
+  "words": [
+   [
+    "Innovation",
+    "naye ideas par kaam"
+   ],
+   [
+    "Hub",
+    "sabko jodne wali jagah"
+   ]
+  ],
+  "so": "Bengaluru mein RBI ka idea lab, jahan banks, startups aur academia saath kaam karte hain. Fraud wale mule accounts pakadne ka MuleHunter.AI yahin bana."
+ },
+ "pravaah": {
+  "words": [
+   [
+    "Regulatory Application",
+    "RBI se permission ki arzi"
+   ],
+   [
+    "Validation",
+    "arzi ki jaanch"
+   ],
+   [
+    "Authorisation",
+    "official manzoori"
+   ]
+  ],
+  "so": "RBI se licence ya approval chahiye? Alag alag office nahi, bas is ek portal par apply kijiye, status dekhiye aur RBI ke sawaalon ka jawab dijiye."
+ },
+ "udgam": {
+  "words": [
+   [
+    "Unclaimed Deposits",
+    "paisa jise koi lene nahi aaya"
+   ],
+   [
+    "Gateway",
+    "andar jaane ka darwaza"
+   ],
+   [
+    "Access",
+    "dhoondhna aur dekh paana"
+   ]
+  ],
+  "so": "Dadaji ka bhoola hua bank account dhoondhna ho toh yahan search kijiye. Ek hi portal par kai banks ke unclaimed deposits dikh jaate hain."
+ },
+ "free-ai": {
+  "words": [
+   [
+    "Framework",
+    "kaam karne ka dhaancha"
+   ],
+   [
+    "Responsible",
+    "zimmedari ke saath"
+   ],
+   [
+    "Ethical",
+    "sahi aur galat sochkar"
+   ],
+   [
+    "Enablement",
+    "use karne layak banana"
+   ]
+  ],
+  "so": "2025 ki RBI committee report: finance mein AI use kijiye, par sambhalkar. Number: 7 Sutras, 6 pillars aur 26 recommendations."
+ },
+ "raai": {
+  "words": [
+   [
+    "Responsible",
+    "zimmedari ke saath"
+   ],
+   [
+    "Adoption",
+    "apnaana, use shuru karna"
+   ]
+  ],
+  "so": "Dec 2026 ki RBI guidance, jo voluntary hai. Bank ke paas Board-approved AI policy ho, aur customer ko bataya jaye ki saamne AI hai."
+ },
+ "q-safe": {
+  "words": [
+   [
+    "Quantum",
+    "super powerful naye computers wali technology"
+   ],
+   [
+    "Secure",
+    "tootne se bacha hua"
+   ],
+   [
+    "Adaptive",
+    "khatre ke saath badalne wala"
+   ],
+   [
+    "Ecosystem",
+    "poora judaa hua system"
+   ]
+  ],
+  "so": "Quantum computers kal ko finance ki encryption tod sakte hain. Isi darr ki tayyari ke liye RBI ne May 2026 mein yeh expert committee banayi."
+ },
+ "tccfm": {
+  "words": [
+   [
+    "Technical",
+    "subject ke experts wali"
+   ],
+   [
+    "Consultative",
+    "sirf salah dene wali"
+   ],
+   [
+    "Financial Markets",
+    "money, G-sec aur forex markets"
+   ]
+  ],
+  "so": "RBI ki advisory committee jo money, G-sec aur forex markets ka haal dekhti hai, aur salah deti hai ki inme len den kaise badhe aur naye risks kaise sambhle."
+ },
+ "rb-ios": {
+  "words": [
+   [
+    "Integrated",
+    "sab kuch ek mein joda hua"
+   ],
+   [
+    "Ombudsman",
+    "shikayat sunne wala neutral officer"
+   ],
+   [
+    "Scheme",
+    "tay niyamon wali vyavastha"
+   ]
+  ],
+  "so": "Bank ne 30 din mein jawab nahi diya ya jawab pasand nahi aaya? RBI Ombudsman ke paas jaiye, woh hal aur compensation (nuksaan ka paisa) dono dilwa sakta hai."
+ },
+ "fi-index": {
+  "words": [
+   [
+    "Financial Inclusion",
+    "sabko bank services se jodna"
+   ],
+   [
+    "Index",
+    "ek number mein poori tasveer"
+   ]
+  ],
+  "so": "Desh mein bank services kitne logon tak pahunchi, uska 0 se 100 tak ka report card. 0 matlab sab bahar, 100 matlab sab andar."
+ },
+ "hilton-young-commission": {
+  "words": [
+   [
+    "Royal Commission",
+    "British raj ki banayi jaanch team"
+   ],
+   [
+    "Currency",
+    "desh ka paisa, note aur coin"
+   ]
+  ],
+  "so": "RBI ka idea yahin se aaya. 1926 ke is commission ne kaha tha ki India ko apna central bank chahiye."
+ },
+ "mpc": {
+  "words": [
+   [
+    "Monetary",
+    "paise aur interest rate se juda"
+   ],
+   [
+    "Policy",
+    "sochi samjhi line of action"
+   ],
+   [
+    "Committee",
+    "milkar decide karne wala group"
+   ]
+  ],
+  "so": "Chhe log milkar repo rate tay karte hain: 3 RBI ke, 3 Government ke chune bahar ke experts. Tie hua toh Governor ka casting vote."
+ },
+ "repo-rate": {
+  "words": [
+   [
+    "Repurchase",
+    "bechkar wapas kharidna"
+   ],
+   [
+    "Agreement",
+    "dono taraf ka pakka vaada"
+   ],
+   [
+    "Rate",
+    "udhaar par lagne wala byaaj"
+   ]
+  ],
+  "so": "Bank securities dekar RBI se short loan leta hai, usi loan ka byaaj repo rate hai. Yeh badha toh aam taur par aapka loan bhi mehnga."
+ },
+ "reverse-repo-rate": {
+  "words": [
+   [
+    "Reverse",
+    "ulti disha mein"
+   ],
+   [
+    "Repurchase",
+    "bechkar wapas kharidna"
+   ],
+   [
+    "Rate",
+    "paise par milne wala byaaj"
+   ]
+  ],
+  "so": "Yahan ulta hota hai: RBI banks se paisa leta hai aur badle mein G-secs deta hai. April 2022 tak corridor ka floor yahi tha, phir SDF aaya."
+ },
+ "sdf": {
+  "words": [
+   [
+    "Standing",
+    "hamesha khuli rehne wali"
+   ],
+   [
+    "Deposit",
+    "paisa jama karna"
+   ],
+   [
+    "Facility",
+    "suvidha, khidki"
+   ]
+  ],
+  "so": "Bank ke paas raat ko extra cash bacha toh RBI mein rakh kar byaaj kama leta hai. Badle mein RBI koi security girvi nahi deta. Rate repo se 25 bps neeche, yahi corridor ka floor."
+ },
+ "msf": {
+  "words": [
+   [
+    "Marginal",
+    "thoda extra, kinaare par"
+   ],
+   [
+    "Standing",
+    "hamesha khuli rehne wali"
+   ],
+   [
+    "Facility",
+    "suvidha, khidki"
+   ]
+  ],
+  "so": "Bank ki emergency khidki. Kahin aur se paisa na mile toh RBI raat bhar ke liye deta hai, par mehnge rate par: repo se 25 bps upar."
+ },
+ "laf": {
+  "words": [
+   [
+    "Liquidity",
+    "system mein ghoomta hua paisa"
+   ],
+   [
+    "Adjustment",
+    "kam ya zyada karna"
+   ],
+   [
+    "Facility",
+    "suvidha, tools ka set"
+   ]
+  ],
+  "so": "RBI ka nal. Banking system mein paisa kam ho toh RBI repo se daalta hai, zyada ho toh SDF se kheench leta hai, taaki short-term rates repo ke paas rahein."
+ },
+ "laf-corridor": {
+  "words": [
+   [
+    "Liquidity Adjustment",
+    "paisa kam zyada karna"
+   ],
+   [
+    "Corridor",
+    "do deewaron ke beech ka raasta"
+   ]
+  ],
+  "so": "Raat bhar ke udhaar ka byaaj is gali mein chalta hai: chhat MSF, farsh SDF, beech mein repo. Dono taraf 25 bps, toh poori chaudai 50 bps."
+ },
+ "vrr": {
+  "words": [
+   [
+    "Variable Rate",
+    "rate fixed nahi, boli se"
+   ],
+   [
+    "Repo",
+    "RBI ka banks ko loan"
+   ]
+  ],
+  "so": "Banks ke paas paisa kam pad gaya toh RBI auction mein loan deta hai. Rate RBI fix nahi karta, banks ki bids se nikalta hai."
+ },
+ "vrrr": {
+  "words": [
+   [
+    "Variable Rate",
+    "rate fixed nahi, boli se"
+   ],
+   [
+    "Reverse Repo",
+    "RBI banks se paisa leta hai"
+   ]
+  ],
+  "so": "System mein paisa zyada ho gaya toh RBI auction karke use kheench leta hai. VRR ka ulta: extra R matlab Reverse, yaani paisa ulti disha mein, banks se RBI ke paas."
+ },
+ "omo": {
+  "words": [
+   [
+    "Open Market",
+    "sabke liye khula bazaar"
+   ],
+   [
+    "Operations",
+    "kharidne bechne ka kaam"
+   ]
+  ],
+  "so": "RBI ne banks se G-sec kharidi toh cash system mein aaya, bechi toh cash bahar. Asar ek raat ka nahi, lambe time ka hota hai."
+ },
+ "mss": {
+  "words": [
+   [
+    "Market",
+    "paise ka bazaar"
+   ],
+   [
+    "Stabilisation",
+    "hilne se rokna, sthir karna"
+   ],
+   [
+    "Scheme",
+    "tay niyamon wali vyavastha"
+   ]
+  ],
+  "so": "Videsh se bahut paisa aa gaya toh extra T-Bills aur bonds bechkar use sokh liya jaata hai. Yeh paisa alag account mein rehta hai, Government kharch nahi karti."
+ },
+ "crr": {
+  "words": [
+   [
+    "Cash",
+    "asli nakad paisa"
+   ],
+   [
+    "Reserve",
+    "bachakar alag rakha hua"
+   ],
+   [
+    "Ratio",
+    "deposits ka fixed hissa"
+   ]
+  ],
+  "so": "Har deposit ka ek hissa bank ko cash mein RBI ke paas rakhna hota hai, aur us par byaaj zero. CRR badha toh loan dene ko paisa kam."
+ },
+ "slr": {
+  "words": [
+   [
+    "Statutory",
+    "kanoon se zaroori"
+   ],
+   [
+    "Liquidity",
+    "jo jaldi cash ban jaye"
+   ],
+   [
+    "Ratio",
+    "deposits ka fixed hissa"
+   ]
+  ],
+  "so": "Bank ke paas ₹100 jama hue toh poore loan mein nahi de sakta. ₹18 cash, gold ya government securities mein apne hi paas rakhne hote hain. Yahi SLR hai, abhi 18%."
+ },
+ "ndtl": {
+  "words": [
+   [
+    "Net",
+    "ghatane ke baad bacha hua"
+   ],
+   [
+    "Demand",
+    "jab maango tab dena"
+   ],
+   [
+    "Time",
+    "fixed time ke baad dena"
+   ],
+   [
+    "Liabilities",
+    "jo paisa bank ko lautana hai"
+   ]
+  ],
+  "so": "Bank par logon ka kitna paisa baaki hai, uska total: current account Demand hai, FD Time hai. CRR aur SLR isi number par lagte hain."
+ },
+ "wacr": {
+  "words": [
+   [
+    "Weighted Average",
+    "bade loan ka asar zyada"
+   ],
+   [
+    "Call",
+    "ek raat ka udhaar"
+   ],
+   [
+    "Rate",
+    "udhaar par byaaj"
+   ]
+  ],
+  "so": "Banks ek doosre se raat bhar ka udhaar lete hain, uska average byaaj. RBI ka operating target yahi hai, ise repo ke paas rakhna."
+ },
+ "bps": {
+  "words": [
+   [
+    "Basis",
+    "hisaab ka aadhaar"
+   ],
+   [
+    "Points",
+    "chhoti chhoti units"
+   ]
+  ],
+  "so": "Rate ke chhote badlaav naapne ki unit: 1% ke 100 tukde kijiye, ek tukda 1 bps. Toh 50 bps hike matlab rate 0.50 percentage point badha, jaise 5.50% se 6.00%."
+ },
+ "section-45za": {
+  "words": [],
+  "so": "Inflation target kaun tay karta hai? Central Government, RBI se baat karke, har 5 saal mein ek baar, aur target CPI par hota hai."
+ },
+ "section-45zn": {
+  "words": [],
+  "so": "RBI fail hua toh jawab dena padega. Average inflation lagatar 3 quarters band ke bahar rahe, toh Government ko report: kyun hua, kya karenge, kitna time lagega."
+ },
+ "cpi": {
+  "words": [
+   [
+    "Consumer",
+    "aap hum jaise kharidaar"
+   ],
+   [
+    "Price",
+    "saaman ka daam"
+   ],
+   [
+    "Index",
+    "badlaav naapne wala number"
+   ]
+  ],
+  "so": "Ghar ki shopping ki ek fixed tokri maan lijiye. Us tokri ka daam saal bhar mein jitna badha, wahi inflation hai jise RBI target karta hai."
+ },
+ "mclr": {
+  "words": [
+   [
+    "Marginal",
+    "naya paisa jutane wala"
+   ],
+   [
+    "Cost of Funds",
+    "bank ko paisa kitne mein pada"
+   ],
+   [
+    "Lending Rate",
+    "loan par byaaj"
+   ]
+  ],
+  "so": "Bank ka apna benchmark: aaj paisa jutane mein jitna kharcha, usi hisaab se loan rate. Retail aur small business loans mein ab EBLR aa gaya."
+ },
+ "eblr": {
+  "words": [
+   [
+    "External",
+    "bank ke bahar ka"
+   ],
+   [
+    "Benchmark",
+    "tulna ka standard rate"
+   ],
+   [
+    "Lending Rate",
+    "loan par byaaj"
+   ]
+  ],
+  "so": "Loan ka rate bank ke apne hisaab se nahi, repo jaise bahar ke rate se juda hai. 3 mahine mein kam se kam ek baar reset zaroori."
+ },
+ "reserve-money-m0": {
+  "words": [
+   [
+    "Reserve",
+    "woh base jiske upar baaki paisa banta hai"
+   ]
+  ],
+  "so": "RBI ka khud banaya hua paisa: chalan mein ghoomte note aur sikke, banks ka RBI mein deposit aur other deposits. Isi base par baaki money khadi hai."
+ },
+ "broad-money-m3": {
+  "words": [
+   [
+    "Broad",
+    "sabse chauda, sabko ginne wala"
+   ]
+  ],
+  "so": "Desh mein kitna paisa hai, uska sabse bada common measure. Public ka cash, demand deposits (jab chahein nikaal lein), RBI ke paas other deposits, aur time deposits (jaise FD)."
+ },
+ "forex-reserves": {
+  "words": [
+   [
+    "Foreign Exchange",
+    "videshi currency"
+   ],
+   [
+    "Reserves",
+    "bachakar rakha khazana"
+   ]
+  ],
+  "so": "RBI ka videshi khazana: foreign currency assets, gold, SDRs aur IMF position. Import ka bill, foreign debt aur girte rupee, teeno mein kaam aata hai."
+ },
+ "sdr": {
+  "words": [
+   [
+    "Special",
+    "sirf IMF ka banaya hua"
+   ],
+   [
+    "Drawing",
+    "zaroorat par paisa nikaalna"
+   ],
+   [
+    "Rights",
+    "haq, adhikaar"
+   ]
+  ],
+  "so": "1969 se IMF ka banaya reserve asset, value paanch currencies ki tokri se. Khud currency nahi hai, par desh ise deke asli currency le sakte hain."
+ },
+ "fema": {
+  "words": [
+   [
+    "Foreign Exchange",
+    "videshi currency"
+   ],
+   [
+    "Management",
+    "sambhalna, rokna nahi"
+   ],
+   [
+    "Act",
+    "Parliament ka kanoon"
+   ]
+  ],
+  "so": "Videsh paisa bhejna ho ya foreign investment lana, rulebook yahi hai. Sakht FERA ki jagah 1 June 2000 se laagu, isliye M matlab Management."
+ },
+ "fera": {
+  "words": [
+   [
+    "Foreign Exchange",
+    "videshi currency"
+   ],
+   [
+    "Regulation",
+    "sakht control"
+   ],
+   [
+    "Act",
+    "Parliament ka kanoon"
+   ]
+  ],
+  "so": "FEMA ka sakht purana version, jab forex par poora control tha. Liberalisation ke baad hata diya gaya aur 1999 wala FEMA aaya."
+ },
+ "lrs": {
+  "words": [
+   [
+    "Liberalised",
+    "thodi dheel di hui"
+   ],
+   [
+    "Remittance",
+    "videsh paisa bhejna"
+   ],
+   [
+    "Scheme",
+    "tay niyamon wali vyavastha"
+   ]
+  ],
+  "so": "Padhai, ghoomna, gift ya investment ke liye aap saal mein USD 2,50,000 tak bahar bhej sakte hain. Yeh sirf individuals ke liye hai, companies aur trusts ke liye nahi."
+ },
+ "fcnr-b": {
+  "words": [
+   [
+    "Foreign Currency",
+    "dollar jaisi videshi currency"
+   ],
+   [
+    "Non-Resident",
+    "India ke bahar rehne wala"
+   ],
+   [
+    "Account",
+    "1 se 5 saal ka deposit"
+   ]
+  ],
+  "so": "NRI apna paisa Indian bank mein videshi currency mein hi rakhta hai. Rupee gire ya chadhe, uske paise par exchange rate ka risk nahi."
+ },
+ "ecb-borrowing": {
+  "words": [
+   [
+    "External",
+    "desh ke bahar se"
+   ],
+   [
+    "Commercial",
+    "business wale terms par"
+   ],
+   [
+    "Borrowings",
+    "liya hua karz"
+   ]
+  ],
+  "so": "Indian company videsh ke lender se loan leti hai. Kitna, kitne time ke liye aur kis kaam ke liye, yeh RBI ke rules batate hain."
+ },
+ "scb": {
+  "words": [
+   [
+    "Scheduled",
+    "RBI Act ki Second Schedule mein naam"
+   ],
+   [
+    "Commercial",
+    "aam banking business wala"
+   ]
+  ],
+  "so": "RBI Act ki Second Schedule mein naam hai toh bank scheduled hai. Fayda: RBI se Bank Rate par udhaar aur clearing house ki membership."
+ },
+ "psb": {
+  "words": [
+   [
+    "Public Sector",
+    "Government ke control wala"
+   ]
+  ],
+  "so": "Jis bank mein Government ke paas majority shares hon, jaise SBI ya PNB. Mergers ke baad ab 12 hi bache hain."
+ },
+ "sfb": {
+  "words": [
+   [
+    "Small",
+    "chhote customers par focus"
+   ],
+   [
+    "Finance",
+    "deposit aur loan dena"
+   ]
+  ],
+  "so": "Bade banks jinhe ignore karte hain, jaise chhote kisan aur micro units, unke liye bana bank. Kam se kam 50% loans ₹25 lakh tak ke."
+ },
+ "rrb": {
+  "words": [
+   [
+    "Regional",
+    "sirf tay districts mein"
+   ],
+   [
+    "Rural",
+    "gaon ke liye"
+   ]
+  ],
+  "so": "Gaon aur kisan ko credit dene wala bank, sirf notified districts mein. Teen maalik hain: Centre 50%, ek bada bank (sponsor bank) 35%, State 15%."
+ },
+ "ucb": {
+  "words": [
+   [
+    "Urban",
+    "sheher aur kasbe ka"
+   ],
+   [
+    "Co-operative",
+    "members hi maalik"
+   ]
+  ],
+  "so": "Shehron ka bank jiske maalik uske members hain. Registration co-operative law mein, par banking par RBI ki nazar, aur 2020 ke baad management par bhi."
+ },
+ "lab": {
+  "words": [
+   [
+    "Local Area",
+    "bas do teen padosi districts"
+   ]
+  ],
+  "so": "Chhota private bank jo 2 ya 3 padosi districts mein hi chalta hai. Soch yeh thi ki gaon ki bachat gaon ke hi loan mein lage."
+ },
+ "pacs": {
+  "words": [
+   [
+    "Primary",
+    "sabse neeche ka level"
+   ],
+   [
+    "Agricultural",
+    "kheti se juda"
+   ],
+   [
+    "Credit",
+    "udhaar, loan"
+   ],
+   [
+    "Society",
+    "members ka milkar banaya group"
+   ]
+  ],
+  "so": "Gaon level ki society jo members ko short-term farm loan deti hai. Trap: yeh bank nahi hai, RBI ke under nahi, aur DICGC insurance bhi nahi."
+ },
+ "dccb": {
+  "words": [
+   [
+    "District Central",
+    "zile ke level ka"
+   ],
+   [
+    "Co-operative",
+    "members hi maalik"
+   ]
+  ],
+  "so": "Rural co-operative chain ki beech ki kadi: upar State Co-operative Bank, neeche gaon ki PACS. RBI regulate karta hai, inspection NABARD ka."
+ },
+ "nbfc": {
+  "words": [
+   [
+    "Non-Banking",
+    "banking licence nahi"
+   ],
+   [
+    "Financial Company",
+    "loan aur investment ka business"
+   ]
+  ],
+  "so": "Bajaj Finance jaisi company, jo bank jaisa loan deti hai par bank hai nahi. Demand deposits nahi le sakti, cheque nahi deti, DICGC insurance nahi."
+ },
+ "sbr": {
+  "words": [
+   [
+    "Scale-Based",
+    "size aur risk ke hisaab se"
+   ],
+   [
+    "Regulation",
+    "rules aur control"
+   ]
+  ],
+  "so": "NBFCs ki chaar manzil: Base, Middle, Upper, Top. Jitni badi aur risky company, utni upar ki layer aur utne sakht rules."
+ },
+ "nbfc-upper-layer": {
+  "words": [
+   [
+    "Upper Layer",
+    "sabse badi companies wali manzil"
+   ]
+  ],
+  "so": "RBI har saal sabse badi NBFCs ke naam batata hai. Ek baar yahan aaye toh kam se kam 5 saal lagbhag bank jaise sakht rules."
+ },
+ "hfc": {
+  "words": [
+   [
+    "Housing",
+    "ghar kharidne banane ka"
+   ],
+   [
+    "Finance",
+    "loan dena"
+   ]
+  ],
+  "so": "Home loan wali NBFC. 2019 se regulation RBI ka hai, par supervision aur complaints abhi bhi NHB dekhta hai, yahi trap hai."
+ },
+ "cic": {
+  "words": [
+   [
+    "Core",
+    "sirf apne group mein"
+   ],
+   [
+    "Investment",
+    "shares aur loans mein paisa"
+   ]
+  ],
+  "so": "Yeh public ko loan nahi deti. Apne hi business group ki companies ke shares aur loans pakadkar baithi rehti hai, matlab group ki financial holding company."
+ },
+ "nofhc": {
+  "words": [
+   [
+    "Non-Operative",
+    "khud koi business nahi karti"
+   ],
+   [
+    "Holding",
+    "doosri companies ki maalik"
+   ]
+  ],
+  "so": "Promoter group aur uske bank ke beech ki deewar. Bank ki maalik hai par khud business nahi karti, taaki bank baaki dhandhe se alag rahe."
+ },
+ "d-sib": {
+  "words": [
+   [
+    "Domestic",
+    "apne desh ke andar"
+   ],
+   [
+    "Systemically",
+    "poore system par asar"
+   ],
+   [
+    "Important",
+    "itna bada ki gire toh sabko chot"
+   ]
+  ],
+  "so": "Itna bada bank ki dooba toh poori economy hilegi, yaani \"too big to fail\". Isliye RBI inse extra CET1 capital rakhwata hai."
+ },
+ "cet1": {
+  "words": [
+   [
+    "Common Equity",
+    "aam shares aur bacha munafa"
+   ],
+   [
+    "Tier 1",
+    "sabse pehli, pakki layer"
+   ]
+  ],
+  "so": "Bank ka sabse pakka paisa, nuksaan ka pehla jhatka yahi khata hai. India mein minimum 5.5%, Basel mein 4.5%."
+ },
+ "at1-bonds": {
+  "words": [
+   [
+    "Additional",
+    "CET1 ke upar extra"
+   ],
+   [
+    "Tier 1",
+    "capital ki pehli layer"
+   ],
+   [
+    "Bonds",
+    "udhaar ka kaagaz"
+   ]
+  ],
+  "so": "Kabhi mature na hone wale bonds jo byaaj zyada dete hain. Wajah: bank musibat mein aaya toh aapka paisa zero ya shares mein badal sakta hai."
+ },
+ "crar": {
+  "words": [
+   [
+    "Capital",
+    "bank ka apna paisa"
+   ],
+   [
+    "Risk-Weighted",
+    "risk ke hisaab se gina hua"
+   ],
+   [
+    "Assets",
+    "mostly diye hue loans"
+   ],
+   [
+    "Ratio",
+    "dono ka percentage"
+   ]
+  ],
+  "so": "Bank ke risky loans ke saamne uska apna paisa kitna hai, yaani kitna nuksaan jhel payega. Commercial banks ke liye minimum 9%."
+ },
+ "ccb": {
+  "words": [
+   [
+    "Capital",
+    "bank ka apna paisa"
+   ],
+   [
+    "Conservation",
+    "bachakar rakhna"
+   ],
+   [
+    "Buffer",
+    "extra cushion"
+   ]
+  ],
+  "so": "Minimum capital ke upar 2.5% ka extra cushion. Bank ne ise chhua toh dividend par rok, jab tak wapas na bhar de."
+ },
+ "ccyb": {
+  "words": [
+   [
+    "Countercyclical",
+    "economy ke chakkar se ulta"
+   ],
+   [
+    "Capital",
+    "bank ka apna paisa"
+   ],
+   [
+    "Buffer",
+    "extra cushion"
+   ]
+  ],
+  "so": "Loan tezi se badh rahe hon tab bank extra capital jama karta hai, taaki bure waqt mein use kaam mein lekar loan dena na ruke. 0 se 2.5% tak, par RBI ne kabhi activate nahi kiya."
+ },
+ "lcr": {
+  "words": [
+   [
+    "Liquidity",
+    "jaldi cash banne wali cheezein"
+   ],
+   [
+    "Coverage",
+    "nikalne wale paise ke liye kaafi hona"
+   ],
+   [
+    "Ratio",
+    "dono ka percentage"
+   ]
+  ],
+  "so": "30 din ka sankat aa jaye toh bank ke paas itne safe liquid assets hon ki paisa nikalne walon ko de sake. Minimum 100%."
+ },
+ "nsfr": {
+  "words": [
+   [
+    "Net",
+    "ghatane ke baad"
+   ],
+   [
+    "Stable",
+    "tikne wala, lambe time ka"
+   ],
+   [
+    "Funding",
+    "paisa kahan se aaya"
+   ],
+   [
+    "Ratio",
+    "dono ka percentage"
+   ]
+  ],
+  "so": "LCR 30 din dekhta hai, yeh poora ek saal. Matlab lambe loans tikau paise se do, short-term udhaar ke bharose nahi, minimum 100%."
+ },
+ "npa": {
+  "words": [
+   [
+    "Non-Performing",
+    "jisse kamai ruk gayi"
+   ],
+   [
+    "Asset",
+    "bank ke liye loan asset hai"
+   ]
+  ],
+  "so": "Loan bank ki kamai hai. 90 din se zyada EMI ya interest nahi aaya toh kamai band, aur loan NPA ban gaya."
+ },
+ "gnpa": {
+  "words": [
+   [
+    "Gross",
+    "bina kuch ghataye, poora total"
+   ],
+   [
+    "Non-Performing Assets",
+    "phanse hue loans"
+   ]
+  ],
+  "so": "Bank ke saare kharab loans ka poora total, provisions ghataye bina. Aksar total loans ke percentage mein batate hain."
+ },
+ "nnpa": {
+  "words": [
+   [
+    "Net",
+    "provisions ghatane ke baad"
+   ],
+   [
+    "Non-Performing Assets",
+    "phanse hue loans"
+   ]
+  ],
+  "so": "Gross NPA mein se woh paisa ghataiye jo bank pehle hi alag rakh chuka hai. Jo bacha, uske nuksaan ke liye abhi koi paisa alag nahi rakha hai."
+ },
+ "sma": {
+  "words": [
+   [
+    "Special Mention",
+    "dhyan do wala tag"
+   ],
+   [
+    "Account",
+    "late chal raha loan"
+   ]
+  ],
+  "so": "NPA banne se pehle ki warning bell, jab bank abhi bhi loan bacha sakta hai. 30 din tak late SMA-0, 60 tak SMA-1, 90 tak SMA-2."
+ },
+ "pca": {
+  "words": [
+   [
+    "Prompt",
+    "turant, der kiye bina"
+   ],
+   [
+    "Corrective",
+    "galti theek karne wala"
+   ],
+   [
+    "Action",
+    "kadam uthana"
+   ]
+  ],
+  "so": "Bank beemar dikhe toh RBI jaldi ICU mein daal deta hai: dividend aur expansion par rok, jab tak capital aur Net NPA sudhar na jaye."
+ },
+ "ecl": {
+  "words": [
+   [
+    "Expected",
+    "jiska andaza hai"
+   ],
+   [
+    "Credit",
+    "diya hua loan"
+   ],
+   [
+    "Loss",
+    "hone wala nuksaan"
+   ]
+  ],
+  "so": "Bank loan doobne ka intezaar nahi karta, andaza lagakar pehle hi paisa alag rakh deta hai. Commercial banks ke liye 1 Apr 2027 se."
+ },
+ "psl": {
+  "words": [
+   [
+    "Priority",
+    "jise pehle dena hai"
+   ],
+   [
+    "Sector",
+    "economy ka hissa"
+   ],
+   [
+    "Lending",
+    "loan dena"
+   ]
+  ],
+  "so": "Bank apni marzi se sirf bade logon ko loan nahi de sakta. Domestic SCBs ko ANBC ka 40% kheti, micro units, padhai, ghar jaise sectors mein dena hai."
+ },
+ "pslc": {
+  "words": [
+   [
+    "Priority Sector Lending",
+    "zaroori sectors ko loan"
+   ],
+   [
+    "Certificate",
+    "bechne layak kaagaz"
+   ]
+  ],
+  "so": "Ek bank ne target se zyada PSL kiya, doosra peeche reh gaya. Pehla apna extra certificate bechta hai, loan aur risk apne hi paas rakhta hai."
+ },
+ "anbc": {
+  "words": [
+   [
+    "Adjusted",
+    "RBI ke rules se theek kiya"
+   ],
+   [
+    "Net",
+    "ghatane ke baad"
+   ],
+   [
+    "Bank Credit",
+    "bank ke diye loans"
+   ]
+  ],
+  "so": "PSL ka 40% kis cheez ka? Isi number ka: ANBC ₹1,000 crore hai toh ₹400 crore priority sector mein jaana chahiye."
+ },
+ "kyc": {
+  "words": [
+   [
+    "Know",
+    "pehchaan pakki karna"
+   ],
+   [
+    "Customer",
+    "account kholne wala"
+   ]
+  ],
+  "so": "Account kholte waqt ID aur address isliye maangte hain, taaki fraud ya money laundering na ho. High-risk customer ko har 2 saal mein update karna hai."
+ },
+ "ckycr": {
+  "words": [
+   [
+    "Central",
+    "sabke liye ek jagah"
+   ],
+   [
+    "KYC",
+    "customer ki pehchaan"
+   ],
+   [
+    "Registry",
+    "record rakhne ka register"
+   ]
+  ],
+  "so": "Ek baar KYC ho gaya toh record yahan save, har bank mein dobara poora jhanjhat nahi. CERSAI chalata hai, aur aapko 14-digit KIN milta hai."
+ },
+ "aml": {
+  "words": [
+   [
+    "Anti",
+    "ke khilaaf"
+   ],
+   [
+    "Money Laundering",
+    "kaale paise ko safed dikhana"
+   ]
+  ],
+  "so": "Chori ka paisa bank mein ghumakar saaf dikhane se rokne wale rules. Teen hathiyaar: KYC, records aur suspicious transactions ki report."
+ },
+ "pmla": {
+  "words": [
+   [
+    "Prevention",
+    "hone se pehle rokna"
+   ],
+   [
+    "Money-Laundering",
+    "kaale paise ko safed dikhana"
+   ],
+   [
+    "Act",
+    "Parliament ka kanoon"
+   ]
+  ],
+  "so": "AML ke peeche ka asli kanoon. Bank customer ko verify kare, 5 saal record rakhe aur shaq wali transaction FIU-IND ko bataye."
+ },
+ "dicgc": {
+  "words": [
+   [
+    "Deposit Insurance",
+    "jama paise ka beema"
+   ],
+   [
+    "Credit Guarantee",
+    "loan ki zamaanat"
+   ],
+   [
+    "Corporation",
+    "company, yeh wali RBI ki"
+   ]
+  ],
+  "so": "Bank doob gaya toh aapka ₹5 lakh tak safe, principal aur interest milakar. Premium bank bharta hai, aap nahi."
+ },
+ "ibc": {
+  "words": [
+   [
+    "Insolvency",
+    "karz chukane ki haalat nahi"
+   ],
+   [
+    "Bankruptcy",
+    "officially diwaliya hona"
+   ],
+   [
+    "Code",
+    "poora rulebook, ek kanoon"
+   ]
+  ],
+  "so": "Company karz nahi chuka pa rahi? Tay time ke andar ya toh use bachaya jaata hai ya band kiya jaata hai, taaki lenders ka zyada se zyada paisa laute."
+ },
+ "ibbi": {
+  "words": [
+   [
+    "Insolvency",
+    "karz na chuka paana"
+   ],
+   [
+    "Bankruptcy",
+    "officially diwaliya hona"
+   ],
+   [
+    "Board",
+    "nazar rakhne wali sanstha"
+   ]
+  ],
+  "so": "IBC ke khel ka referee. Insolvency professionals ko register karta hai, un par nazar rakhta hai aur process ke detailed rules banata hai."
+ },
+ "nclt": {
+  "words": [
+   [
+    "Company Law",
+    "companies ke kanoon"
+   ],
+   [
+    "Tribunal",
+    "special adaalat"
+   ]
+  ],
+  "so": "IBC mein company ka insolvency case yahin admit aur decide hota hai. Order pasand nahi toh upar NCLAT."
+ },
+ "cirp": {
+  "words": [
+   [
+    "Corporate",
+    "company wala case"
+   ],
+   [
+    "Insolvency",
+    "karz na chuka paana"
+   ],
+   [
+    "Resolution",
+    "raasta nikaalna"
+   ],
+   [
+    "Process",
+    "step by step tareeka"
+   ]
+  ],
+  "so": "NCLT ne case liya, resolution professional ne company sambhali, creditors ne plan par vote kiya. Plan pass toh company zinda, nahi toh liquidation."
+ },
+ "ciirp": {
+  "words": [
+   [
+    "Creditor-Initiated",
+    "lender ne khud shuru kiya"
+   ],
+   [
+    "Insolvency",
+    "karz na chuka paana"
+   ],
+   [
+    "Resolution",
+    "raasta nikaalna"
+   ]
+  ],
+  "so": "CIRP ka court ke bahar wala raasta: company ka board kaam karta rehta hai, par resolution professional veto kar sakta hai. Dec 2026 tak laagu nahi."
+ },
+ "drt": {
+  "words": [
+   [
+    "Debts",
+    "bank ka baaki paisa"
+   ],
+   [
+    "Recovery",
+    "wapas vasoolna"
+   ],
+   [
+    "Tribunal",
+    "special adaalat"
+   ]
+  ],
+  "so": "Aam court mein saalon lagte hain, isliye banks ke loan vasooli cases ki alag adaalat. Sirf ₹20 lakh ya usse zyada ke claims."
+ },
+ "drat": {
+  "words": [
+   [
+    "Debts Recovery",
+    "baaki loan vasoolna"
+   ],
+   [
+    "Appellate",
+    "appeal sunne wali"
+   ],
+   [
+    "Tribunal",
+    "special adaalat"
+   ]
+  ],
+  "so": "DRT ka faisla galat laga toh bank ho ya borrower, appeal yahan hoti hai. Extra A matlab Appellate, ek manzil upar."
+ },
+ "sarfaesi": {
+  "words": [
+   [
+    "Securitisation",
+    "loans ko securities mein badalna"
+   ],
+   [
+    "Reconstruction",
+    "phanse loans ko sambhalna"
+   ],
+   [
+    "Enforcement",
+    "haq zor se laagu karna"
+   ],
+   [
+    "Security Interest",
+    "girvi rakhi property par haq"
+   ]
+  ],
+  "so": "Ghar girvi rakha aur EMI band? Secured lender court gaye bina property lekar bech sakta hai, yahi is Act ki asli taaqat hai."
+ },
+ "arc": {
+  "words": [
+   [
+    "Asset",
+    "yahan matlab phanse hue loans"
+   ],
+   [
+    "Reconstruction",
+    "dobara theek karna"
+   ]
+  ],
+  "so": "Bank apna kharab loan saste mein ARC ko bech deta hai aur aage badhta hai. Ab vasooli ka sirdard ARC ka hai."
+ },
+ "nof": {
+  "words": [
+   [
+    "Net",
+    "ghatane ke baad bacha"
+   ],
+   [
+    "Owned",
+    "apna, udhaar ka nahi"
+   ],
+   [
+    "Fund",
+    "company ka paisa"
+   ]
+  ],
+  "so": "Company ki jeb mein apna kitna paisa hai, losses ghatakar. NBFC ya ARC ka licence chahiye toh itna minimum dikhana padta hai."
+ },
+ "cersai": {
+  "words": [
+   [
+    "Central Registry",
+    "poore desh ka ek register"
+   ],
+   [
+    "Securitisation",
+    "loans ko securities mein badalna"
+   ],
+   [
+    "Security Interest",
+    "girvi cheez par lender ka haq"
+   ]
+  ],
+  "so": "Ek hi flat dikhakar teen banks se loan na le sake koi, isliye girvi property ka online register. CKYCR bhi yahi chalata hai."
+ },
+ "nabfid": {
+  "words": [
+   [
+    "Financing",
+    "lamba loan dena"
+   ],
+   [
+    "Infrastructure",
+    "sadak, bijli, port"
+   ],
+   [
+    "Development",
+    "desh ko aage badhana"
+   ]
+  ],
+  "so": "Sadak aur power plant ko lamba loan chahiye hota hai. Usi ke liye bana sarkari institution, jise RBI AIFI ke roop mein regulate karta hai."
+ },
+ "fsib": {
+  "words": [
+   [
+    "Financial Services Institutions",
+    "sarkari banks aur insurers"
+   ],
+   [
+    "Bureau",
+    "selection karne wala office"
+   ]
+  ],
+  "so": "Sarkari banks aur insurers ke top bosses ka interview board, naam yahi recommend karta hai. Pehle yeh kaam Banks Board Bureau karta tha."
+ },
+ "iba": {
+  "words": [
+   [
+    "Association",
+    "apni marzi se bana group"
+   ]
+  ],
+  "so": "Common issues par sab banks ki taraf se yahi baat rakhta hai. 1946 mein bana, Mumbai mein hai. Trap: yeh regulator nahi, banks ka voluntary group hai."
+ },
+ "saf": {
+  "words": [
+   [
+    "Supervisory",
+    "nigrani wala"
+   ],
+   [
+    "Action",
+    "kadam uthana"
+   ],
+   [
+    "Framework",
+    "niyamon ka dhaancha"
+   ]
+  ],
+  "so": "Urban co-operative banks ki purani warning system, PCA jaisi. 1 Apr 2025 se Tier 2, 3, 4 ke liye PCA aa gaya, Tier 1 ki alag monitoring."
+ },
+ "upi": {
+  "words": [
+   [
+    "Unified",
+    "sab banks ek saath jude"
+   ],
+   [
+    "Payments",
+    "paisa bhejna"
+   ],
+   [
+    "Interface",
+    "jodne wala system"
+   ]
+  ],
+  "so": "QR scan kiya aur paisa seedha ek bank account se doosre mein, din ho ya raat. Wallet mein pehle load karne ki zaroorat nahi."
+ },
+ "npci": {
+  "words": [
+   [
+    "Payments",
+    "paisa bhejne ka system"
+   ],
+   [
+    "Corporation",
+    "company, yeh wali not-for-profit"
+   ]
+  ],
+  "so": "UPI, RuPay, IMPS, NACH, sabke peeche yahi company hai. RBI aur IBA ne milkar promote kiya, aur yeh profit ke liye nahi bani."
+ },
+ "nipl": {
+  "words": [
+   [
+    "International",
+    "desh ke bahar wala kaam"
+   ]
+  ],
+  "so": "NPCI ka passport wala wing, jo UPI aur RuPay ko videsh le jaata hai taaki aap bahar bhi pay kar sakein. Pehla desh Bhutan."
+ },
+ "nbbl": {
+  "words": [
+   [
+    "Bharat BillPay",
+    "bijli, gas jaise bill bharna"
+   ]
+  ],
+  "so": "Bill payment sambhalne wali NPCI ki subsidiary, yaani uski apni chhoti company. BBPS, yaani aaj ka Bharat Connect, yahi chalati hai."
+ },
+ "nbsl": {
+  "words": [
+   [
+    "BHIM",
+    "NPCI ka apna UPI app"
+   ]
+  ],
+  "so": "NPCI ne BHIM app ke liye alag company bana di. App chalana aur use behtar banana iska kaam."
+ },
+ "ntsl": {
+  "words": [
+   [
+    "Tech Solutions",
+    "nayi technology ka kaam"
+   ]
+  ],
+  "so": "NPCI ka sabse naya wing, Nov 2026 mein announce hua. AI aur blockchain jaisi nayi tech par kaam karega."
+ },
+ "imps": {
+  "words": [
+   [
+    "Immediate",
+    "turant, usi waqt"
+   ],
+   [
+    "Payment Service",
+    "paisa bhejne ki seva"
+   ]
+  ],
+  "so": "UPI ke alawa turant bank transfer ka tareeka: mobile, net banking, ATM ya branch, din raat. Chalata NPCI hai, RBI nahi."
+ },
+ "neft": {
+  "words": [
+   [
+    "Electronic",
+    "bina cheque, online"
+   ],
+   [
+    "Funds Transfer",
+    "paisa bhejna"
+   ]
+  ],
+  "so": "Paisa turant nahi, har aadhe ghante ke batch mein jaata hai, jaise bus time par nikalti hai. Chhota ho ya bada, koi limit nahi."
+ },
+ "rtgs": {
+  "words": [
+   [
+    "Real Time",
+    "usi waqt, bina wait"
+   ],
+   [
+    "Gross",
+    "har payment alag se"
+   ],
+   [
+    "Settlement",
+    "hisaab pakka hona"
+   ]
+  ],
+  "so": "Badi rakam ki taxi: batch ka wait nahi, har payment akeli aur usi waqt settle. Minimum ₹2 lakh, maximum koi nahi."
+ },
+ "nach": {
+  "words": [
+   [
+    "Automated",
+    "apne aap hone wala"
+   ],
+   [
+    "Clearing House",
+    "payments nipatane ki jagah"
+   ]
+  ],
+  "so": "Har mahine SIP ya EMI apne aap kat jaati hai, aur company ki salary ek saath sabko aati hai. Dono ke peeche NACH hai."
+ },
+ "cts": {
+  "words": [
+   [
+    "Cheque",
+    "bank ko likhit payment order"
+   ],
+   [
+    "Truncation",
+    "kaagaz ka safar beech mein hi rokna"
+   ],
+   [
+    "System",
+    "poora tareeka"
+   ]
+  ],
+  "so": "Cheque ka kaagaz ab nahi ghoomta, sirf uski photo jaati hai. Isliye Oct 2025 se cheque usi din clear ho jaata hai."
+ },
+ "bbps": {
+  "words": [
+   [
+    "Bharat Bill Payment",
+    "desh bhar ke bill bharna"
+   ],
+   [
+    "System",
+    "ek common network"
+   ]
+  ],
+  "so": "Bijli, gas, phone, EMI, sab bill ek hi system se, chahe app koi bhi ho. Naya brand naam Bharat Connect."
+ },
+ "netc-fastag": {
+  "words": [
+   [
+    "Electronic",
+    "bina cash, apne aap"
+   ],
+   [
+    "Toll Collection",
+    "highway ka toll lena"
+   ]
+  ],
+  "so": "Gaadi ke sheeshe par FASTag sticker, toll gate ne RFID padha aur paisa linked account se kat gaya. Gaadi rokne ki zaroorat nahi."
+ },
+ "bhim": {
+  "words": [
+   [
+    "Interface",
+    "jodne wala system"
+   ],
+   [
+    "Money",
+    "paisa bhejna aur lena"
+   ]
+  ],
+  "so": "NPCI ka apna UPI app, Dec 2016 mein aaya. UPI system hai, BHIM us par chalne wala ek app."
+ },
+ "ppi": {
+  "words": [
+   [
+    "Prepaid",
+    "pehle paisa daalo"
+   ],
+   [
+    "Payment",
+    "baad mein kharch karo"
+   ],
+   [
+    "Instrument",
+    "wallet ya card"
+   ]
+  ],
+  "so": "Pehle load, phir kharch: mobile wallet, gift card, metro card. Full-KYC mein ₹2 lakh tak, small aur gift mein ₹10,000."
+ },
+ "pa-types": {
+  "words": [
+   [
+    "Payment Aggregator",
+    "dukaan ke liye payment jutane wala"
+   ],
+   [
+    "Cross Border",
+    "desh ke bahar wali payment"
+   ],
+   [
+    "Physical",
+    "saamne card aur machine"
+   ],
+   [
+    "Online",
+    "internet par payment"
+   ]
+  ],
+  "so": "Aggregator ek hi kaam karta hai, bas jagah alag: CB border paar, P dukaan ke counter par, O online. CB mein ₹25 lakh per transaction."
+ },
+ "mdr": {
+  "words": [
+   [
+    "Merchant",
+    "dukaan chalane wala"
+   ],
+   [
+    "Discount",
+    "payment mein se katne wala"
+   ],
+   [
+    "Rate",
+    "bill ka percentage"
+   ]
+  ],
+  "so": "Aapne ₹1,000 card se diye, dukaandaar ko thoda kam mila. Jo beech mein kata, woh bank ki MDR fee hai."
+ },
+ "fip-fiu": {
+  "words": [
+   [
+    "Provider",
+    "jiske paas data hai"
+   ],
+   [
+    "User",
+    "jise data chahiye"
+   ],
+   [
+    "Financial Information",
+    "aapka bank wala data"
+   ]
+  ],
+  "so": "Loan chahiye toh aapka bank FIP hai aur lender FIU. Data ek se doosre tak tabhi jaata hai jab aap haan bolein."
+ },
+ "cbdc": {
+  "words": [
+   [
+    "Central Bank",
+    "RBI ne jaari kiya"
+   ],
+   [
+    "Digital",
+    "phone mein rehne wala"
+   ],
+   [
+    "Currency",
+    "asli legal paisa"
+   ]
+  ],
+  "so": "RBI ka note, bas kaagaz ki jagah digital, aur utna hi legal tender. e₹-R public ke liye, e₹-W banks ke bade settlement ke liye."
+ },
+ "cpfir": {
+  "words": [
+   [
+    "Central",
+    "sabka ek jagah"
+   ],
+   [
+    "Payments Fraud",
+    "paise ki online thagi"
+   ],
+   [
+    "Registry",
+    "record ka register"
+   ]
+  ],
+  "so": "Har payment fraud ki entry yahan hoti hai, taaki RBI pattern pakad sake. Bank ya payment firm ko 7 calendar days mein batana zaroori."
+ },
+ "pss-act": {
+  "words": [
+   [
+    "Payment",
+    "paisa bhejna"
+   ],
+   [
+    "Settlement",
+    "hisaab pakka hona"
+   ],
+   [
+    "Systems",
+    "dono chalane wale networks"
+   ],
+   [
+    "Act",
+    "Parliament ka kanoon"
+   ]
+  ],
+  "so": "India mein payment system chalana hai toh RBI ki permission lo, yeh taaqat RBI ko isi 2007 ke Act ne di."
+ },
+ "sebi": {
+  "words": [
+   [
+    "Securities",
+    "shares aur bonds"
+   ],
+   [
+    "Exchange",
+    "jahan yeh kharide beche jaate hain"
+   ],
+   [
+    "Board",
+    "nazar rakhne wali sanstha"
+   ]
+  ],
+  "so": "Share bazaar ka police aur referee. Stock exchange, broker, mutual fund sab iske under, taaki investor ke saath dhokha na ho."
+ },
+ "irdai": {
+  "words": [
+   [
+    "Insurance",
+    "beema, nuksaan ka cover"
+   ],
+   [
+    "Regulatory",
+    "rules banane wala"
+   ],
+   [
+    "Development",
+    "sector ko badhane wala"
+   ],
+   [
+    "Authority",
+    "power wali sanstha"
+   ]
+  ],
+  "so": "Life ho ya general, insurance company ko licence yahi deta hai aur policyholder ka dhyan rakhta hai. HQ Hyderabad, Mumbai nahi."
+ },
+ "pfrda": {
+  "words": [
+   [
+    "Pension Fund",
+    "budhape ke liye jama paisa"
+   ],
+   [
+    "Regulatory",
+    "rules banane wala"
+   ],
+   [
+    "Development",
+    "sector ko badhane wala"
+   ],
+   [
+    "Authority",
+    "power wali sanstha"
+   ]
+  ],
+  "so": "Budhape ke paise ka regulator. NPS aur Atal Pension Yojana dono iske under hain."
+ },
+ "ifsca": {
+  "words": [
+   [
+    "International",
+    "videshi customers wale"
+   ],
+   [
+    "Financial Services Centres",
+    "finance ke special zones"
+   ],
+   [
+    "Authority",
+    "power wali sanstha"
+   ]
+  ],
+  "so": "GIFT City ke andar RBI, SEBI, IRDAI aur PFRDA ke bajaye ek hi regulator, yahi. Firm ko chaar darwaze nahi khatkhatane padte."
+ },
+ "ifsc-gift": {
+  "words": [
+   [
+    "International",
+    "videshi customers ke liye"
+   ],
+   [
+    "Financial Services Centre",
+    "finance ka special zone"
+   ],
+   [
+    "Tec-City",
+    "technology wala naya sheher"
+   ]
+  ],
+  "so": "India ke andar ek zone jahan kaam foreign currency mein aur global rules par hota hai. Pehla aisa zone Gandhinagar ka GIFT City."
+ },
+ "nabard": {
+  "words": [
+   [
+    "Agriculture",
+    "kheti kisani"
+   ],
+   [
+    "Rural",
+    "gaon ka"
+   ],
+   [
+    "Development",
+    "aage badhana"
+   ]
+  ],
+  "so": "Kisan ko aam taur par seedha nahi, kisan ko loan dene wale banks ko paisa deta hai. Gaon ki sadak jaisi infrastructure bhi fund karta hai."
+ },
+ "sidbi": {
+  "words": [
+   [
+    "Small Industries",
+    "chhote karkhane, MSMEs"
+   ],
+   [
+    "Development",
+    "aage badhana"
+   ]
+  ],
+  "so": "Jo kaam kheti ke liye NABARD karta hai, wahi MSMEs ke liye SIDBI. HQ Lucknow, aur MUDRA isi ki subsidiary hai."
+ },
+ "nhb": {
+  "words": [
+   [
+    "Housing",
+    "ghar aur home loan"
+   ]
+  ],
+  "so": "Home loan companies ko refinance aur supervise karta hai. Trap: HFCs ka regulation 2019 mein iske haath se RBI ke paas chala gaya."
+ },
+ "aifi": {
+  "words": [
+   [
+    "All-India",
+    "poore desh ke liye"
+   ],
+   [
+    "Financial Institution",
+    "paisa dene wali sanstha"
+   ]
+  ],
+  "so": "Paanch bade development lenders jo RBI ke under hain: EXIM Bank, NABARD, SIDBI, NHB aur NaBFID. Ek sector, ek specialist."
+ },
+ "dfi": {
+  "words": [
+   [
+    "Development",
+    "desh ko aage badhana"
+   ],
+   [
+    "Finance",
+    "lamba loan"
+   ],
+   [
+    "Institution",
+    "sarkari support wali sanstha"
+   ]
+  ],
+  "so": "Infrastructure jaise project mein paisa der se lautega, toh normal bank kam loan deta hai. Us gap ko NaBFID jaisi DFI bharti hai."
+ },
+ "fsdc": {
+  "words": [
+   [
+    "Financial Stability",
+    "system hile nahi"
+   ],
+   [
+    "Development",
+    "aage badhana"
+   ],
+   [
+    "Council",
+    "sabke baithne ki table"
+   ]
+  ],
+  "so": "Finance Minister aur RBI, SEBI, IRDAI, PFRDA ke heads ek table par, taaki poora system stable rahe. Sub-committee RBI Governor chair karte hain."
+ },
+ "nfra": {
+  "words": [
+   [
+    "Financial Reporting",
+    "company ke accounts batana"
+   ],
+   [
+    "Authority",
+    "power wali sanstha"
+   ]
+  ],
+  "so": "Auditor company ko check karta hai, par auditor ko kaun check kare? Badi companies ke auditors par nazar yahi rakhta hai."
+ },
+ "ccil": {
+  "words": [
+   [
+    "Clearing",
+    "len den ka hisaab nipatana"
+   ],
+   [
+    "Corporation",
+    "company ke roop mein"
+   ]
+  ],
+  "so": "G-sec ka sauda hua aur ek party mukar gayi toh? CCIL beech mein khada hota hai, isliye doosre ko nuksaan nahi hota."
+ },
+ "ccp": {
+  "words": [
+   [
+    "Central",
+    "beech mein khada"
+   ],
+   [
+    "Counter Party",
+    "saude ki doosri taraf"
+   ]
+  ],
+  "so": "Har buyer ke liye seller, har seller ke liye buyer, toh ek side fail ho bhi jaye deal poori hoti hai. India mein yeh kaam CCIL ka."
+ },
+ "nds-om": {
+  "words": [
+   [
+    "Negotiated Dealing",
+    "sauda tay karna"
+   ],
+   [
+    "Order Matching",
+    "buyer aur seller ko milana"
+   ]
+  ],
+  "so": "G-sec kharidne bechne ki screen jahan saamne wale ka naam nahi dikhta. RBI ke liye ise CCIL chalata hai."
+ },
+ "treps": {
+  "words": [
+   [
+    "Tri Party",
+    "teen log shamil"
+   ],
+   [
+    "Repo",
+    "securities dekar short loan"
+   ],
+   [
+    "Dealing System",
+    "sauda karne ka platform"
+   ]
+  ],
+  "so": "Ek udhaar leta hai, ek deta hai, aur teesra CCIL collateral pakadkar guarantee deta hai. Isliye naam mein Tri."
+ },
+ "fimmda": {
+  "words": [
+   [
+    "Fixed Income",
+    "tay byaaj wale bonds"
+   ],
+   [
+    "Money Market",
+    "short-term udhaar ka bazaar"
+   ],
+   [
+    "Derivatives",
+    "doosre asset par tiki deals"
+   ],
+   [
+    "Association",
+    "members ka group"
+   ]
+  ],
+  "so": "Bond aur money market walon ka apna club, jo market ke tareeke tay karta hai. May 2025 mein RBI ne SRO maana."
+ },
+ "fbil": {
+  "words": [
+   [
+    "Financial Benchmarks",
+    "sabke liye reference rates"
+   ]
+  ],
+  "so": "Sab log jis reference rate par deal karte hain, usse nikaalta kaun hai? Yahi independent company, rupee reference rate samet."
+ },
+ "fedai": {
+  "words": [
+   [
+    "Foreign Exchange",
+    "videshi currency"
+   ],
+   [
+    "Dealers",
+    "kharidne bechne wale banks"
+   ],
+   [
+    "Association",
+    "members ka group"
+   ]
+  ],
+  "so": "Forex ka kaam karne wale banks ka group, jo customers aur aapas ke kaam ke rules banata hai. Jan 2026 mein RBI ne SRO maana."
+ },
+ "sro": {
+  "words": [
+   [
+    "Self",
+    "khud apne liye"
+   ],
+   [
+    "Regulatory",
+    "rules banane wala"
+   ],
+   [
+    "Organisation",
+    "industry ki sanstha"
+   ]
+  ],
+  "so": "Class ka monitor: industry ki apni body jo members par rules lagati hai, par regulator ke dhaanche ke andar. Example: FIMMDA aur FEDAI."
+ },
+ "g-sec": {
+  "words": [
+   [
+    "Government",
+    "Centre ya State sarkar"
+   ],
+   [
+    "Security",
+    "udhaar ka kaagaz"
+   ]
+  ],
+  "so": "Sarkar ko udhaar do, badle mein yeh bond ya bill lo. Sarkar ke doobne ka risk lagbhag nahi, isliye banks ise khoob rakhte hain."
+ },
+ "t-bill": {
+  "words": [
+   [
+    "Treasury",
+    "sarkar ka khazana"
+   ],
+   [
+    "Bill",
+    "chhote time ka udhaar"
+   ]
+  ],
+  "so": "Sarkar ka ek saal se kam ka udhaar: 91, 182 ya 364 days. Byaaj nahi milta, sasta khareedte hain aur baad mein poori face value wapas milti hai."
+ },
+ "sdl": {
+  "words": [
+   [
+    "State",
+    "rajya sarkar"
+   ],
+   [
+    "Development Loan",
+    "market se liya udhaar"
+   ]
+  ],
+  "so": "State government ka G-sec: rajya ko market se paisa chahiye toh yahi bond nikaalta hai. RBI ab ise SGS bolta hai."
+ },
+ "cmb": {
+  "words": [
+   [
+    "Cash",
+    "nakad paisa"
+   ],
+   [
+    "Management",
+    "kami ko sambhalna"
+   ],
+   [
+    "Bill",
+    "chhote time ka udhaar"
+   ]
+  ],
+  "so": "Sarkar ki jeb kuch din ke liye khaali, toh yeh bill. Chalta T-bill jaisa hi hai, bas 91 days se kam ka."
+ },
+ "cp": {
+  "words": [
+   [
+    "Commercial",
+    "company ka business wala"
+   ],
+   [
+    "Paper",
+    "vaade ka kaagaz"
+   ]
+  ],
+  "so": "Company ka bina kuch girvi rakhe kiya vaada: \"paisa do, ek saal ke andar lauta dungi\". Minimum ₹5 lakh, 7 days se 1 year."
+ },
+ "cd": {
+  "words": [
+   [
+    "Certificate",
+    "likha hua saboot"
+   ],
+   [
+    "Deposit",
+    "bank mein rakha paisa"
+   ]
+  ],
+  "so": "FD jaisa, par ek twist: maturity se pehle kisi aur ko bech sakte hain. Yeh bank nikaalta hai, CP company nikaalti hai."
+ },
+ "sgb": {
+  "words": [
+   [
+    "Sovereign",
+    "sarkar ki guarantee wala"
+   ],
+   [
+    "Gold",
+    "sone ke daam se juda"
+   ],
+   [
+    "Bond",
+    "udhaar ka kaagaz"
+   ]
+  ],
+  "so": "Sona kaagaz par: daam gold ke saath chalta hai, upar se 2.5% byaaj, aur locker ki tension nahi. Feb 2024 ke baad nayi tranche nahi."
+ },
+ "aif": {
+  "words": [
+   [
+    "Alternative",
+    "aam shares se hatkar"
+   ],
+   [
+    "Investment Fund",
+    "logon ka jama kiya paisa"
+   ]
+  ],
+  "so": "Mutual fund sabke liye hai, AIF zyada tar bade investors ke liye. Paisa start-ups ya private equity jaisi jagah jaata hai, SEBI ki nazar mein."
+ },
+ "reit": {
+  "words": [
+   [
+    "Real Estate",
+    "office building jaisi property"
+   ],
+   [
+    "Investment",
+    "paisa lagana"
+   ],
+   [
+    "Trust",
+    "sabki taraf se maalik"
+   ]
+  ],
+  "so": "Poora office tower nahi khareed sakte? Uski ek unit stock exchange se lijiye aur kiraye ka hissa paaiye."
+ },
+ "invit": {
+  "words": [
+   [
+    "Infrastructure",
+    "sadak, power lines"
+   ],
+   [
+    "Investment",
+    "paisa lagana"
+   ],
+   [
+    "Trust",
+    "sabki taraf se maalik"
+   ]
+  ],
+  "so": "REIT ka bhai, bas building ki jagah highway aur power line. Jo kamai hoti hai, uska zyada tar hissa investors ko."
+ },
+ "pms": {
+  "words": [
+   [
+    "Portfolio",
+    "aapke saare investments"
+   ],
+   [
+    "Management",
+    "expert ka sambhalna"
+   ],
+   [
+    "Services",
+    "paise lekar di seva"
+   ]
+  ],
+  "so": "Mutual fund mein sabka paisa ek thali mein. PMS mein manager sirf aapka paisa, aapke contract ke hisaab se lagata hai."
+ },
+ "scores": {
+  "words": [
+   [
+    "Complaints",
+    "investor ki shikayat"
+   ],
+   [
+    "Redress",
+    "shikayat ka hal"
+   ],
+   [
+    "System",
+    "online portal"
+   ]
+  ],
+  "so": "Broker ya listed company ne pareshan kiya? SEBI ke is portal par complaint daaliye aur uska status dekhiye. Target 21 days mein hal ka hai."
+ },
+ "ipo": {
+  "words": [
+   [
+    "Initial",
+    "pehli baar"
+   ],
+   [
+    "Public",
+    "aam logon ke liye"
+   ],
+   [
+    "Offering",
+    "shares bechna"
+   ]
+  ],
+  "so": "Company pehli baar public ko shares bechti hai, phir listing. Fresh issue ka paisa company ko, offer for sale ka paisa purane maalikon ko."
+ },
+ "fpi": {
+  "words": [
+   [
+    "Foreign",
+    "videsh ka"
+   ],
+   [
+    "Portfolio",
+    "shares aur bonds ka collection"
+   ],
+   [
+    "Investor",
+    "paisa lagane wala"
+   ]
+  ],
+  "so": "Videshi fund jo Indian shares ya bonds mein paisa lagata hai, company chalane nahi aata. Control nahi chahiye, yahi FDI se fark."
+ },
+ "nps": {
+  "words": [
+   [
+    "Pension",
+    "retirement ke baad ki income"
+   ],
+   [
+    "System",
+    "pension bachane ki vyavastha, PFRDA ke under"
+   ]
+  ],
+  "so": "Kaam karte waqt paisa daaliye, woh market mein lagta hai, aur retire hone par kuch paisa ek saath aur baaki se pension milti hai. Bachchon ke liye bhi hai: NPS Vatsalya."
+ },
+ "ups": {
+  "words": [
+   [
+    "Unified",
+    "NPS ke andar juda option"
+   ],
+   [
+    "Pension",
+    "retirement ke baad ki income"
+   ]
+  ],
+  "so": "Central employees ka darr tha ki market gira toh pension giregi. UPS fixed pension deta hai: 25 saal service par average basic pay ka 50%."
+ },
+ "apy": {
+  "words": [
+   [
+    "Pension Yojana",
+    "budhape ki income ki scheme"
+   ]
+  ],
+  "so": "Mazdoor ya rehdi wale ko company pension nahi deti. Yahan 18 se 40 ki umar mein judiye, har mahine thoda daaliye, budhape mein fixed pension milegi."
+ },
+ "ppf": {
+  "words": [
+   [
+    "Public",
+    "koi bhi resident individual"
+   ],
+   [
+    "Provident",
+    "bhavishya ke liye bachaya hua"
+   ],
+   [
+    "Fund",
+    "jama paisa"
+   ]
+  ],
+  "so": "15 saal ka sarkari gullak, tax benefit ke saath. Naukri wala hona zaroori nahi, post office ya bank mein khol lijiye."
+ },
+ "ssy": {
+  "words": [
+   [
+    "Sukanya",
+    "beti, ladki"
+   ],
+   [
+    "Samriddhi",
+    "khushhaali, tarakki"
+   ],
+   [
+    "Yojana",
+    "sarkari scheme"
+   ]
+  ],
+  "so": "Beti ke naam par parent ya guardian ka khola savings account, uski padhai aur shaadi ke liye."
+ },
+ "scss": {
+  "words": [
+   [
+    "Senior Citizens",
+    "60 saal ya upar wale"
+   ],
+   [
+    "Savings",
+    "bachat ka paisa"
+   ]
+  ],
+  "so": "Retirement ka paisa yahan rakhiye, har quarter byaaj haath mein. 5 saal ki scheme, 60 ki umar se; retire ho chuke log 55 se."
+ },
+ "nsc": {
+  "words": [
+   [
+    "Savings",
+    "bachat ka paisa"
+   ],
+   [
+    "Certificate",
+    "jama paise ka kaagaz"
+   ]
+  ],
+  "so": "Post office se 5 saal ka certificate lijiye, tax benefit bhi. Byaaj beech mein nahi aata, maturity par ek saath milta hai."
+ },
+ "kvp": {
+  "words": [
+   [
+    "Kisan",
+    "kheti karne wala"
+   ],
+   [
+    "Vikas",
+    "tarakki, badhna"
+   ],
+   [
+    "Patra",
+    "certificate, kaagaz"
+   ]
+  ],
+  "so": "Ek hi vaada: paisa double, 7.5% par 115 months mein. Post office aur authorised banks mein milta hai."
+ },
+ "mis": {
+  "words": [
+   [
+    "Monthly",
+    "har mahine"
+   ],
+   [
+    "Income",
+    "haath mein aane wala byaaj"
+   ]
+  ],
+  "so": "Post office mein ek baar badi rakam rakhiye, har mahine byaaj lijiye. Jinhe regular kharcha chahiye, unke kaam ka."
+ },
+ "gdp": {
+  "words": [
+   [
+    "Gross",
+    "bina kuch ghataye total"
+   ],
+   [
+    "Domestic",
+    "desh ki seema ke andar"
+   ],
+   [
+    "Product",
+    "bana hua saaman aur services"
+   ]
+  ],
+  "so": "Saal bhar mein India ke andar jo final saaman aur services bane, unki total value. Economy ka size isi se naapte hain."
+ },
+ "gva": {
+  "words": [
+   [
+    "Gross",
+    "bina kuch ghataye total"
+   ],
+   [
+    "Value",
+    "keemat, rupaye mein"
+   ],
+   [
+    "Added",
+    "apni taraf se jodi hui"
+   ]
+  ],
+  "so": "Baker ne ₹60 ka maal lekar ₹100 ki bread bechi, toh uska GVA ₹40. Sab sectors ka GVA jod kar taxes aur subsidies adjust kijiye, toh GDP milta hai."
+ },
+ "real-gdp": {
+  "words": [
+   [
+    "Constant Prices",
+    "ek purane saal ke fixed daam"
+   ]
+  ],
+  "so": "Bread mehngi hui ya sach mein zyada bani? Daam fixed maan lein toh asli growth dikhti hai, aur news wali \"GDP growth\" yahi hai."
+ },
+ "nominal-gdp": {
+  "words": [
+   [
+    "Current Prices",
+    "aaj ke bazaar ke daam"
+   ]
+  ],
+  "so": "Aaj ke daam par GDP, mehngai shamil. Economy ka size, rank aur deficit ka GDP ratio isi se nikalta hai."
+ },
+ "mospi": {
+  "words": [
+   [
+    "Statistics",
+    "desh ke aankde"
+   ],
+   [
+    "Programme Implementation",
+    "schemes ka zameen par chalna"
+   ]
+  ],
+  "so": "GDP, CPI, IIP, PLFS: exam ke zyada tar data ka ghar yahi ministry hai. Kaam iska wing NSO karta hai."
+ },
+ "nso": {
+  "words": [
+   [
+    "Statistics",
+    "desh ke aankde"
+   ],
+   [
+    "Office",
+    "kaam karne wala daftar"
+   ]
+  ],
+  "so": "MoSPI ka woh haath jo sach mein ginti karta hai. GDP estimates aur IIP yahin se nikalte hain."
+ },
+ "ppp": {
+  "words": [
+   [
+    "Purchasing Power",
+    "paise se kitna kharid sako"
+   ],
+   [
+    "Parity",
+    "barabar hona"
+   ]
+  ],
+  "so": "Wahi thali India mein sasti, America mein mehngi. PPP is fark ko hisaab mein leta hai, isliye India ki rank PPP mein upar aati hai."
+ },
+ "iip": {
+  "words": [
+   [
+    "Index",
+    "badlaav naapne wala number"
+   ],
+   [
+    "Industrial",
+    "factory, mines aur bijli"
+   ],
+   [
+    "Production",
+    "kitna bana"
+   ]
+  ],
+  "so": "Factories, mines aur utilities ne base year ke mukable kitna banaya, har mahine ka report card. Sabse bada weight manufacturing ka."
+ },
+ "dpiit": {
+  "words": [
+   [
+    "Promotion of Industry",
+    "udyog ko badhava dena"
+   ],
+   [
+    "Internal Trade",
+    "desh ke andar ka vyapaar"
+   ]
+  ],
+  "so": "Commerce Ministry ka department jo FDI policy dekhta hai. Trap: WPI aur Core Industries index bhi isi ka office nikaalta hai, NSO nahi."
+ },
+ "wpi": {
+  "words": [
+   [
+    "Wholesale",
+    "thok bazaar"
+   ],
+   [
+    "Price",
+    "saaman ka daam"
+   ],
+   [
+    "Index",
+    "badlaav naapne wala number"
+   ]
+  ],
+  "so": "Dukaan tak pahunchne se pehle, thok mein daam kitne badhe. Common trap: RBI ka target CPI hai, WPI nahi."
+ },
+ "plfs": {
+  "words": [
+   [
+    "Periodic",
+    "baar baar, tay time par"
+   ],
+   [
+    "Labour Force",
+    "kaam karne ya dhoondhne wale"
+   ],
+   [
+    "Survey",
+    "ghar ghar poochna"
+   ]
+  ],
+  "so": "Kitne log berozgaar hain, yeh ghar ghar jaakar MoSPI poochta hai. Monthly bulletin 15 saal se upar walon ka, pichhle 7 days ke kaam par."
+ },
+ "lfpr": {
+  "words": [
+   [
+    "Labour Force",
+    "kaam karne ya dhoondhne wale"
+   ],
+   [
+    "Participation",
+    "hissa lena"
+   ],
+   [
+    "Rate",
+    "kitne percent log"
+   ]
+  ],
+  "so": "100 logon mein se kitne kaam kar rahe hain ya dhoondh rahe hain. Jo ghar baithe hain aur dhoondh bhi nahi rahe, woh bahar."
+ },
+ "capex": {
+  "words": [
+   [
+    "Capital",
+    "lambe time ki cheez par"
+   ],
+   [
+    "Expenditure",
+    "sarkari kharcha"
+   ]
+  ],
+  "so": "Sarkar ka woh kharcha jo sadak ya railway jaisi saalon chalne wali cheez banata hai. Roz ke kharche se behtar maana jaata hai, kyunki aage growth deta hai."
+ },
+ "budget-estimates": {
+  "words": [
+   [
+    "Budget",
+    "agle saal ka plan"
+   ],
+   [
+    "Estimates",
+    "andaze wale figures"
+   ]
+  ],
+  "so": "Saal shuru hone se pehle ka plan: itna kamayenge, itna kharch karenge. Parliament mein sabse pehle yahi number aate hain."
+ },
+ "revised-estimates": {
+  "words": [
+   [
+    "Revised",
+    "beech mein sudhara hua"
+   ],
+   [
+    "Estimates",
+    "andaze wale figures"
+   ]
+  ],
+  "so": "Saal chal raha hai aur asli haal dikh gaya, toh Budget Estimates ko sudhaarkar naya number banta hai. Agle Budget ke saath aata hai."
+ },
+ "cga": {
+  "words": [
+   [
+    "Controller",
+    "hisaab sambhalne wala"
+   ],
+   [
+    "Accounts",
+    "aamdani aur kharche ka khaata"
+   ]
+  ],
+  "so": "Union Government ka munshi, jo har mahine batata hai fiscal deficit kahan tak pahuncha. CAG audit karta hai, CGA khaata likhta hai."
+ },
+ "gst": {
+  "words": [
+   [
+    "Goods",
+    "saaman, jaise kapde"
+   ],
+   [
+    "Services",
+    "seva, jaise phone ya hotel"
+   ],
+   [
+    "Tax",
+    "sarkar ka hissa"
+   ]
+  ],
+  "so": "Pehle service tax, excise, VAT, sab alag alag. Ab poore desh mein ek tax, jo Centre aur States baant lete hain."
+ },
+ "cad": {
+  "words": [
+   [
+    "Current Account",
+    "saaman, services aur remittance ka khaata"
+   ],
+   [
+    "Deficit",
+    "kamai se zyada kharcha"
+   ]
+  ],
+  "so": "India ne duniya ko jitna paisa diya, wahan se usse kam aaya. Yeh gap FDI jaise inflows ya forex reserves se bharta hai."
+ },
+ "fdi": {
+  "words": [
+   [
+    "Foreign",
+    "videsh ka"
+   ],
+   [
+    "Direct",
+    "business mein seedha hissa"
+   ],
+   [
+    "Investment",
+    "paisa lagana"
+   ]
+  ],
+  "so": "Videshi investor business mein lamba hissa lene aaya hai: unlisted company mein shares, ya listed mein 10% ya zyada. Listed company mein isse kam ho toh woh portfolio investment hai."
+ },
+ "fta": {
+  "words": [
+   [
+    "Free Trade",
+    "kam ya zero import duty"
+   ],
+   [
+    "Agreement",
+    "deshon ka samjhauta"
+   ]
+  ],
+  "so": "Do deshon ka vaada: tum mere saaman par tax kam karo, main tumhare par. CEPA, TEPA, CETA isi ke alag alag naam hain."
+ },
+ "cepa": {
+  "words": [
+   [
+    "Comprehensive",
+    "sab kuch cover karne wala"
+   ],
+   [
+    "Economic Partnership",
+    "vyapaar mein saajhedari"
+   ],
+   [
+    "Agreement",
+    "deshon ka samjhauta"
+   ]
+  ],
+  "so": "Bada FTA, jisme goods ke saath services aur investment bhi. India ne yeh UAE aur Oman ke saath kiya hai."
+ },
+ "cecpa": {
+  "words": [
+   [
+    "Comprehensive",
+    "sab kuch cover karne wala"
+   ],
+   [
+    "Economic Cooperation",
+    "vyapaar mein saath dena"
+   ],
+   [
+    "Partnership",
+    "saath milkar chalna"
+   ]
+  ],
+  "so": "CEPA mein ek extra C dikhe toh seedha Mauritius. India ka yeh trade deal 1 Apr 2021 se chal raha hai."
+ },
+ "ecta": {
+  "words": [
+   [
+    "Economic Cooperation",
+    "vyapaar mein saath dena"
+   ],
+   [
+    "Trade Agreement",
+    "deshon ka vyapaar samjhauta"
+   ]
+  ],
+  "so": "Australia wala trade deal, Dec 2022 se laagu. Zyada tar goods par duty kam hui, aur bada deal CECA abhi baat mein hai."
+ },
+ "tepa": {
+  "words": [
+   [
+    "Trade",
+    "kharidna bechna"
+   ],
+   [
+    "Economic Partnership",
+    "paise wali saajhedari"
+   ],
+   [
+    "Agreement",
+    "deshon ka samjhauta"
+   ]
+  ],
+  "so": "Switzerland, Norway, Iceland aur Liechtenstein, yaani EFTA ke saath deal. Khaas baat: unhone India mein investment ka commitment bhi diya."
+ },
+ "ceta": {
+  "words": [
+   [
+    "Comprehensive",
+    "sab kuch cover karne wala"
+   ],
+   [
+    "Economic and Trade",
+    "paisa aur vyapaar dono"
+   ],
+   [
+    "Agreement",
+    "deshon ka samjhauta"
+   ]
+  ],
+  "so": "UK wala trade deal, 15 Jul 2026 se laagu. Milta julta naam TEPA hai: woh EFTA ka, CETA UK ka."
+ },
+ "stt": {
+  "words": [
+   [
+    "Securities",
+    "shares, futures, options"
+   ],
+   [
+    "Transaction",
+    "har sauda"
+   ],
+   [
+    "Tax",
+    "sarkar ka hissa"
+   ]
+  ],
+  "so": "Share ka sauda hua aur tax usi waqt kat gaya. Delivery mein buyer aur seller dono dete hain, futures aur options mein sirf bechne par."
+ },
+ "mat": {
+  "words": [
+   [
+    "Minimum",
+    "kam se kam itna toh"
+   ],
+   [
+    "Alternate",
+    "normal tax ke badle"
+   ],
+   [
+    "Tax",
+    "sarkar ka hissa"
+   ]
+  ],
+  "so": "Company accounts mein munafa dikhaye par deductions se tax lagbhag zero kar le? Tab bhi kam se kam MAT dena padta hai, 1 Apr 2026 se 14%."
+ },
+ "tcs": {
+  "words": [
+   [
+    "Collected",
+    "buyer se liya gaya"
+   ],
+   [
+    "Source",
+    "sauda hote hi"
+   ],
+   [
+    "Tax",
+    "sarkar ka hissa"
+   ]
+  ],
+  "so": "Foreign tour package liya toh agent ne upar se TCS joda. Paisa gaya nahi, apne income tax mein adjust kar lo."
+ },
+ "pmjdy": {
+  "words": [
+   [
+    "Jan",
+    "aam log"
+   ],
+   [
+    "Dhan",
+    "paisa, daulat"
+   ],
+   [
+    "Yojana",
+    "sarkari scheme"
+   ]
+  ],
+  "so": "Jiske paas bank account nahi, uska zero balance account khulta hai, RuPay card, accident cover aur overdraft ke saath. Sarkari benefit seedha isi mein aata hai."
+ },
+ "pmjjby": {
+  "words": [
+   [
+    "Jeevan Jyoti",
+    "zindagi ki roshni"
+   ],
+   [
+    "Bima",
+    "insurance, beema cover"
+   ],
+   [
+    "Yojana",
+    "sarkari scheme"
+   ]
+  ],
+  "so": "Jeevan matlab life: maut kisi bhi wajah se ho, family ko ₹2 lakh. Premium ₹436 saal ka, age 18 se 50."
+ },
+ "pmsby": {
+  "words": [
+   [
+    "Suraksha",
+    "safety, hifaazat"
+   ],
+   [
+    "Bima",
+    "insurance, beema cover"
+   ],
+   [
+    "Yojana",
+    "sarkari scheme"
+   ]
+  ],
+  "so": "Suraksha matlab accident: paisa tabhi jab accident se maut ya disability ho. Premium bas ₹20 saal ka, age 18 se 70."
+ },
+ "mudra": {
+  "words": [
+   [
+    "Micro Units",
+    "bahut chhote business"
+   ],
+   [
+    "Development",
+    "aage badhana"
+   ],
+   [
+    "Refinance",
+    "lender ko peeche se paisa dena"
+   ]
+  ],
+  "so": "Trap: MUDRA khud aapko loan nahi deta, banks aur NBFCs ko paisa deta hai. Woh aage bina collateral loan dete hain, Shishu se Tarun Plus tak."
+ },
+ "cgfmu": {
+  "words": [
+   [
+    "Credit Guarantee",
+    "loan ki zamaanat"
+   ],
+   [
+    "Fund",
+    "alag rakha hua paisa"
+   ],
+   [
+    "Micro Units",
+    "bahut chhote business"
+   ]
+  ],
+  "so": "Chhote dukaandaar ke paas girvi rakhne ko kuch nahi. Loan dooba toh nuksaan ka hissa yeh fund uthata hai, isliye bank bina darr ke deta hai."
+ },
+ "pm-svanidhi": {
+  "words": [
+   [
+    "Street Vendor",
+    "thele, rehdi wala"
+   ],
+   [
+    "AtmaNirbhar",
+    "apne dam par khada"
+   ],
+   [
+    "Nidhi",
+    "fund, paisa"
+   ]
+  ],
+  "so": "Thele wale ko chhota working capital loan. Time par chukaya toh agla loan bada, aur saath mein digital payment ki aadat."
+ },
+ "pm-kisan": {
+  "words": [
+   [
+    "Kisan",
+    "kheti karne wala"
+   ],
+   [
+    "Samman",
+    "izzat, respect"
+   ],
+   [
+    "Nidhi",
+    "fund, paisa"
+   ]
+  ],
+  "so": "Kisan family ke account mein seedha ₹6,000 saal ka, 3 kiston mein. Poora paisa Centre deta hai."
+ },
+ "pmfby": {
+  "words": [
+   [
+    "Fasal",
+    "kheti ki crop"
+   ],
+   [
+    "Bima",
+    "insurance, beema cover"
+   ],
+   [
+    "Yojana",
+    "sarkari scheme"
+   ]
+  ],
+  "so": "Baadh ya sookhe mein fasal gayi toh kisan ko paisa. Kisan chhota sa premium deta hai, baaki Centre aur States."
+ },
+ "kcc": {
+  "words": [
+   [
+    "Kisan",
+    "kheti karne wala"
+   ],
+   [
+    "Credit",
+    "udhaar ki limit"
+   ],
+   [
+    "Card",
+    "baar baar use karne wala"
+   ]
+  ],
+  "so": "Beej aur khaad ke liye saahukaar ke paas kyun jaana? Bank se sasti credit line, aur byaaj ka kuch hissa sarkar bharti hai."
+ },
+ "msp": {
+  "words": [
+   [
+    "Minimum",
+    "isse kam nahi"
+   ],
+   [
+    "Support",
+    "kisan ko sahara"
+   ],
+   [
+    "Price",
+    "kharidne ka daam"
+   ]
+  ],
+  "so": "Bazaar gir jaye toh bhi sarkari agency is daam par fasal kharidti hai. Cost of production ka kam se kam 1.5 guna."
+ },
+ "shg": {
+  "words": [
+   [
+    "Self Help",
+    "apni madad khud"
+   ],
+   [
+    "Group",
+    "10 se 20 log"
+   ]
+  ],
+  "so": "Gaon ki 10 se 20 mahilayein saath bachat karti hain, ek doosre ko udhaar deti hain aur group ke naam par bank loan leti hain."
+ },
+ "mgnrega": {
+  "words": [
+   [
+    "Rural",
+    "gaon ka"
+   ],
+   [
+    "Employment",
+    "rozgaar, paid kaam"
+   ],
+   [
+    "Guarantee",
+    "pakka vaada, kanooni haq"
+   ],
+   [
+    "Act",
+    "Parliament ka kanoon"
+   ]
+  ],
+  "so": "Gaon ke har ghar ko maangne par 100 days ka paid kaam, kanoon ki guarantee ke saath. 1 Jul 2026 se iski jagah VB-G RAM G."
+ },
+ "vb-g-ram-g": {
+  "words": [
+   [
+    "Viksit Bharat",
+    "developed India"
+   ],
+   [
+    "Rozgar",
+    "naukri, kaam"
+   ],
+   [
+    "Ajeevika",
+    "rozi roti"
+   ],
+   [
+    "Gramin",
+    "gaon ka"
+   ]
+  ],
+  "so": "MGNREGA ki jagah aaya naya kanoon. 100 ki jagah 125 days ka kaam, aur kharcha Centre aur State 60:40 mein baantte hain."
+ },
+ "pm-vbry": {
+  "words": [
+   [
+    "Viksit Bharat",
+    "developed India"
+   ],
+   [
+    "Rozgar",
+    "naukri, kaam"
+   ],
+   [
+    "Yojana",
+    "sarkari scheme"
+   ]
+  ],
+  "so": "Pehli naukri lagi toh employee ko ₹15,000 tak, aur naya banda rakhne par employer ko bhi har mahine paisa. Maqsad formal jobs badhana."
+ },
+ "pm-jay": {
+  "words": [
+   [
+    "Jan",
+    "aam log"
+   ],
+   [
+    "Arogya",
+    "achhi sehat"
+   ],
+   [
+    "Yojana",
+    "sarkari scheme"
+   ]
+  ],
+  "so": "Operation ka bill gareeb family ko barbaad na kare, isliye ₹5 lakh per family saal ka hospital cover. Ayushman Bharat ka hissa."
+ },
+ "pmay": {
+  "words": [
+   [
+    "Awas",
+    "rehne ka ghar"
+   ],
+   [
+    "Yojana",
+    "sarkari scheme"
+   ]
+  ],
+  "so": "Sabke sar par pucca chhat. Gramin mein gareeb family ko ghar banane ka grant, Urban mein banana, kharidna ya kiraye par lena, teeno mein madad."
+ },
+ "pm-e-drive": {
+  "words": [
+   [
+    "Electric Drive",
+    "bijli se chalne wali gaadi"
+   ],
+   [
+    "Innovative",
+    "naye tareeke ki"
+   ],
+   [
+    "Enhancement",
+    "behtar banana, badhana"
+   ]
+  ],
+  "so": "Electric scooter, bus, truck aur ambulance par subsidy, aur charging stations ka paisa. Chalata Ministry of Heavy Industries hai."
+ },
+ "pvtg": {
+  "words": [
+   [
+    "Particularly",
+    "khaas taur par"
+   ],
+   [
+    "Vulnerable",
+    "sabse kamzor haalat mein"
+   ],
+   [
+    "Tribal Groups",
+    "adivasi samaj"
+   ]
+  ],
+  "so": "Adivasiyon mein bhi woh samaj jo sabse peeche aur sabse alag thalag reh gaye. Aise 75 groups hain, jinhe ghar, sehat aur sadak mein extra madad chahiye."
+ },
+ "pm-janman": {
+  "words": [
+   [
+    "Janjati Adivasi",
+    "tribal log"
+   ],
+   [
+    "Nyaya",
+    "insaaf, haq dilana"
+   ],
+   [
+    "Maha Abhiyan",
+    "bada mission"
+   ]
+  ],
+  "so": "PVTG gaon tak ghar, paani, sadak aur school pahunchane ka mission. Khunti, Jharkhand se 15 Nov 2023 ko shuru."
+ },
+ "pm-devine": {
+  "words": [
+   [
+    "Development",
+    "tarakki, aage badhna"
+   ],
+   [
+    "Initiative",
+    "shuru kiya gaya kadam"
+   ],
+   [
+    "North East",
+    "purvottar ke states"
+   ]
+  ],
+  "so": "North-East ke projects ka poora kharcha Centre uthata hai, DoNER ministry ke zariye. Naam mein hi NE chhupa hai."
+ },
+ "treds": {
+  "words": [
+   [
+    "Trade",
+    "business ka len den"
+   ],
+   [
+    "Receivables",
+    "milne wala baaki paisa"
+   ],
+   [
+    "Discounting",
+    "abhi lena, thoda kam lekar"
+   ]
+  ],
+  "so": "Badi company bole ki bill ka paisa baad mein milega, toh chhota business kya kare? Yahan woh bill daalta hai, bank boli lagate hain aur thoda kaat kar abhi paisa de dete hain."
+ },
+ "msme": {
+  "words": [
+   [
+    "Micro",
+    "sabse chhota"
+   ],
+   [
+    "Small",
+    "usse thoda bada"
+   ],
+   [
+    "Medium",
+    "beech ka"
+   ],
+   [
+    "Enterprises",
+    "business, karobaar"
+   ]
+  ],
+  "so": "Kaun kitna chhota hai, yeh do cheezon se tay hota hai: machine mein investment aur saal ka turnover. Inko diya bank loan PSL mein ginta hai."
+ },
+ "ccus": {
+  "words": [
+   [
+    "Carbon Capture",
+    "CO2 ko pakadna"
+   ],
+   [
+    "Utilisation",
+    "kisi kaam mein lagana"
+   ],
+   [
+    "Storage",
+    "zameen ke neeche rakhna"
+   ]
+  ],
+  "so": "Factory ka dhuaan hawa mein jaane se pehle CO2 pakad li jaati hai. Ya toh usse kuch banta hai, ya use zameen mein daba dete hain."
+ },
+ "fsr": {
+  "words": [
+   [
+    "Financial Stability",
+    "banks, markets, poore system ka tikna"
+   ],
+   [
+    "Report",
+    "likha hua check-up"
+   ]
+  ],
+  "so": "Financial system ka half-yearly health check-up, June aur December mein. Stress test batata hai ki economy bigdi toh banks jhel payenge ya nahi."
+ },
+ "rbi-dpi": {
+  "words": [
+   [
+    "Digital Payments",
+    "phone ya card se payment"
+   ],
+   [
+    "Index",
+    "badlaav naapne wala number"
+   ]
+  ],
+  "so": "India kitna digital hua, uska score, jisme March 2018 ko 100 maana. Sabse bada weight Payment Performance ka, 45%."
+ },
+ "hdi": {
+  "words": [
+   [
+    "Human",
+    "log, unki zindagi"
+   ],
+   [
+    "Development",
+    "tarakki, aage badhna"
+   ],
+   [
+    "Index",
+    "ek number mein tasveer"
+   ]
+  ],
+  "so": "Tarakki sirf paisa nahi: log kitna jeete hain, kitna padhe hain aur kitna kamaate hain, teeno jod kar ek score banta hai. UNDP ise nikaalta hai."
+ },
+ "imf": {
+  "words": [
+   [
+    "International",
+    "duniya bhar ka"
+   ],
+   [
+    "Monetary",
+    "currency aur paise ka"
+   ],
+   [
+    "Fund",
+    "sabka jama paisa"
+   ]
+  ],
+  "so": "Kisi desh ke paas dollar khatam ho jayein toh woh yahan loan maangta hai. Saath mein World Economic Outlook mein growth ka andaza."
+ },
+ "bis": {
+  "words": [
+   [
+    "International Settlements",
+    "deshon ke beech ka hisaab"
+   ]
+  ],
+  "so": "Central banks ka bank, Basel mein, aur maalik bhi central banks hi. Bureau of Indian Standards bhi BIS kehlata hai, par uska isse koi rishta nahi."
+ },
+ "fsb": {
+  "words": [
+   [
+    "Financial Stability",
+    "system ka tikna"
+   ],
+   [
+    "Board",
+    "milkar rules tay karne wale"
+   ]
+  ],
+  "so": "Basel mein duniya ke financial regulators ek saath baithkar rules banate hain, taaki system stable rahe. Milta julta naam FSR hai, par woh RBI ki report hai."
+ },
+ "fatf": {
+  "words": [
+   [
+    "Financial Action",
+    "paise se jude crime par kadam"
+   ],
+   [
+    "Task Force",
+    "khaas kaam ki team"
+   ]
+  ],
+  "so": "Money laundering aur terror funding ka global watchdog, Paris mein. Kisi desh ke rules dheele toh \"grey list\" mein naam."
+ },
+ "adb": {
+  "words": [
+   [
+    "Development",
+    "tarakki ke projects"
+   ]
+  ],
+  "so": "Asia aur Pacific mein sadak, bijli, paani jaise projects ka lender. HQ Manila, Beijing wala AIIB hai."
+ },
+ "aiib": {
+  "words": [
+   [
+    "Infrastructure",
+    "transport aur energy projects"
+   ],
+   [
+    "Investment",
+    "paisa lagana"
+   ]
+  ],
+  "so": "Naam mein hi kaam likha hai: transport aur energy jaise infrastructure ko paisa dena. HQ Beijing, jabki ADB Manila mein."
+ },
+ "ndb": {
+  "words": [
+   [
+    "New",
+    "naya, purane World Bank jaise bankon se alag"
+   ],
+   [
+    "Development",
+    "vikas ke projects, jaise sadak aur bijli"
+   ],
+   [
+    "Bank",
+    "loan dene wali sanstha"
+   ]
+  ],
+  "so": "BRICS ka apna bank, jo Brazil, Russia, India, China aur South Africa ne emerging economies ke infrastructure ke liye banaya. HQ Shanghai."
+ },
+ "wto": {
+  "words": [
+   [
+    "World Trade",
+    "deshon ke beech vyapaar"
+   ]
+  ],
+  "so": "Do deshon ka vyapaar par jhagda ho toh yahan aate hain. Rules members banate hain, WTO 1995 se Geneva se unhe chalata hai."
+ },
+ "oecd": {
+  "words": [
+   [
+    "Economic Co-operation",
+    "paise ke maamle mein saath"
+   ],
+   [
+    "Development",
+    "tarakki, aage badhna"
+   ]
+  ],
+  "so": "Paris ka 38 deshon ka club, zyada tar ameer, jo policy advice aur tax ke common standards deta hai. India member nahi hai."
+ },
+ "opec": {
+  "words": [
+   [
+    "Petroleum",
+    "kachcha tel"
+   ],
+   [
+    "Exporting",
+    "bahar bechne wale"
+   ]
+  ],
+  "so": "Tel bechne wale desh milkar tay karte hain ki kitna tel nikaalna hai. Bana Baghdad mein, par HQ Vienna mein."
+ },
+ "unctad": {
+  "words": [
+   [
+    "Conference",
+    "milkar baat karna"
+   ],
+   [
+    "Trade",
+    "kharidna bechna"
+   ],
+   [
+    "Development",
+    "tarakki, aage badhna"
+   ]
+  ],
+  "so": "Developing countries ko trade se zyada fayda kaise mile, UN ki yeh body research aur advice deti hai. HQ Geneva, WTO ki tarah."
+ },
+ "undp": {
+  "words": [
+   [
+    "Development",
+    "gareebi hatana, zindagi sudharna"
+   ],
+   [
+    "Programme",
+    "UN ka lamba kaam"
+   ]
+  ],
+  "so": "UN ka gareebi se ladne wala haath, HQ New York. Deshon ki HDI ranking isi ki Human Development Report mein aati hai."
+ },
+ "unep": {
+  "words": [
+   [
+    "Environment",
+    "paryavaran, prakriti"
+   ],
+   [
+    "Programme",
+    "UN ka lamba kaam"
+   ]
+  ],
+  "so": "Climate change, pollution aur nature loss par UN ki agency. HQ Nairobi, Geneva ya New York nahi."
+ },
+ "unesco": {
+  "words": [
+   [
+    "Educational",
+    "padhai se juda"
+   ],
+   [
+    "Scientific",
+    "vigyan se juda"
+   ],
+   [
+    "Cultural",
+    "sanskriti aur dharohar"
+   ]
+  ],
+  "so": "Kisi jagah ko World Heritage ka tag mila, toh woh UNESCO ne diya. Padhai, science aur culture ki UN agency, HQ Paris."
+ },
+ "unga": {
+  "words": [
+   [
+    "General",
+    "sabke liye, har member"
+   ],
+   [
+    "Assembly",
+    "badi sabha"
+   ]
+  ],
+  "so": "UN ka woh hall jahan chhota ho ya bada, har desh ka ek vote. Saal mein ek session, aur har saal naya President."
+ },
+ "unsc": {
+  "words": [
+   [
+    "Security",
+    "duniya ki suraksha"
+   ],
+   [
+    "Council",
+    "chhota power wala group"
+   ]
+  ],
+  "so": "Jung aur shanti ke faisle yahan. Paanch permanent members, US, UK, France, Russia, China, aur ek ne bhi veto kiya toh baat khatam."
+ },
+ "g20": {
+  "words": [
+   [
+    "Group",
+    "saath baithne wale desh"
+   ],
+   [
+    "Twenty",
+    "naam ke bees; aaj 19 desh, EU aur African Union"
+   ]
+  ],
+  "so": "Badi economies ki table, EU aur African Union samet, jiska host har saal badalta hai. 2023 mein India host tha, tabhi African Union joda."
+ },
+ "g7": {
+  "words": [
+   [
+    "Group",
+    "saath baithne wale desh"
+   ],
+   [
+    "Seven",
+    "saat ameer democracies"
+   ]
+  ],
+  "so": "Saat ameer democracies ka informal club, jiska koi pakka office nahi. India member nahi hai, bas guest bankar jaata hai."
+ },
+ "sco": {
+  "words": [
+   [
+    "Shanghai",
+    "jahan yeh group bana"
+   ],
+   [
+    "Cooperation",
+    "saath milkar kaam"
+   ]
+  ],
+  "so": "Eurasia ka group, security aur trade ke liye, aur India member hai. Bana Shanghai mein, par secretariat Beijing mein."
+ },
+ "asean": {
+  "words": [
+   [
+    "Southeast Asian",
+    "dakshin purv Asia ke"
+   ],
+   [
+    "Association",
+    "saath aaye desh"
+   ]
+  ],
+  "so": "Southeast Asia ke deshon ka group, bana Bangkok mein 1967 mein, secretariat Jakarta mein. India ka iske saath goods trade pact hai."
+ },
+ "eas": {
+  "words": [
+   [
+    "East Asia",
+    "purvi Asia"
+   ],
+   [
+    "Summit",
+    "top leaders ki baithak"
+   ]
+  ],
+  "so": "ASEAN ki mehmaan nawazi: saal mein ek baar ASEAN ke saath India, China, Japan, US aur Russia ke leaders ek table par."
+ },
+ "apec": {
+  "words": [
+   [
+    "Asia-Pacific",
+    "Pacific samudra ke kinaare"
+   ],
+   [
+    "Economic Cooperation",
+    "vyapaar mein saath"
+   ]
+  ],
+  "so": "Pacific ke kinaare ki 21 economies ka trade forum, secretariat Singapore mein. Common trap: India iska member nahi hai."
+ },
+ "bimstec": {
+  "words": [
+   [
+    "Bay of Bengal",
+    "Bangaal ki khaadi"
+   ],
+   [
+    "Multi-Sectoral",
+    "kai sectors mein"
+   ],
+   [
+    "Technical and Economic",
+    "technology aur paisa"
+   ],
+   [
+    "Cooperation",
+    "saath milkar kaam"
+   ]
+  ],
+  "so": "Bay of Bengal ke aas paas ke saat desh, India samet. Secretariat Dhaka mein."
+ },
+ "iora": {
+  "words": [
+   [
+    "Indian Ocean",
+    "Hind Mahasagar"
+   ],
+   [
+    "Rim",
+    "kinaara"
+   ],
+   [
+    "Association",
+    "saath aaye desh"
+   ]
+  ],
+  "so": "Indian Ocean ke kinaare wale deshon ka group, trade aur development ke liye. Secretariat Mauritius ke Ebene mein."
+ },
+ "efta": {
+  "words": [
+   [
+    "European",
+    "Europe ke"
+   ],
+   [
+    "Free Trade",
+    "kam ya zero import duty"
+   ],
+   [
+    "Association",
+    "saath aaye desh"
+   ]
+  ],
+  "so": "Europe ke chaar desh jo EU mein nahi hain: Switzerland, Norway, Iceland, Liechtenstein. India ke saath inka deal TEPA hai."
+ },
+ "aitiga": {
+  "words": [
+   [
+    "Trade in Goods",
+    "sirf saaman ka vyapaar"
+   ],
+   [
+    "Agreement",
+    "deshon ka samjhauta"
+   ]
+  ],
+  "so": "India aur ASEAN ne ek doosre ke saaman par tariff kam kiya, 1 Jan 2010 se. Abhi iska review chal raha hai."
+ },
+ "chogm": {
+  "words": [
+   [
+    "Commonwealth",
+    "zyada tar British raj wale desh"
+   ],
+   [
+    "Heads of Government",
+    "deshon ke top leaders"
+   ],
+   [
+    "Meeting",
+    "leaders ki baithak"
+   ]
+  ],
+  "so": "Jin deshon par kabhi Britain ka raj tha, unme se zyada tar ke leaders har 2 saal mein milte hain. Har baar jagah nayi."
+ },
+ "cop": {
+  "words": [
+   [
+    "Conference",
+    "badi baithak"
+   ],
+   [
+    "Parties",
+    "treaty sign karne wale desh"
+   ]
+  ],
+  "so": "Yahan party matlab treaty mein shamil desh, jo climate par har saal milte hain. COP31 matlab 31st baithak."
+ },
+ "isa": {
+  "words": [
+   [
+    "Solar",
+    "suraj ki energy"
+   ],
+   [
+    "Alliance",
+    "saath aaye desh"
+   ]
+  ],
+  "so": "Dhoop se bijli banane ko badhava dene wale deshon ka group. India aur France ne Paris climate summit par launch kiya, HQ Gurugram."
+ },
+ "wef": {
+  "words": [
+   [
+    "Economic",
+    "paise aur business ka"
+   ],
+   [
+    "Forum",
+    "baat karne ki jagah"
+   ]
+  ],
+  "so": "Davos wali meeting jahan bade business aur political leaders milte hain. Global Gender Gap Report bhi yahi nikaalta hai."
+ },
+ "wipo": {
+  "words": [
+   [
+    "Intellectual",
+    "dimaag se bani cheez"
+   ],
+   [
+    "Property",
+    "jis par kisi ka haq"
+   ]
+  ],
+  "so": "Aapki khoj ya likhi hui kitaab bhi property hai: uska haq patent, trademark ya copyright se milta hai. UN ki yeh agency use border paar bhi bachati hai, aur Global Innovation Index nikaalti hai."
+ },
+ "drdo": {
+  "words": [
+   [
+    "Defence",
+    "desh ki raksha"
+   ],
+   [
+    "Research",
+    "nayi cheez khojna"
+   ],
+   [
+    "Development",
+    "banakar taiyaar karna"
+   ]
+  ],
+  "so": "Missiles aur hathiyar design karne wala Defence Ministry ka lab, taaki kam import karna pade. Pralay aur Kusha isi ke hain."
+ },
+ "pslv": {
+  "words": [
+   [
+    "Polar",
+    "poles ke upar wali orbit"
+   ],
+   [
+    "Satellite",
+    "upar ghoomne wali machine"
+   ],
+   [
+    "Launch Vehicle",
+    "upar le jaane wala rocket"
+   ]
+  ],
+  "so": "ISRO ka bharosemand workhorse rocket, zyada tar neeche ki orbit mein satellites. Par Jan 2026 mein C62 fail hua tha."
+ },
+ "gslv": {
+  "words": [
+   [
+    "Geosynchronous",
+    "Earth ke spin ke saath chalna"
+   ],
+   [
+    "Satellite",
+    "upar ghoomne wali machine"
+   ],
+   [
+    "Launch Vehicle",
+    "upar le jaane wala rocket"
+   ]
+  ],
+  "so": "Unchi orbit ke communication satellites ke liye rocket. Upar ki stage cryogenic hai, matlab bahut thanda fuel, aur Indian bani."
+ },
+ "lvm3": {
+  "words": [
+   [
+    "Launch Vehicle",
+    "upar le jaane wala rocket"
+   ],
+   [
+    "Mark-3",
+    "teesra version"
+   ]
+  ],
+  "so": "ISRO ka sabse bhaari rocket, jise GSLV Mk III bhi kehte hain. Sabse bhaari satellite uthana ho toh yahi."
+ },
+ "navic": {
+  "words": [
+   [
+    "Navigation",
+    "raasta dikhana"
+   ],
+   [
+    "Indian Constellation",
+    "satellites ka apna group"
+   ]
+  ],
+  "so": "India ka apna GPS, jo India aur aas paas position aur time batata hai. Pehle naam IRNSS tha."
+ },
+ "cag": {
+  "words": [
+   [
+    "Comptroller",
+    "kharche par nazar"
+   ],
+   [
+    "Auditor General",
+    "hisaab jaanchne wala bada officer"
+   ]
+  ],
+  "so": "Sarkar ne public ka paisa wahin lagaya jahan Parliament ne manzoori di thi? Article 148 wala yeh officer Centre aur States dono ka audit karta hai."
+ },
+ "cpse": {
+  "words": [
+   [
+    "Central",
+    "Centre sarkar ki"
+   ],
+   [
+    "Public Sector",
+    "sarkar maalik"
+   ],
+   [
+    "Enterprise",
+    "company, karobaar"
+   ]
+  ],
+  "so": "Jis company mein Centre ke paas aadhe se zyada shares hon, jaise NTPC ya Coal India. Achhi companies ko Maharatna ya Navratna tag milta hai."
+ },
+ "wnbr": {
+  "words": [
+   [
+    "World Network",
+    "duniya bhar ka jaal"
+   ],
+   [
+    "Biosphere",
+    "jeev aur prakriti"
+   ],
+   [
+    "Reserves",
+    "bachakar rakha area"
+   ]
+  ],
+  "so": "UNESCO ki list un areas ki jahan prakriti bhi bache aur log bhi aage badhein. India ka har biosphere reserve isme nahi hai."
+ },
+ "pso": {
+  "words": [
+   [
+    "Payment System",
+    "paisa bhejne ka network"
+   ],
+   [
+    "Operator",
+    "chalane wala"
+   ]
+  ],
+  "so": "Payment ka network chalana hai toh PSS Act mein RBI se authorisation lena padta hai. Jise mil gaya, woh PSO hai. NPCI aur CCIL bhi PSO hain."
+ },
+ "ofcb": {
+  "words": [
+   [
+    "Overseas",
+    "videsh se"
+   ],
+   [
+    "Foreign Currency",
+    "dollar jaisi currency"
+   ],
+   [
+    "Borrowings",
+    "liya hua karz"
+   ]
+  ],
+  "so": "ECB mein company udhaar leti hai, yahan khud Indian bank. 2026 mein kam se kam 3 saal wale aise dollars RBI ke saath swap ho sakte the."
+ },
+ "afa": {
+  "words": [
+   [
+    "Additional Factor",
+    "ek aur saboot"
+   ],
+   [
+    "Authentication",
+    "pehchaan pakki karna"
+   ]
+  ],
+  "so": "Card number chori ho gaya toh bhi chor OTP kahan se layega? Yahi doosra taala AFA hai: PIN, phone ya fingerprint."
+ },
+ "nfc": {
+  "words": [
+   [
+    "Near Field",
+    "bilkul paas se"
+   ],
+   [
+    "Communication",
+    "data ki baat cheet"
+   ]
+  ],
+  "so": "Card ko machine se bas chhuaya aur payment ho gaya. Do devices paas aate hi bina wire data bhej dete hain."
+ },
+ "niti-aayog": {
+  "words": [
+   [
+    "National Institution",
+    "desh ki sanstha"
+   ],
+   [
+    "Transforming",
+    "badal dena, naya roop"
+   ]
+  ],
+  "so": "Sarkar ka think tank, PM iske chair, jo salah deta hai aur States ki ranking nikaalta hai. 2015 mein Planning Commission ki jagah aaya."
+ },
+ "roa-roe": {
+  "words": [
+   [
+    "Return",
+    "kamaya hua munafa"
+   ],
+   [
+    "Assets",
+    "bank ke kul loans, investments"
+   ],
+   [
+    "Equity",
+    "maalikon ka apna paisa"
+   ]
+  ],
+  "so": "Ek hi profit, do nazar. RoA poochta hai poore assets par kitna kamaya, RoE poochta hai maalikon ke paise par kitna."
+ },
+ "blc-ahp-arh-iss": {
+  "words": [
+   [
+    "Beneficiary-Led",
+    "apna ghar khud banao"
+   ],
+   [
+    "Partnership",
+    "builder project mein flat"
+   ],
+   [
+    "Rental",
+    "kiraye ka ghar"
+   ],
+   [
+    "Interest Subsidy",
+    "home loan ke byaaj mein madad"
+   ]
+  ],
+  "so": "PMAY-Urban 2.0 ke chaar darwaze: ghar banana hai, kharidna hai, kiraye par lena hai ya loan ka byaaj halka karna hai."
+ },
+ "nato": {
+  "words": [
+   [
+    "North Atlantic",
+    "Europe aur America ke beech samudra"
+   ],
+   [
+    "Treaty",
+    "likha hua samjhauta"
+   ]
+  ],
+  "so": "32 deshon ka military vaada: ek par hamla matlab sab par hamla. HQ Brussels, aur India member nahi hai."
+ },
+ "uli": {
+  "words": [
+   [
+    "Unified",
+    "sab ek jagah"
+   ],
+   [
+    "Lending",
+    "loan dena"
+   ],
+   [
+    "Interface",
+    "jodne wala system"
+   ]
+  ],
+  "so": "UPI ne payment aasan kiya, ULI loan. Aapki permission se lender sab records ek jagah dekhta hai, aur kisan ka loan minutes mein approve ho sakta hai."
+ },
+ "dlg": {
+  "words": [
+   [
+    "Default",
+    "borrower ne paisa nahi lautaya"
+   ],
+   [
+    "Loss",
+    "lender ka nuksaan"
+   ],
+   [
+    "Guarantee",
+    "pakka vaada"
+   ]
+  ],
+  "so": "Loan app bank se vaada karta hai ki log paisa na lautayein toh nuksaan ka kuch hissa woh uthayega. RBI ki hadd: portfolio ka 5%."
+ },
+ "dpip": {
+  "words": [
+   [
+    "Digital Payments",
+    "phone ya card se payment"
+   ],
+   [
+    "Intelligence",
+    "khabar, suraag"
+   ],
+   [
+    "Platform",
+    "sabke jodne ki jagah"
+   ]
+  ],
+  "so": "Ek bank ne thag pakda toh baaki banks ko usi waqt khabar mil jaati hai, taaki woh doosre bank mein jaakar bach na sake."
+ },
+ "srva": {
+  "words": [
+   [
+    "Special Rupee",
+    "dollar nahi, rupaye mein"
+   ],
+   [
+    "Vostro",
+    "Italian mein \"aapka\", yaani Indian bank ke paas foreign bank ka"
+   ],
+   [
+    "Account",
+    "foreign bank ka khaata"
+   ]
+  ],
+  "so": "Foreign bank India mein rupaye ka account kholta hai, toh trade ka payment dollar ke bina, seedha rupees mein ho jaata hai."
+ }
+}
