@@ -81,7 +81,7 @@ Yeh madad tabhi milegi jab Aman der na kare. Thag paisa ek khaate se doosre mein
 
 ## Bataayenge tab, jab pata chale
 
-Aman ko toh turant pata chal gaya. Par agar paisa chupchaap kata hota aur woh mahine ke ant mein passbook dekhta, toh 5 din kab ke nikal chuke hote. Isliye ek aur niyam saath mein baitha hai: **₹500 se upar** ke har electronic len-den par bank ko **SMS bhejna zaroori** hai. ₹500 ya usse kam par SMS bheje ya nahi, yeh bank ki apni policy hai (yeh aakhri baat khabron se li hai, RBI ke kaagaz se nahi).
+Aman ko toh turant pata chal gaya. Par agar paisa chupchaap kata hota aur woh mahine ke ant mein passbook dekhta, toh 5 din kab ke nikal chuke hote. Isliye ek aur niyam saath mein baitha hai: **₹500 se upar** ke har electronic len-den par bank ko **SMS bhejna zaroori** hai. ₹500 ya usse kam par SMS bheje ya nahi, yeh bank ki apni policy hai, par bheje toh uska charge nahi le sakta.
 
 :::trick Paanch aur paanch sau
 ₹**500** se upar ka SMS aayega, aur thagi dikhe toh **5** din mein batana hai. SMS aaya, toh aankh khuli.

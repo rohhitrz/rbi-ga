@@ -93,7 +93,7 @@ Musibat ke din do deshon ki fauj ko saath kaam karna pade, toh ek doosre ke tare
 | **Surya Kiran** | Nepal | Nepal ke jhande par suraj |
 | **KAZIND** | Kazakhstan | KAZ aur IND |
 | Nomadic Elephant | Mongolia | Mongolia ke nomad, India ka haathi |
-| Yudh Abhyas | USA | Auli, Uttarakhand mein hui |
+| Yudh Abhyas | USA | Auli (Uttarakhand) aur Rajasthan mein hui |
 | Malabar | USA, Japan, Australia | Is baar Japan mezbaan |
 
 Do aur exercise kai deshon wali hain. **Tarang Shakti** hamari Air Force **Jodhpur** mein karati hai. BIMSTEC, yaani Bay of Bengal ke aas paas ke saat desh, ki pehli samundari exercise Andaman mein hui.
