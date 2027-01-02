@@ -109,7 +109,7 @@ Factory aakhir band ho gayi aur paisa doob gaya. Us loan mein mausi ke ₹100 ka
 
 Yahin woh paisa kaam aata hai jo maalik ne apna lagaya tha. Mota hisaab yeh hai ki bank ke har ₹100 ke loan ke peeche kam se kam **₹9 maalik ke apne** hone chahiye. ₹100 mein se ₹5 doob gaye toh maalik ne jhel liya, mausi ko pata bhi nahi chala. ₹20 doob gaye toh maalik ke ₹9 khatam, aur ab chot jama karne walon tak pahunchegi.
 
-:::term CRAR = Capital to Risk-weighted Assets Ratio
+:::term CRAR = Capital to Risk-Weighted Assets Ratio
 - Capital | Maalik ka apna paisa, jo nuksaan pehle jhelta hai.
 - Risk-weighted | Har loan ko uske khatre ke hisaab se taulna. Khatarnaak loan ka wazan zyada, safe ka kam.
 - Assets | Bank ke diye loan aur investment.
@@ -197,7 +197,7 @@ Par raaste mein kabhi RBI Act aaya, kabhi Banking Regulation Act, kabhi 22, kabh
 - NBFC | Non-Banking Financial Company | Loan de, par bank nahi
 - SMA | Special Mention Account | NPA se pehle ki chetaavni
 - NPA | Non-Performing Asset | 90 din se ruka loan
-- CRAR | Capital to Risk-weighted Assets Ratio | Nuksaan jhelne ki taakat
+- CRAR | Capital to Risk-Weighted Assets Ratio | Nuksaan jhelne ki taakat
 - PCA | Prompt Corrective Action | Kamzor bank ka ICU
 - DICGC | Deposit Insurance and Credit Guarantee Corporation | Deposit ka beema
 - DEA Fund | Depositor Education and Awareness Fund | 10 saal se bhoole deposit
