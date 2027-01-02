@@ -21,6 +21,7 @@ import { Md } from '../components/Md';
 import { Quiz } from '../components/Quiz';
 import { ClozeToggle, KeyPointList } from '../components/KeyPoints';
 import { scrollToId, Toc } from '../components/Toc';
+import { storyMinutes, topicStory } from '../stories';
 import { VideoList } from '../components/Videos';
 import { videosFor } from '../videos';
 import { TopicList, topicTabStore } from '../components/TopicNav';
@@ -70,6 +71,7 @@ export function TopicPage({ topic, section, heading }: { topic: Topic; section?:
     window.scrollTo(0, spots.current.get(t) ?? 0);
   };
 
+  const story = topicStory(topic.id);
   const noteHeadings = useMemo(() => extractHeadings(topic.notes).filter((h) => h.level <= 2), [topic]);
   const noteItems = noteHeadings.map((h) => ({ id: `h-${h.slug}`, label: h.text, hash: href.topic(topic.id, 'notes', h.slug) }));
 
@@ -113,6 +115,12 @@ export function TopicPage({ topic, section, heading }: { topic: Topic; section?:
 
         {tab === 'crash' && (
           <section className="tabpanel" aria-label="Crash course">
+            {story && (
+              <a className="card card-story" href={href.story(story.id)}>
+                <span className="card-kicker num">Read this topic as a story, {storyMinutes(story)} min</span>
+                <span className="card-title">{story.title}</span>
+              </a>
+            )}
             <VideoList videos={videosFor(topic.id)} />
             <p className="tab-lead num">{plural(topic.keyPoints.length, 'point')} to remember</p>
             {topic.keyPoints.length > 0 ? (

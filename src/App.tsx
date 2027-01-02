@@ -12,6 +12,9 @@ import { Patterns } from './pages/Patterns';
 import { Terms } from './pages/Terms';
 import { Topics } from './pages/Topics';
 import { Videos } from './pages/Videos';
+import { Stories, Story } from './pages/Stories';
+import { FullForms } from './pages/FullForms';
+import { STORY_BY_ID } from './stories';
 import { TopicPicker } from './components/TopicNav';
 import { clozeStore, mainAnswers } from './lib/store';
 import { TermCard } from './components/Terms';
@@ -46,6 +49,12 @@ function titleFor(route: Route): string {
       return 'Key terms';
     case 'videos':
       return 'Videos';
+    case 'stories':
+      return 'Stories';
+    case 'story':
+      return STORY_BY_ID.get(route.id)?.title ?? 'Story';
+    case 'fullforms':
+      return 'Full forms';
     default:
       return 'Not found';
   }
@@ -54,6 +63,7 @@ function titleFor(route: Route): string {
 function routeKey(r: Route): string {
   if (r.name === 'topic') return `topic/${r.id}/${r.section ?? ''}/${r.heading ?? ''}`;
   if (r.name === 'terms') return `terms/${r.term ?? ''}`;
+  if (r.name === 'story') return `story/${r.id}`;
   return r.name;
 }
 
@@ -105,6 +115,17 @@ export function App() {
       break;
     case 'videos':
       page = <Videos />;
+      break;
+    case 'stories':
+      page = <Stories />;
+      break;
+    case 'story': {
+      const s = STORY_BY_ID.get(route.id);
+      page = s ? <Story key={s.id} story={s} /> : <NotFound />;
+      break;
+    }
+    case 'fullforms':
+      page = <FullForms />;
       break;
     default:
       page = <NotFound />;

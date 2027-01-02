@@ -8,6 +8,7 @@ import {
   mistakesStore,
   readStore,
   restartCrashCourse,
+  storiesReadStore,
   useStore,
   watchedStore,
   type LastPlace,
@@ -17,6 +18,9 @@ import { extractHeadings, plainInline } from '../lib/text';
 import { Highlight } from '../components/Inline';
 import { IconSearch } from '../components/Icons';
 import { VIDEOS, videoMinutes } from '../videos';
+import { formatMinutes } from '../lib/reading';
+import { STORIES, storyMinutes } from '../stories';
+import { ReadingOrder } from './Stories';
 
 function useDaysLeft() {
   const [days, setDays] = useState(() => daysToExam());
@@ -105,6 +109,9 @@ export function Home() {
   const read = useStore(readStore);
   const last = useStore(lastPlaceStore);
   const watched = useStore(watchedStore);
+  const storiesRead = useStore(storiesReadStore);
+  const storiesDone = STORIES.filter((s) => storiesRead.includes(s.id)).length;
+  const story = STORIES.find((s) => !storiesRead.includes(s.id)) ?? STORIES[0];
   const [query, setQuery] = useState('');
   const index = useMemo(buildIndex, []);
   const terms = query.trim().toLowerCase().split(/\s+/).filter((t) => t.length > 0);
@@ -133,6 +140,27 @@ export function Home() {
         </p>
       </header>
 
+      {story && (
+        <section className="read-first" aria-labelledby="read-first">
+          <h2 id="read-first">Read it as a story</h2>
+          <ReadingOrder />
+          <a className="card card-story" href={href.story(story.id)}>
+            <span className="card-kicker num">
+              {storiesDone === 0 ? 'Start here' : storiesDone === STORIES.length ? 'Read again' : 'Next story'}, {formatMinutes(storyMinutes(story))}
+            </span>
+            <span className="card-title">{story.title}</span>
+            <span className="card-sub">{story.sub}</span>
+          </a>
+          <p className="read-links">
+            <a href={href.stories()}>
+              All stories <span className="num">({storiesDone} of {STORIES.length} read)</span>
+            </a>
+            <a href={href.fullForms()}>All full forms in one place</a>
+          </p>
+        </section>
+      )}
+
+      <h2 className="home-sub">Look up and practise</h2>
       <div className="search">
         <label htmlFor="search" className="sr-only">
           Search crash course points and notes headings

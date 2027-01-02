@@ -201,6 +201,13 @@ export function markWatched(id: string) {
   if (!cur.includes(id)) watchedStore.set([...cur, id]);
 }
 
+/** Stories read to the end. */
+export const storiesReadStore = persisted<string[]>('stories', []);
+export function markStoryRead(id: string) {
+  const cur = storiesReadStore.get();
+  if (!cur.includes(id)) storiesReadStore.set([...cur, id]);
+}
+
 /** The last place read, for the Continue card. A heading slug, not pixels, so it survives content changes. */
 export interface LastPlace {
   topic: string;
