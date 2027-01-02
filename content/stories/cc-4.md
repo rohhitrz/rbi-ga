@@ -123,7 +123,7 @@ Yaani Mahesh bhaiya ka ghar bank sach mein adaalat gaye bina bech sakta hai, kyu
 Jo company shayad bach sakti thi, woh tukdon mein bik kar band ho jaayegi. Log bekaar honge aur tukdon ka daam bhi kam milega.
 :::
 
-Isliye jab karz poori company par ho aur lender kai hon, toh sabko ek saath bithaana padta hai. 2016 mein iske liye **IBC** aaya, Insolvency and Bankruptcy Code. Insolvency yaani karz chukaane ki haalat mein na rehna. Isme company ko loan dene wale (financial creditors, jaise bank) ek mez par baithte hain aur tay hota hai ki company kisi naye maalik ke haath bachegi ya band hogi. Code ne samay ki had bhi baandh di, zyada se zyada **330 din**.
+Isliye jab karz poori company par ho aur lender kai hon, toh sabko ek saath bithaana padta hai. 2016 mein iske liye **IBC** aaya, Insolvency and Bankruptcy Code. Insolvency yaani karz chukaane ki haalat mein na rehna. Isme company ko loan dene wale (financial creditors, jaise bank) ek mez par baithte hain aur tay hota hai ki company kisi naye maalik ke haath bachegi ya band hogi. Code ne samay ki had bhi baandh di, zyada se zyada **330 din**. Asal mein aksar isse zyada lag jaata hai, par exam mein had yahi hai.
 
 Teeno ka kram khud yaad reh jaata hai, kyunki har kaanoon pichhle ki kami bharta hai: alag adaalat (1993), phir bina adaalat (2002), phir poori company (2016).
 
@@ -162,7 +162,7 @@ Ab poora khaandaan ek saath dekhiye. Kisi bhi saal par ungli rakhiye aur yaad ka
 -- 1949 | BR Act. RBI bhi isi saal sarkari hua
 -- 1961 | DICGC Act: Palai ke baad
 - Gaon tak paisa | Harish ji
--- 1955 | SBI Act: Imperial Bank ka naya naam
+-- 1955 | SBI Act: Imperial Bank sarkari hokar SBI bana
 -- 1976 | Gaon ke bank
 -- 1981 | NABARD Act
 -- 1987, 1989 | National Housing Bank, phir SIDBI

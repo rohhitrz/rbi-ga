@@ -37,7 +37,7 @@ Jheel aur daldal ko log bekaar zameen samajh kar bhar dete the aur makaan bana l
 
 Uttarakhand mein **Tehri** dam mila, desh ka sabse ooncha, **Bhagirathi** nadi par. Wahin **Jim Corbett** hai, India ka pehla national park (1936).
 
-UP mein Nana ji ko ek hi jagah jaana tha, **Sarnath**, jahan Buddha ne pehla updesh diya tha. July 2026 mein yeh India ki **45th World Heritage Site** bani. Aage Ballia mein **Surha Tal** hai, India ki **100th** Ramsar site. Aur Bihar mein Valmiki, state ka akela tiger reserve.
+UP mein Nana ji ko ek hi jagah jaana tha, **Sarnath**, jahan Buddha ne pehla updesh diya tha. July 2026 mein yeh India ki **45th World Heritage Site** bani. Aage Ballia mein **Surha Tal** hai, India ki **100th** Ramsar site. Aur Bihar mein Valmiki, state ka abhi tak akela tiger reserve (doosra, Kaimur, manzoor hua hai par abhi bana nahi).
 
 ## North-East: jahan park tairta hai
 

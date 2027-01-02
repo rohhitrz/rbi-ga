@@ -22,7 +22,7 @@ Ab pehla raasta sarkar ke haath mein tha aur doosra Imperial Bank ke. Yaani ek h
 
 Iska nuksaan samajhne ke liye mehngai ko samajhna hoga. Bazaar mein saamaan utna hi rahe aur logon ke paas paisa badh jaaye, toh daam chadhne lagte hain. Ab maan lijiye sarkar daam rokne ke liye note kam kar rahi hai, yaani brake laga rahi hai. Usi waqt bank khul kar udhaar baant raha hai, yaani uska pair accelerator par hai. Aisi gaadi kahan jaakar rukegi, koi nahi bata sakta.
 
-1926 mein ek commission baitha jiska kaam yahi dekhna tha ki India ke paise ka system theek kaise ho. Uska poora naam tha Royal Commission on Indian Currency and Finance, par sab use uske chairman ke naam se jaante hain, **Hilton Young Commission**. Usne kaha ki note aur udhaar, dono ki lagaam ek hi haath mein do. Ek **central bank** banao.
+1926 mein ek commission ki report aayi. Uska kaam yahi dekhna tha ki India ke paise ka system theek kaise ho. Uska poora naam tha Royal Commission on Indian Currency and Finance, par sab use uske chairman ke naam se jaante hain, **Hilton Young Commission**. Usne kaha ki note aur udhaar, dono ki lagaam ek hi haath mein do. Ek **central bank** banao.
 
 Central bank woh bank hai jahan aap ya main khaata nahi kholte. Uske grahak do hi hain: doosre bank, aur sarkar. Isliye use bankon ka bank bhi kehte hain. Commission ne naam tak suggest kar diya tha, Reserve Bank of India.
 
@@ -84,7 +84,7 @@ Roz ka kaam Governor aur **zyada se zyada chaar Deputy Governor** dekhte hain. P
 :::
 
 :::trick 10, 2, 4
-Bahar ke logon ka number phone number ki tarah bol lijiye: dus, do, chaar. Yeh log **4 saal** ke liye aate hain aur board saal mein **kam se kam 6 baar** milta hai.
+Bahar ke logon ka number phone number ki tarah bol lijiye: dus, do, chaar. 10 aur 4 wale **4 saal** ke liye aate hain, 2 sarkari officer jab tak sarkar chahe. Board saal mein **kam se kam 6 baar** milta hai.
 :::
 
 Aaj ke chaar Deputy Governor mein se do naam abhi pakad lijiye. **Poonam Gupta**, jo byaaj ki dar wala kaam dekhti hain, aur **Rohit Jain**, jo sabse naye hain, 4 May 2026 se. Baaki do hain **Swaminathan J**, jo bankon ki nigraani dekhte hain, aur **S C Murmu**, jo niyam aur note ka kaam dekhte hain.

@@ -112,13 +112,13 @@ Isi wajah se NPCI ne **November 2020** mein kaha tha ki koi ek app UPI ka **30%*
 
 Aur bojh badh hi raha hai. **December 2026** UPI ka ab tak ka sabse bada mahina tha, **25.85 billion** transaction, keemat **₹32.37 lakh crore**. Pehle ka record October 2026 ka tha.
 
-Aur ab UPI India ke bahar **11 deshon** mein bhi hai. Sabse pehle padosi **Bhutan** ne July 2021 mein apnaya, aur sabse naya naam **Maldives** hai, jo **30 July 2026** ko apne system **Favara** ke zariye juda.
+Aur ab UPI India ke bahar **11 deshon** mein bhi hai. Sabse pehle padosi **Bhutan** ne July 2021 mein apnaya, aur sabse naya naam **Maldives** hai, jo **30 July 2026** ko apne system **Favara** ke zariye juda (wahan abhi sirf khaate mein paisa bhejna hota hai, dukaan par QR nahi).
 
 ## Paisa kata, par pahuncha nahi
 
 Ab bura din. Aapne Raju ko ₹200 bheje, khaate se kat gaye, speaker chup raha. Upar wala raasta yaad kijiye: Bank A ne kaat liya, par Bank B tak jama hone ki baat nahi pahunchi.
 
-RBI ke **24 December 2026** ke niyam kehte hain ki aisa UPI paisa agle din tak (T+1, yaani transaction ka din aur ek din) wapas aana chahiye. Der hui toh bank **₹100 roz** dega, aur aapko maangna bhi nahi padega.
+RBI ke **24 December 2026** ke niyam kehte hain ki **dukaan** wala aisa UPI paisa **5 din** ke andar wapas aana chahiye (**T+5**, yaani transaction ka din aur paanch din). Dost ya rishtedaar ko bheja tha aur uske khaate mein nahi pahuncha, toh agle hi din tak (**T+1**). Der hui toh bank **₹100 roz** dega, aur aapko maangna bhi nahi padega.
 
 Yeh toh system ki galti thi. Thagi rokne ke liye **1 April 2026** se **Authentication Directions** laagu hain: har digital payment par do alag saboot. Ek cheez jo aap jaante hain (PIN), jo aapke paas hai (phone), ya jo aap khud hain (fingerprint), inmein se koi do. PIN kisi ne dekh bhi liya, toh phone toh aapki jeb mein hai. FASTag aur chhote offline payment jaise kuch kaam ko chhoot hai.
 

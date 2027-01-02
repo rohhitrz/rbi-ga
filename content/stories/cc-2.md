@@ -55,7 +55,7 @@ Kabhi ₹1 ka note mile toh uska sign dekhiyega. Wahan RBI Governor nahi, sarkar
 22 mein do baar 2 hai. RBI ka haq ₹2 se shuru hota hai, ₹1 se nahi.
 :::
 
-Bahut log maante hain ki har note ke badle RBI ki tijori mein utna gold rakha hota hai. Kaanoon itna nahi maangta. **Section 33** ke hisaab se RBI ke paas gold aur videshi securities (videshi sarkaron ko diye udhaar ke kaagaz) milakar **kam se kam ₹200 crore** hon, aur usme **gold ₹115 crore** se kam na ho. Ise **Minimum Reserve System** kehte hain. Desh ke saare note ke saamne yeh bahut chhoti rakam hai. Phir bhi aap ₹500 ka note bina soche le lete hain, kyunki aapko pata hai agla dukaandaar bhi le lega. Note usi bharose par chalta hai.
+Bahut log maante hain ki har note ke badle RBI ki tijori mein utna gold rakha hota hai. Kaanoon itna nahi maangta. **Section 33** ke hisaab se RBI ke paas gold aur videshi securities (videshi sarkaron ko diye udhaar ke kaagaz) milakar **kam se kam ₹200 crore** hon, aur usme **gold ₹115 crore** se kam na ho. Ise **Minimum Reserve System** kehte hain. Desh ke saare note ke saamne yeh bahut chhoti rakam hai. Baaki note ke peeche RBI doosri sampatti rakh sakta hai, jaise sarkari bond. Phir bhi aap ₹500 ka note bina soche le lete hain, kyunki aapko pata hai agla dukaandaar bhi le lega. Note usi bharose par chalta hai.
 
 ## Press band thi, phir bhi paisa badh gaya
 

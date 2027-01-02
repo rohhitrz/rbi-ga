@@ -20,11 +20,11 @@ Pehli deewar par purani tasveerein thi. 1926 mein **Hilton Young Commission** ne
 
 Shuru mein uske maalik private shareholders the. **1949** mein sarkar ne use apna bana liya, jise nationalisation kehte hain. Yaani jo ₹5 crore ki capital Verma ji ne batayi, woh aaj poori ki poori Government of India ki hai. Priya ne yeh baat note kar li.
 
-Aage Governors ki line thi. Sabse pehle **Sir Osborne Smith**, phir pehle Indian Governor **Sir C D Deshmukh**, phir sabse lambe samay tak rahe **Sir Benegal Rama Rau**. Smith ka sign kisi note par nahi hai, aur 1957 wale K G Ambegaonkar ka bhi nahi. Aakhri tasveer **Sanjay Malhotra** ki thi, **26th Governor**, jinhone 11 December 2024 ko Shaktikanta Das ke baad teen saal ke liye kursi sambhali.
+Aage Governors ki line thi. Sabse pehle **Sir Osborne Smith**, phir pehle Indian Governor **Sir C D Deshmukh**, phir sabse lambe samay tak rahe **Sir Benegal Rama Rau**. Smith ka sign kisi note par nahi hai. 1957 wale K G Ambegaonkar ne bhi Governor rehte koi note sign nahi kiya. Aakhri tasveer **Sanjay Malhotra** ki thi, **26th Governor**, jinhone 11 December 2024 ko Shaktikanta Das ke baad teen saal ke liye kursi sambhali.
 
 ## Board room, jahan kursiyan gini hui hain
 
-Upar ek lamba table tha. Priya ko laga yahan RBI ke bade officer hi baithte honge. Par agar sab kursiyon par bank wale hon, toh kheti ya factory ki dikkat kaun batayega? Isliye **Central Board** mein bahar ke log zyada hain. Sabko sarkar chunti hai, aur yeh log **4 saal** ke liye aate hain.
+Upar ek lamba table tha. Priya ko laga yahan RBI ke bade officer hi baithte honge. Par agar sab kursiyon par bank wale hon, toh kheti ya factory ki dikkat kaun batayega? Isliye **Central Board** mein bahar ke log zyada hain. Sabko sarkar chunti hai, aur bahar wale directors **4 saal** ke liye aate hain (do sarkari officer ke liye yeh seema nahi, woh sarkar ki marzi tak rehte hain).
 
 :::tree Central Board ki kursiyan
 - Central Board | Saal mein kam se kam 6 meeting, har quarter mein kam se kam ek

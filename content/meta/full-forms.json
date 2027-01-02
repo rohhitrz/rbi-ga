@@ -704,6 +704,10 @@
    [
     "Account",
     "1 se 5 saal ka deposit"
+   ],
+   [
+    "(B)",
+    "Banks, yaani deposit Indian banks ke paas"
    ]
   ],
   "so": "NRI apna paisa Indian bank mein videshi currency mein hi rakhta hai. Rupee gire ya chadhe, uske paise par exchange rate ka risk nahi."
@@ -2605,7 +2609,7 @@
     "ghar ghar poochna"
    ]
   ],
-  "so": "Kitne log berozgaar hain, yeh ghar ghar jaakar MoSPI poochta hai. Monthly bulletin 15 saal se upar walon ka, pichhle 7 days ke kaam par."
+  "so": "Kitne log berozgaar hain, yeh ghar ghar jaakar MoSPI poochta hai. Monthly bulletin 15 saal aur usse upar walon ka, pichhle 7 days ke kaam par."
  },
  "lfpr": {
   "words": [
@@ -2751,7 +2755,7 @@
     "deshon ka samjhauta"
    ]
   ],
-  "so": "Bada FTA, jisme goods ke saath services aur investment bhi. India ne yeh UAE aur Oman ke saath kiya hai."
+  "so": "Bada FTA, jisme goods ke saath services aur investment bhi. India ke CEPA: UAE, Oman, aur pehle se Japan aur South Korea. Canada wala abhi sign hona baaki hai."
  },
  "cecpa": {
   "words": [
@@ -4026,7 +4030,7 @@
     "sabke jodne ki jagah"
    ]
   ],
-  "so": "Ek bank ne thag pakda toh baaki banks ko usi waqt khabar mil jaati hai, taaki woh doosre bank mein jaakar bach na sake."
+  "so": "Kaam yeh ki ek bank ne thag pakda toh baaki banks ko usi waqt khabar mil jaye, taaki woh doosre bank mein jaakar bach na sake. Abhi pilot hai, 8 banks mein (Sep 2026)."
  },
  "srva": {
   "words": [

@@ -129,7 +129,7 @@ Jo line keyboard ki galti lagti thi, woh ab ek bimaar bank ki haalat bata rahi h
 
 ## Kuch naam ulte bante hain
 
-RBI ke kuch naye naam dekhiye: do portal, PRAVAAH aur UDGAM, aur ek report, FREE-AI. Yahan pehle ek sundar shabd chuna gaya aur full form baad mein uske andar bithayi gayi. Isliye aakhri akshar wali aadat yahan kaam nahi aati. Yahan shabd ka matlab pakadiye.
+RBI ke kuch naye naam dekhiye: do portal, PRAVAAH aur UDGAM, aur ek report, FREE-AI. Inhe dekhkar lagta hai ki pehle ek sundar shabd chuna gaya aur full form uske andar bithayi gayi. Isliye aakhri akshar wali aadat yahan kaam nahi aati. Yahan shabd ka matlab pakadiye.
 
 | Naam | Shabd se kaam | Full form |
 |---|---|---|
@@ -141,7 +141,7 @@ PRAVAAH mein V **Validation** hai, Verification nahi. UDGAM aur DEA Fund ko saat
 
 ## Exam in naamon se kya poochhta hai
 
-Seedha "full form bataiye" kam aata hai. Zyada sawaal do milti julti cheezon ko badal kar bante hain, jaise yeh jode:
+Sirf "full form bataiye" ki taiyaari kaafi nahi. Bahut se sawaal do milti julti cheezon ko badal kar bante hain, jaise yeh jode:
 
 | Jodi | Farak |
 |---|---|
